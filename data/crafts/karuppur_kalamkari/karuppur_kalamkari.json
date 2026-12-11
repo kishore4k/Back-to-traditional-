@@ -1,0 +1,589 @@
+{
+  "craft_id": "karuppur_kalamkari",
+  "craft_number": 13,
+  "craft_name": "Karuppur Kalamkari Paintings",
+  "aliases": [
+    "Karuppur Kalamkari",
+    "Karuppur Kalamkari Paintings",
+    "Chithira Paddam",
+    "Thanjavur Kalamkari"
+  ],
+  "category": "Textile Painting / Natural Dye Craft",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 424,
+    "status": "Registered",
+    "applicant": "Tamil Nadu Handicrafts Development Corporation (Poompuhar)",
+    "filing_date": "2013-05-28",
+    "class": "24",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 131,
+    "availability_date": "2020-03-11",
+    "certificate_number": 373,
+    "certificate_date": "2021-09-14",
+    "valid_upto": "2033-05-27",
+    "renewal_documents": [
+      "Renewal Letter — 28-09-2022",
+      "Renewal Details — 13-09-2023"
+    ]
+  },
+  "location": {
+    "traditional_association": "Karuppur / Thanjavur",
+    "state": "Tamil Nadu",
+    "later_practice": "Sikalnayakanpet, Thanjavur is documented in secondary literature"
+  },
+  "history": "Government craft documentation states an 8th-century Chola origin and later prominence under Sevappa Nayak of Thanjavur. Research literature documents royal patronage in Thanjavur around 1540 and later development of a distinct Karuppur style. These should remain source-attributed historical layers.",
+  "history_caution": "There is a chronology discrepancy between sources. Do not state the 8th-century claim and the 1540 royal-patronage date as if they describe the same event. The 1540 date is a documented patronage milestone in research literature, not necessarily the absolute origin of the textile art.",
+  "materials": [
+    [
+      "Gada / greige cotton cloth",
+      "Primary painting surface; Government source also records silk as a possible fabric.",
+      "Core",
+      "S2,S4"
+    ],
+    [
+      "Silk cloth",
+      "Used in traditional Karuppur Kalamkari pieces, including sarees.",
+      "Core variant",
+      "S2,S4"
+    ],
+    [
+      "Buffalo milk",
+      "Used in cloth treatment/starching; helps the black outline resist spreading according to research literature.",
+      "Preparation",
+      "S2,S5"
+    ],
+    [
+      "Boiled rice water",
+      "Acts as starch in cloth preparation.",
+      "Preparation",
+      "S5"
+    ],
+    [
+      "Cow dung",
+      "Natural mordant/cloth treatment documented by Government source and research literature.",
+      "Preparation/mordant",
+      "S2,S5"
+    ],
+    [
+      "Myrobalan / Kadukkai",
+      "Natural mordant and treatment; Government source names adathudai/Malabar nut separately.",
+      "Mordant",
+      "S5"
+    ],
+    [
+      "Adathudai / Malabar nut",
+      "Used with buffalo milk/starching treatment.",
+      "Preparation",
+      "S2,S5"
+    ],
+    [
+      "Jaggery",
+      "Component of natural black Kasimkaram/iron-jaggery dye.",
+      "Black dye",
+      "S2,S5"
+    ],
+    [
+      "Iron / rusted iron",
+      "Reacts with jaggery to produce the black outline dye.",
+      "Black dye",
+      "S2,S5"
+    ],
+    [
+      "Karuva gum",
+      "Binding/gumming component used with natural dyes; Government source includes it in black/red dye formulations.",
+      "Dye binder",
+      "S2"
+    ],
+    [
+      "Cinnamon / surul pattai",
+      "Documented source for red dye in Government craft description.",
+      "Red dye",
+      "S2"
+    ],
+    [
+      "Verali manjal",
+      "Documented source for yellow dye.",
+      "Yellow dye",
+      "S2"
+    ],
+    [
+      "Nuna pattai",
+      "Documented with yellow-dye formulation in Government source.",
+      "Yellow dye",
+      "S2"
+    ],
+    [
+      "Auri powder",
+      "Documented source for blue dye.",
+      "Blue dye",
+      "S2"
+    ],
+    [
+      "Alum",
+      "Natural mordant documented in research literature for colour fixing.",
+      "Mordant",
+      "S5"
+    ]
+  ],
+  "tools": [
+    [
+      "Bamboo kalam",
+      "Pen/brush used for drawing and dye application.",
+      "Core tool",
+      "S2,S4"
+    ],
+    [
+      "Echam stick kalam",
+      "Traditional pen material identified by Government craft documentation.",
+      "Core tool",
+      "S2"
+    ],
+    [
+      "Palm/date/tamarind twigs",
+      "Used to make drawing pens/brushes of different sizes in research documentation.",
+      "Pen making",
+      "S4,S5"
+    ],
+    [
+      "Natural brushes",
+      "Used for drawing/applying dyes.",
+      "Application",
+      "S2"
+    ],
+    [
+      "Pencil",
+      "Used for preliminary freehand/layout drawing in research documentation.",
+      "Design layout",
+      "S5"
+    ],
+    [
+      "Scale",
+      "Helps with layout and measured design work.",
+      "Design layout",
+      "S5"
+    ],
+    [
+      "Stencils",
+      "Used where repeated/structured design transfer is needed.",
+      "Design layout",
+      "S5"
+    ],
+    [
+      "Earthen/mud pot",
+      "Used in the preparation/fermentation of iron-jaggery black dye in documented research.",
+      "Dye preparation",
+      "S5"
+    ],
+    [
+      "Washing vessel / running water",
+      "Repeated washing is essential between dye stages.",
+      "Processing",
+      "S2,S5"
+    ]
+  ],
+  "preparation": [
+    "Prepare Gada/greige cotton or silk.",
+    "Wash/remove initial starch.",
+    "Prepare starch-and-milk treatment.",
+    "Apply myrobalan/natural mordant.",
+    "Sun-dry and smooth.",
+    "Prepare design.",
+    "Prepare black Kasimkaram.",
+    "Draw black outline.",
+    "Wash and dry.",
+    "Apply red.",
+    "Apply yellow.",
+    "Apply blue.",
+    "Repeat wash/dry between stages.",
+    "Add final details.",
+    "Final wash, dry and inspect."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and prepare fabric",
+      "detailed_explanation": "Karuppur Kalamkari is made on Gada/greige cotton and also silk. The Government source says the Gada cloth is treated with cow-dung paste and starched using adathudai and buffalo milk. [VERIFIED]",
+      "materials": "Gada cotton or silk; cow dung; adathudai; buffalo milk",
+      "tools": "Washing vessel; preparation tools",
+      "technique": "Fabric preparation",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Preparation affects absorbency, stiffness, gloss and outline sharpness.",
+      "common_problems": "Insufficient/uneven treatment can cause dye spread or uneven colour uptake.",
+      "craftsperson_skill": "Judging cloth readiness.",
+      "source": "S2,S4,S5"
+    },
+    {
+      "step": 2,
+      "name": "Wash and remove initial starch",
+      "detailed_explanation": "Research documentation describes washing the fabric in plain water to remove starch, followed by drying before further treatment. [VERIFIED RESEARCH PROCESS]",
+      "materials": "Fabric; water",
+      "tools": "Washing vessel",
+      "technique": "Pre-cleaning",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Fabric should be clean and uniformly wet/dry at the correct stage.",
+      "common_problems": "Residual starch can interfere with later treatment.",
+      "craftsperson_skill": "Fabric preparation judgement.",
+      "source": "S5"
+    },
+    {
+      "step": 3,
+      "name": "Prepare starch-and-milk treatment",
+      "detailed_explanation": "For a documented 2-metre gada cloth process, research literature reports buffalo milk and boiled rice water mixed 1:3, with cloth immersed about 15–20 minutes. This is a study-specific recipe, not a universal workshop formula. [VERIFIED DOCUMENTED VARIANT]",
+      "materials": "Buffalo milk; boiled rice water",
+      "tools": "Mixing vessel",
+      "technique": "Starching/treatment",
+      "approximate_time": "~15–20 min in cited study",
+      "important_conditions": "Proportion and immersion time belong to the cited study.",
+      "common_problems": "Incorrect treatment can alter surface feel and dye behaviour.",
+      "craftsperson_skill": "Recipe consistency.",
+      "source": "S5"
+    },
+    {
+      "step": 4,
+      "name": "Treat with myrobalan/mordant",
+      "detailed_explanation": "Research literature documents myrobalan treatment to manage the fabric after milk treatment; cow dung and myrobalan are also documented as natural mordants. [VERIFIED]",
+      "materials": "Myrobalan/Kadukkai; water; optionally cow dung",
+      "tools": "Mixing/filtering tools",
+      "technique": "Mordanting",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Mordant quality strongly influences dye uptake.",
+      "common_problems": "Uneven mordanting can produce inconsistent colour.",
+      "craftsperson_skill": "Mordant preparation skill.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 5,
+      "name": "Sun-dry and smooth",
+      "detailed_explanation": "The documented process includes sun drying and later smoothing with a pumice stone; the exact sequence varies among sources. [VERIFIED RESEARCH VARIANT]",
+      "materials": "Prepared fabric",
+      "tools": "Drying surface; pumice stone",
+      "technique": "Surface preparation",
+      "approximate_time": "Several hours in cited study",
+      "important_conditions": "Fabric should be adequately dry before painting.",
+      "common_problems": "Over/under drying affects handling and paint spread.",
+      "craftsperson_skill": "Surface finishing judgement.",
+      "source": "S5"
+    },
+    {
+      "step": 6,
+      "name": "Prepare the design",
+      "detailed_explanation": "The design is drawn freehand or with pencil, scale and stencils in research documentation. [VERIFIED]",
+      "materials": "Prepared fabric; design reference",
+      "tools": "Pencil; scale; stencils",
+      "technique": "Layout",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Proportions and composition must suit the fabric/panel.",
+      "common_problems": "Incorrect layout propagates through every later colour stage.",
+      "craftsperson_skill": "Traditional figurative composition.",
+      "source": "S5"
+    },
+    {
+      "step": 7,
+      "name": "Prepare black Kasimkaram",
+      "detailed_explanation": "Government documentation describes black from jaggery, rusted iron and karuva gum. Research literature documents iron/jaggery black solution prepared in a pot. [VERIFIED]",
+      "materials": "Jaggery; iron/rusted iron; water; gum",
+      "tools": "Earthen/mud pot",
+      "technique": "Natural black dye preparation",
+      "approximate_time": "Source-specific fermentation varies",
+      "important_conditions": "Do not assume one universal fermentation recipe.",
+      "common_problems": "Weak/over-strong black changes outline character.",
+      "craftsperson_skill": "Dye preparation and fermentation judgement.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 8,
+      "name": "Draw the black outline",
+      "detailed_explanation": "The artisan uses a kalam made from bamboo/echam/palm/tamarind-type materials to draw fine outlines and figurative details. [VERIFIED]",
+      "materials": "Black dye; prepared fabric",
+      "tools": "Kalam",
+      "technique": "Outline drawing",
+      "approximate_time": "Not fixed",
+      "important_conditions": "The black line controls the visual structure of the entire painting.",
+      "common_problems": "Bleeding, uneven line weight or wrong proportions are difficult to correct.",
+      "craftsperson_skill": "Steady hand and line control.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 9,
+      "name": "Wash and dry after outline",
+      "detailed_explanation": "The Government source says the fabric is washed and sun-dried after dyeing stages; research literature likewise documents washing/drying after outlining. [VERIFIED]",
+      "materials": "Outlined fabric; water",
+      "tools": "Washing setup; drying area",
+      "technique": "Dye fixing/cleaning",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Remove excess dye without disturbing the design.",
+      "common_problems": "Incomplete washing can contaminate later colours.",
+      "craftsperson_skill": "Gentle handling and process timing.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 10,
+      "name": "Apply red",
+      "detailed_explanation": "Red is documented from natural materials including cinnamon/surul pattai and karuva gum; research literature also discusses madder as a red source. [VERIFIED SOURCE VARIANTS]",
+      "materials": "Red dye; mordant",
+      "tools": "Kalam/brushes",
+      "technique": "Colour filling",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Apply within outlined boundaries.",
+      "common_problems": "Bleeding into adjacent regions reduces clarity.",
+      "craftsperson_skill": "Controlled colour filling.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 11,
+      "name": "Apply yellow",
+      "detailed_explanation": "Government documentation names verali manjal and nuna pattai powders as yellow sources. [VERIFIED]",
+      "materials": "Yellow dye materials",
+      "tools": "Kalam/brushes",
+      "technique": "Colour filling",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Colour must be applied evenly without covering outline details.",
+      "common_problems": "Uneven saturation creates patchiness.",
+      "craftsperson_skill": "Fine brush control.",
+      "source": "S2"
+    },
+    {
+      "step": 12,
+      "name": "Apply blue",
+      "detailed_explanation": "Government documentation identifies auri powder as a blue source; research literature also identifies natural indigo as a traditional blue source. [VERIFIED SOURCE VARIANTS]",
+      "materials": "Blue dye",
+      "tools": "Kalam/brushes",
+      "technique": "Colour filling",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Blue should be fixed without bleeding into adjacent colours.",
+      "common_problems": "Colour migration and uneven mordant uptake.",
+      "craftsperson_skill": "Dye application judgement.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 13,
+      "name": "Repeat wash and sun-dry",
+      "detailed_explanation": "The multi-stage process requires washing and drying between colour applications to maintain precision. [VERIFIED]",
+      "materials": "Painted fabric; water",
+      "tools": "Washing/drying setup",
+      "technique": "Post-colour treatment",
+      "approximate_time": "Repeated between stages",
+      "important_conditions": "Each layer must be sufficiently processed before the next.",
+      "common_problems": "Skipping stages can cause colour mixing or dullness.",
+      "craftsperson_skill": "Process discipline.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 14,
+      "name": "Final detailing",
+      "detailed_explanation": "Fine motifs, floral elements, mythological figures and narrative details are completed after major colour fields. [VERIFIED GENERAL]",
+      "materials": "Natural dyes; prepared fabric",
+      "tools": "Fine kalams/brushes",
+      "technique": "Detail painting",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Preserve outline clarity and iconographic proportions.",
+      "common_problems": "Fine lines may become muddy if colour is too wet.",
+      "craftsperson_skill": "Master-level drawing skill.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 15,
+      "name": "Final wash, drying and inspection",
+      "detailed_explanation": "Completed pieces are washed/cleaned, sun-dried and checked for colour, line clarity, design integrity and overall finish. [VERIFIED PROCESS + QC INFERENCE]",
+      "materials": "Finished fabric; water",
+      "tools": "Washing/drying setup",
+      "technique": "Finishing/QC",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Final handling must preserve the painted surface.",
+      "common_problems": "Residual dye, uneven drying or bleeding may reduce quality.",
+      "craftsperson_skill": "Experienced final inspection.",
+      "source": "S2,S5"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Kalam line drawing",
+      "description": "Fine freehand drawing with bamboo/echam/palm/tamarind-type kalams forms the structural outlines.",
+      "source": "S2,S5"
+    },
+    {
+      "name": "Natural dyeing",
+      "description": "Colour is built from plant/mineral/fermented materials rather than printed patterns.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Mordant-based colour fixing",
+      "description": "Myrobalan, cow dung and alum are documented as natural mordants in research literature.",
+      "source": "S5"
+    },
+    {
+      "name": "Repeated wash-dry cycles",
+      "description": "Washing and sun drying between colour stages helps preserve separation and precision.",
+      "source": "S2,S5"
+    },
+    {
+      "name": "Figurative narrative composition",
+      "description": "Mythological and historical scenes, deities and temple imagery are central to the style.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Temple textile painting",
+      "description": "Large hangings, canopies, panels and ceremonial textiles connect the craft to temple ritual and architecture.",
+      "source": "S2,S6"
+    }
+  ],
+  "design_characteristics": [
+    "Fine black outlines",
+    "Figurative drawing",
+    "Temple and royal imagery",
+    "Mythological narratives",
+    "Floral ornament",
+    "Natural-dye colour fields",
+    "Large ceremonial textile compositions"
+  ],
+  "traditional_uses": [
+    "Temple hangings",
+    "Canopies",
+    "Door-frame panels",
+    "Umbrella covers",
+    "Door hangings",
+    "Tubular temple hangings",
+    "Chariot-side ornamental textiles",
+    "Royal/ceremonial garments"
+  ],
+  "modern_uses": [
+    "Sarees",
+    "Decorative wall textiles",
+    "Panels",
+    "Contemporary apparel and accessories",
+    "Art/heritage products"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Karuppur Kalamkari practitioner families",
+      "status": "Traditional practitioner group",
+      "detail": "Research literature records primary data from a practising craft family and emphasizes knowledge preservation; historical reporting identifies R. Emberumal as a National Award-winning master artisan who died in 2016.",
+      "source": "S4, S8"
+    }
+  ],
+  "current_status": {
+    "gi": "Registered; validity displayed through 27-05-2033; renewal documents visible from 2022 and 2023.",
+    "government_classification": "Government of India lists Karuppur Kalamkari Paintings as a Tamil Nadu GI textile craft.",
+    "workforce": "No reliable 2026 official artisan census found.",
+    "preservation": "A 2024 Indian Journal of Traditional Knowledge study explicitly frames the craft as requiring documentation and revival for younger generations."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Karuppur Kalamkari craft page with process/product imagery.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Textile/Other_Textiles_Based/Karuppur_Kalamkari_Paintings/KaruppurWebPage.html",
+        "license": "Check Government image terms before reuse."
+      },
+      {
+        "source": "Indian Journal of Traditional Knowledge",
+        "description": "2024 study with process photographs and visual documentation of Karuppur Kalamkari.",
+        "url": "https://nopr.niscpr.res.in/bitstream/123456789/64273/1/IJTK%20Vol.23%287%29%20702-709.pdf",
+        "license": "Check publication permissions."
+      }
+    ],
+    "videos": []
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI registration for Karuppur Kalamkari?",
+      "answer": "GI Application 424; Registered; applicant Tamil Nadu Handicrafts Development Corporation (Poompuhar); filed 28-05-2013; Class 24; goods Handicraft; GI area Tamil Nadu; Certificate 373 dated 14-09-2021.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI validity",
+      "question": "Is the GI currently valid?",
+      "answer": "The current IP India page displays Registered and validity through 27-05-2033. Renewal documents dated 28-09-2022 and 13-09-2023 are visible.",
+      "source": "S1"
+    },
+    {
+      "topic": "Geography",
+      "question": "Where is Karuppur Kalamkari associated?",
+      "answer": "The GI area is Tamil Nadu. The craft is historically associated with Karuppur and Thanjavur, with later practice documented around Sikalnayakanpet in Thanjavur.",
+      "source": "S1,S6"
+    },
+    {
+      "topic": "History",
+      "question": "When did Karuppur Kalamkari originate?",
+      "answer": "The Government of India craft page states an 8th-century Chola origin, while research literature documents a distinct Thanjavur royal-patronage phase under Sevappa Nayak around 1540. These are source-attributed historical claims; do not collapse them into one proven date.",
+      "source": "S2,S5,S6"
+    },
+    {
+      "topic": "Alternative name",
+      "question": "What is Chithira Paddam?",
+      "answer": "The Government page says Karuppur Kalamkari is also called Chithira Paddam, meaning 'picture trace' in Tamil.",
+      "source": "S2"
+    },
+    {
+      "topic": "Fabric",
+      "question": "What fabrics are used?",
+      "answer": "Gada/greige cotton and silk are documented. Sarees and cotton patches are among the documented products/examples.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Preparation",
+      "question": "How is the cloth prepared?",
+      "answer": "Government documentation describes cow-dung treatment and starching with adathudai and buffalo milk. Research literature additionally documents boiled rice water and buffalo milk treatment followed by myrobalan/cow-dung mordanting.",
+      "source": "S2,S5"
+    },
+    {
+      "topic": "Black dye",
+      "question": "How is the black outline made?",
+      "answer": "Government documentation identifies jaggery, rusted iron and karuva gum; research literature calls the natural black Kasimkaram and documents iron/jaggery preparation.",
+      "source": "S2,S5"
+    },
+    {
+      "topic": "Other colours",
+      "question": "What natural dye sources are documented?",
+      "answer": "Red: cinnamon/surul pattai and related natural sources; yellow: verali manjal and nuna pattai; blue: auri powder/natural indigo. Sources vary in the exact recipes.",
+      "source": "S2,S5"
+    },
+    {
+      "topic": "Process",
+      "question": "How many steps?",
+      "answer": "The Government of India craft page describes a 23-step process involving dyeing, starching, washing and drying. The dossier expands the process into knowledge-base stages while preserving source-specific recipes separately.",
+      "source": "S2"
+    },
+    {
+      "topic": "Motifs",
+      "question": "What imagery is common?",
+      "answer": "Nataraja, royal processions, forest animals, mermaid, Radha-Krishna, Tri Devi, floral motifs, mythological figures, and episodes from the Ramayana and Mahabharata are documented.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Uses",
+      "question": "What is the craft used for?",
+      "answer": "Temple hangings, canopies, door-frame panels, sarees, cotton patches and other ceremonial/decorative textiles are documented.",
+      "source": "S2,S6"
+    },
+    {
+      "topic": "Distinctiveness",
+      "question": "How is Karuppur different from other Kalamkari?",
+      "answer": "It is a Tamil/Thanjavur-associated figurative painting tradition with distinctive temple/royal iconography and locally documented preparation/dyeing practices. It should not be merged with Srikalahasti or Machilipatnam Kalamkari in the RAG knowledge base.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Artisan status",
+      "question": "How many practitioners remain?",
+      "answer": "No reliable 2026 official workforce census was found. A 2016 news report described R. Emberumal as a master practitioner and his family as among the surviving practitioners, but this is historical reporting and cannot establish today's count.",
+      "source": "Research limitation,S8"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "Does a printed Kalamkari saree qualify as Karuppur Kalamkari GI?",
+      "answer": "No. The craft is specifically a hand-painted/hand-drawn tradition. Printed products should not automatically be classified as GI Karuppur Kalamkari merely because the motifs resemble the style.",
+      "source": "S2,S4"
+    }
+  ],
+  "research_limitations": [
+    "Historical chronology differs between the Government craft page and research literature; both are preserved as source-attributed claims.",
+    "No reliable 2026 official artisan/workforce census.",
+    "Exact dye recipes and fermentation durations vary by source/workshop.",
+    "The Government page says 23 process steps; the dossier groups them into knowledge-base stages rather than inventing a numbered universal recipe.",
+    "Printed Kalamkari is not automatically GI Karuppur Kalamkari.",
+    "No lifecycle assessment supports an absolute sustainability claim."
+  ]
+}

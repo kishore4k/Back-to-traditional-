@@ -1,0 +1,1004 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_001",
+      "craft_id": "pattamadai_pai",
+      "title": "Pattamadai Pai — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft:** Pattamadai Pai (\"Pattamadai Mat\")  \n**Category:** Natural Fibre & Grass / Grass Work  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_002",
+      "craft_id": "pattamadai_pai",
+      "title": "Evidence labels",
+      "content": "- **[VERIFIED]** Government GI, Government of India/Tamil Nadu, or official institutional evidence.\n- **[RESEARCH SOURCE]** Academic/NID/institutional research.\n- **[ARTISAN RECORD]** Named artisan information from institutional/award records.\n- **[SECONDARY]** Non-government recent reporting.\n- **[UNVERIFIED]** Not established by the reviewed sources.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_003",
+      "craft_id": "pattamadai_pai",
+      "title": "1. GI Identity",
+      "content": "- GI name: Pattamadai Pai (Pattamadai Mats)\n- Application: **195**\n- Status: **Registered**\n- Applicant: Tamil Nadu Handicrafts Development Corporation (Poompuhar)\n- Filing date: **25-01-2010**\n- Class: **27**\n- Goods: Handicraft\n- Geographical area: Tamil Nadu\n- Journal: 47\n- Availability date: 30-10-2012\n- Certificate: **183**\n- Certificate date: **04-03-2013**\n- Registration valid until: **24-01-2030**\n- Current IP India record lists one authorized user: **M/s Tradedition Ventures Private Limited**, Tc 29 / 3372, All India Road. [S1]\n\n**Important date distinction:** 25 January 2010 is the GI filing date. 4 March 2013 is the certificate date. [S1]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_004",
+      "craft_id": "pattamadai_pai",
+      "title": "2. Location",
+      "content": "- State: Tamil Nadu\n- District: Tirunelveli\n- Town: Pattamadai\n- Current local-body status: Pattamadai Town Panchayat\n- Ecological association: Thamirabharani River and its banks\n- Craft identity: Pattamadai–Korai Mat\n\nTirunelveli District Government currently lists Pattamadai among its town panchayats and separately presents “Pattamadai – Korai Mat” in its official district material. [S4,S5]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_005",
+      "craft_id": "pattamadai_pai",
+      "title": "3. History & Origin",
+      "content": "The Development Commissioner (Handicrafts) says the exact origins remain unclear, but states that **Syed Khalifa Meeran** introduced mat weaving to Pattamadai after migrating from the west coast. It further says his descendants refined the technique by soaking korai grass in Thamirabharani water, producing softer and more flexible mats with higher thread counts. [S2]\n\nThe Government of India GI compendium identifies Pattamadai as the traditional home of a unique mat-weaving tradition associated with **Labbai Muslims**, using korai grass from the Thamirabharani riverbanks. [S3]\n\n**Evidence caution:** The Syed Khalifa Meeran story should be encoded as a **government craft-history account**, not as independently proven archival genealogy.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_006",
+      "craft_id": "pattamadai_pai",
+      "title": "4. Community & Knowledge",
+      "content": "Government GI documentation identifies Labbai Muslims as the traditional mat-weaving community. Ethnographic research also records Labbai and Rauther weavers and emphasizes that mat weaving is one livelihood among several, with participation changing according to household needs and market forces. [S3,S8]\n\nA Royal Anthropological Institute paper emphasizes that learning to weave is embodied and socially situated. Written instructions alone cannot fully preserve the knowledge. [S9]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_007",
+      "craft_id": "pattamadai_pai",
+      "title": "5. Evolution",
+      "content": "- Earlier mats could be relatively coarse; government documentation describes evolution from around **20-count** mats to **100–140-count** fine mats. [S2]\n- Fine mats are soft, flexible and silk-like. [S2,S3]\n- Cotton warp is common; silk is used for superfine “pattu pai” variants. [S3]\n- Natural colours and patterned mats are documented. [S2]\n- The craft remains hand-woven, with women playing a major role. DST reports that the process from harvesting to finishing is carried out by women of Pattamadai. [S6]\n- Scientific research has explored acoustic/noise-control properties of mats of different densities. [S6]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_008",
+      "craft_id": "pattamadai_pai",
+      "title": "6. Current Status",
+      "content": "The GI remains registered through **24 January 2030**, and the craft is still listed by the Government of India as a Tamil Nadu GI craft in its 2024 handicrafts classification. [S1,S7]\n\n**Current practitioner count:** No reliable official 2026 total was found.\n\nAn older ethnographic study reported around 50 Labbai weavers regularly weaving at the time of its fieldwork, but that figure is historical and must not be treated as a current count. [S8]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_009",
+      "craft_id": "pattamadai_pai",
+      "title": "7. Materials",
+      "content": "| Material | Purpose | Status | Source |\n| --- | --- | --- | --- |\n| Korai grass (Cyperus/sedge) | Primary structural fibre; traditionally associated with Thamirabharani riverbanks. | Traditional | S2,S3 |\n| Cotton yarn/thread | Warp and/or weaving support; GI compendium describes cotton warps and cotton/silk thread use. | Traditional | S3 |\n| Silk thread | Used for superfine 'pattu pai' variants; gives sheen. | Traditional/specialty | S3 |\n| Natural dyes | Colouring of grass; Government source gives sappan-tree-derived colours including black, brown, red and green. | Traditional | S2 |\n| Sisal fibre | Edge-stitching material documented for comparable handloom kora grass mats. | Comparable process | S10 |\n| Thin coir rope | Edge stiffness in comparable kora grass mat weaving. | Comparable process | S10 |\n| Water | Soaking/softening korai and preventing breakage during weaving; running-water processing is central to the Pattamadai description. | Traditional | S2,S3,S10 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_010",
+      "craft_id": "pattamadai_pai",
+      "title": "8. Tools",
+      "content": "| Tool | Purpose | Status | Source |\n| --- | --- | --- | --- |\n| Knife | Splitting/cutting korai and trimming extra material. | Traditional | S2,S10 |\n| Scraper | Removing central pith from korai strands. | Traditional | S2 |\n| Ground/floor loom | Traditional hand-weaving platform; Pattamadai mats are hand-woven. | Traditional | S3,S6 |\n| Warp support/reed components | Maintain and separate warp threads during weaving. | Traditional | S10,S11 |\n| Vaalae | Bamboo stick used to separate warp threads in comparable kora-grass ground loom. | Comparable terminology | S10,S11 |\n| Pithaalae | Slender wood piece used to insert kora between warp threads in comparable ground loom. | Comparable terminology | S10,S11 |\n| Mukoonam kol | Three-stick triangular support for raising warp threads in comparable ground loom. | Comparable terminology | S10,S11 |\n| Pallani manae | Wooden support under woven mat for the weaver in comparable ground loom. | Comparable terminology | S10,S11 |\n| Maezuthatae | Bamboo foot-support piece in comparable ground loom. | Comparable terminology | S10,S11 |\n| Scissors/knife | Cutting threads and final trimming. | Traditional/current | S10,S11 |\n\n\n**Important:** Tools marked “Comparable terminology” come from NID documentation of handloom kora-grass weaving in Vellore. They are useful for reconstructing generic ground-loom mechanics but should not be treated as a mandatory Pattamadai-specific tool list without field verification. [S10,S11]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_011",
+      "craft_id": "pattamadai_pai",
+      "title": "9. Preparation",
+      "content": "1. Select mature korai.\n2. Harvest/cut and bundle.\n3. Soak/process in running water.\n4. Clean and remove central pith.\n5. Split into fine strands.\n6. Dry.\n7. Dye selected strands if required.\n8. Prepare warp and loom.\n9. Condition strands before weaving.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_012",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - ### Step 1: Select mature korai",
+      "content": "**Explanation:** Korai is the defining raw material. Government documentation connects Pattamadai mats with korai grown around the Thamirabharani river. [VERIFIED]  \n**Materials:** Korai grass  \n**Tools:** Knife  \n**Technique:** Material selection  \n**Approximate time:** Not specified  \n**Important conditions:** Choose stems suitable for fine splitting.  \n**Common problems:** Using unsuitable/thin/damaged grass reduces strand quality.  \n**Craftsperson skill:** Experience in judging fibre maturity.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_013",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 2: Harvest and bundle",
+      "content": "**Explanation:** Fully grown korai is cut/collected before processing. [VERIFIED at GI-profile level]  \n**Materials:** Korai grass  \n**Tools:** Knife  \n**Technique:** Harvesting  \n**Approximate time:** Not specified  \n**Important conditions:** Avoid damaging usable stems.  \n**Common problems:** Public sources do not give a standardized harvest calendar.  \n**Craftsperson skill:** Recognizing mature stems.  \n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_014",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 3: Soak in running water",
+      "content": "**Explanation:** Grass is soaked in running water to soften it. The government GI compendium records about 45 days for soaking and processing for fine mats; the craft portal says longer soaking produces finer strands. [VERIFIED, but duration varies by product/process]  \n**Materials:** Korai; running water  \n**Tools:** Water/soaking setup  \n**Technique:** Retting/softening  \n**Approximate time:** ~45 days in GI compendium for soaking + processing; not a universal soak time  \n**Important conditions:** Fibre must become workable without destroying usable material.  \n**Common problems:** Under-processing leaves coarse strands; over-processing can damage fibre.  \n**Craftsperson skill:** Judging softness and fibre condition.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_015",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 4: Clean and remove pith",
+      "content": "**Explanation:** Outer material is cleaned and the central pith is scraped away. [VERIFIED]  \n**Materials:** Soaked korai  \n**Tools:** Knife; scraper  \n**Technique:** Cleaning/scraping  \n**Approximate time:** Not specified  \n**Important conditions:** Remove pith while preserving the outer fibre.  \n**Common problems:** Uneven scraping creates weak/uneven strands.  \n**Craftsperson skill:** Fine hand control.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_016",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 5: Split into fine strands",
+      "content": "**Explanation:** Korai stems are split into thin strands; finer mats require finer strands. [VERIFIED]  \n**Materials:** Prepared korai  \n**Tools:** Knife/splitting tool  \n**Technique:** Slitting  \n**Approximate time:** Not specified  \n**Important conditions:** Maintain consistent strand width.  \n**Common problems:** Too-thick strands lower fineness; overly thin strands may break.  \n**Craftsperson skill:** Uniform splitting skill.  \n**Source:** S2,S3,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_017",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 6: Dry the strands",
+      "content": "**Explanation:** Prepared strands are dried before weaving. [VERIFIED]  \n**Materials:** Korai strands  \n**Tools:** Drying surface/sun  \n**Technique:** Drying  \n**Approximate time:** Not specified  \n**Important conditions:** Dry evenly without excessive exposure that damages fibre.  \n**Common problems:** Residual moisture can affect handling; exact moisture target not documented.  \n**Craftsperson skill:** Judging readiness for weaving.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_018",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 7: Dye selected strands",
+      "content": "**Explanation:** For coloured designs, grass is dyed; Government documentation lists natural dyes and colours. [VERIFIED]  \n**Materials:** Korai strands; natural dyes  \n**Tools:** Dyeing vessel/materials  \n**Technique:** Dyeing  \n**Approximate time:** Not specified  \n**Important conditions:** Colour must be compatible with fibre and intended pattern.  \n**Common problems:** Uneven dye uptake can create pattern inconsistency.  \n**Craftsperson skill:** Colour preparation knowledge.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_019",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 8: Prepare warp",
+      "content": "**Explanation:** Cotton or other documented yarn is arranged as warp on the loom. The exact Pattamadai loom setup is not fully specified in the government craft page. [PARTLY VERIFIED]  \n**Materials:** Cotton/silk yarn  \n**Tools:** Ground loom  \n**Technique:** Warping  \n**Approximate time:** Not specified  \n**Important conditions:** Warp density affects final fineness/count.  \n**Common problems:** Incorrect tension changes width and pattern.  \n**Craftsperson skill:** Warp-setting skill.  \n**Source:** S3,S10,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_020",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 9: Set loom and heddle/reed components",
+      "content": "**Explanation:** Comparable South Indian kora-grass ground-loom documentation describes supports and thread-separation sticks used to prepare the weaving path. These component names should be field-verified for Pattamadai before being encoded as mandatory. [RESEARCH SOURCE]  \n**Materials:** Warp threads  \n**Tools:** Vaalae, Mukoonam kol, Pithaalae, Pallani manae, Maezuthatae  \n**Technique:** Loom setup  \n**Approximate time:** Not specified  \n**Important conditions:** Correct tension and spacing are essential.  \n**Common problems:** Misalignment affects density and edge quality.  \n**Craftsperson skill:** Loom-setting expertise.  \n**Source:** S10,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_021",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 10: Moisten strands before insertion",
+      "content": "**Explanation:** Kora grass is immersed in a little water before weaving in comparable handloom documentation to avoid breakage; Pattamadai government documentation also emphasizes water processing. [PARTLY VERIFIED]  \n**Materials:** Kora strands; water  \n**Tools:** Water  \n**Technique:** Pre-weaving conditioning  \n**Approximate time:** Not specified  \n**Important conditions:** Strands should be pliable.  \n**Common problems:** Dry strands can break during insertion.  \n**Craftsperson skill:** Judging pliability.  \n**Source:** S10,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_022",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 11: Weave korai with warp",
+      "content": "**Explanation:** Artisans interlace the prepared korai strands with the warp by hand. Pattamadai mats are hand-woven; fine mats use high thread counts. [VERIFIED]  \n**Materials:** Korai; cotton/silk warp  \n**Tools:** Handloom  \n**Technique:** Hand weaving  \n**Approximate time:** ~2–3 weeks weaving after processing in GI compendium; super-fine pattu pai can extend overall process to ~4 months  \n**Important conditions:** Maintain even density and tension.  \n**Common problems:** Uneven beating/spacing causes holes or inconsistent count.  \n**Craftsperson skill:** Highly embodied hand coordination.  \n**Source:** S2,S3,S6,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_023",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 12: Create borders and motifs",
+      "content": "**Explanation:** Traditional and ceremonial mats may have borders, stripes, names or other patterns. Names of bride/groom are documented as a wedding use. [VERIFIED at design/use level]  \n**Materials:** Plain/coloured korai  \n**Tools:** Handloom  \n**Technique:** Pattern insertion  \n**Approximate time:** Not specified  \n**Important conditions:** Pattern alignment must remain consistent across width.  \n**Common problems:** Miscounting threads can shift motifs.  \n**Craftsperson skill:** Counting, pattern and memory skill.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_024",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 13: Finish edges",
+      "content": "**Explanation:** Edges are secured/trimmmed. Comparable kora-grass handloom documentation uses sisal fibre and thin coir rope for stiffness; Pattamadai-specific edge construction should be field verified. [PARTLY VERIFIED]  \n**Materials:** Sisal/coir/korai  \n**Tools:** Knife/scissors  \n**Technique:** Edge finishing  \n**Approximate time:** Not specified  \n**Important conditions:** Secure edge without bulky distortion.  \n**Common problems:** Loose edges unravel; over-tightening may warp the mat.  \n**Craftsperson skill:** Finishing judgement.  \n**Source:** S10,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_025",
+      "craft_id": "pattamadai_pai",
+      "title": "10. StepbyStep Manufacturing - Step 14: Final trimming and inspection",
+      "content": "**Explanation:** Extra threads/grass are cut neatly and the finished mat is checked for evenness, density, pattern and surface. [PARTLY VERIFIED]  \n**Materials:** Finished mat  \n**Tools:** Knife/scissors  \n**Technique:** Finishing/QC  \n**Approximate time:** Not specified  \n**Important conditions:** Surface should be even and flexible.  \n**Common problems:** Loose fibres and inconsistent density reduce quality.  \n**Craftsperson skill:** Experienced visual/tactile inspection.  \n**Source:** S10,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_026",
+      "craft_id": "pattamadai_pai",
+      "title": "11. Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Fine-count weaving | Higher counts and finer strands create softer, more silk-like mats; government GI documentation describes 100–140 count mats and older 20-count mats. | S2,S3 |\n| Long water processing | Soaking/processing of korai softens and conditions the grass; longer processing is associated with finer strands in government documentation. | S2,S3 |\n| Hand weaving on ground loom | Pattamadai mats are hand-woven; DST describes the full process as carried out by women of Pattamadai on floor looms. | S6 |\n| Pattern insertion | Plain and coloured korai can be arranged to create stripes, borders and ceremonial designs. | S2,S3 |\n| Silk-thread variant | Superfine 'pattu pai' uses silk thread and has a silk-like feel and sheen. | S3 |\n| Embodied tension control | Ethnographic work emphasizes that learning to weave involves embodied, situated knowledge rather than only written rules. | S9 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_027",
+      "craft_id": "pattamadai_pai",
+      "title": "12. Common Mistakes",
+      "content": "Authoritative sources do not provide a standardized Pattamadai artisan “mistake catalogue.” Evidence supports these practical risks:\n- **Over-processing korai:** fibre quality depends on controlled soaking/processing; exact workshop thresholds are not public. [S2,S3]\n- **Uneven splitting:** strand thickness affects fineness and weaving quality. [S2,S3,S8]\n- **Warp tension errors:** generic handloom documentation shows that correct thread setting/tension is fundamental. [S10,S11]\n- **Breakage during weaving:** kora strands are conditioned with water to reduce breakage in comparable handloom documentation. [S10]\n- **Pattern/count errors:** high-count mats require careful control of strand and warp spacing. [S2,S3]\n\n**Not verified:** exact repair procedures, formal QC tolerances, standardized defect grades and artisan-specific troubleshooting rules.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_028",
+      "craft_id": "pattamadai_pai",
+      "title": "13. Cultural Significance",
+      "content": "Pattamadai Pai is closely associated with the Thamirabharani river ecology, fine hand weaving and the Labbai/Rauther mat-weaving traditions. [S2,S3,S8]\n\nCeremonial mats may contain the names of brides and grooms and are traditional wedding gifts. [S2,S3]\n\nThe Government of India GI compendium records that a superfine handwoven silk mat was sent to **Queen Elizabeth II for her coronation in June 1953**. This is a Government compendium claim and should be attributed as such. [S3]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_029",
+      "craft_id": "pattamadai_pai",
+      "title": "14. Traditional & Modern Uses",
+      "content": "### Traditional\n- Floor mats\n- Seating/resting\n- Prayer/Puja mats\n- Wedding gifts\n- Ceremonial mats\n- Decorative mats\n\n### Modern/experimental\nThe Department of Science & Technology reports scientific testing of Pattamadai mats of different densities and potential use for noise/sound control in classrooms and recording studios. [S6]\n\n**Do not claim that this acoustic use has become a large commercial market without further evidence.**",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_030",
+      "craft_id": "pattamadai_pai",
+      "title": "15. Artisan Knowledge",
+      "content": "### Kavva Beevi — [SECONDARY / INSTITUTIONAL]\nInternational Folk Art Market reports collaboration with master artisan Kavva Beevi and her family and says a design studio founded in 2024 works with nearly 20 women artisans. This is useful recent evidence but **not an official government practitioner count**. [S13]\n\n### Ibrahim Beevi / Rahmathulla — [RESEARCH SOURCE]\nA Jamal Academic Research Journal article discusses National Award and handicraft-award history involving Pattamadai mat weavers including Ibrahim Beevi and Rahmathulla. Exact award details should be checked against primary award records before being stored as hard facts. [S12]\n\n**Field-interview priorities:** current weaver count, age distribution, apprenticeship process, loom construction, exact count-setting, fibre-quality tests, seasonal raw-material availability, income/margins, trader relationships, and reasons younger people enter/leave the craft.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_031",
+      "craft_id": "pattamadai_pai",
+      "title": "16. Media / Image Research",
+      "content": "### Official sources\n- Tirunelveli District Government — Pattamadai–Korai Mat: https://tirunelveli.nic.in/ta/slider/%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%9F%E0%AF%88-%E0%AE%95%E0%AF%8B%E0%AE%B0%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AF%8D/\n- Government of India craft page: https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Natural_Fiber_%26_Grass/Grass_Work/Pattamadai_Pai_%28_Pattamadai%20Mat_%29/PattamadaiWebPage.html\n- Wikimedia Commons search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Pattamadai%20mat\n\n**Licensing:** Do not label an image copyright-free unless the individual file/page grants an appropriate license.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_032",
+      "craft_id": "pattamadai_pai",
+      "title": "17. References",
+      "content": "- **[S1] Quality A — GI Registry — Pattamadai Pai (Pattamadai Mats)** — Intellectual Property India, Government of India. https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/195\n- **[S2] Quality A — Pattamadai Pai (Pattamadai Mat)** — Development Commissioner (Handicrafts), Ministry of Textiles, Government of India. https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Natural_Fiber_%26_Grass/Grass_Work/Pattamadai_Pai_%28_Pattamadai%20Mat_%29/PattamadaiWebPage.html\n- **[S3] Quality A — A Compendium of Indian Handicrafts & Handlooms covered under GI** — Development Commissioner (Handicrafts), Government of India. https://handicrafts.nic.in/CmsUpload/12222017102212GI%20BOOK%20FINAL%202-5-17_resized.pdf\n- **[S4] Quality A — Local Bodies Administration** — Tirunelveli District, Government of Tamil Nadu. https://tirunelveli.nic.in/local-bodies-administration/\n- **[S5] Quality A — Home — Tirunelveli District** — Tirunelveli District, Government of Tamil Nadu. https://tirunelveli.nic.in/home1-ta/\n- **[S6] Quality A — Traditional art products of Tamil Nadu revived by exploring its scientific properties** — Department of Science & Technology, Government of India. https://dst.gov.in/traditional-art-products-tamil-nadu-revived-exploring-its-scientific-properties\n- **[S7] Quality A — Final Handicrafts Award 2024 GI craft list** — Development Commissioner (Handicrafts), Government of India. https://handicrafts.gov.in/cmsUpload/20250403102543Final%20Handicrafts%20Award%202024%20letter%20dated.pdf\n- **[S8] Quality B — Choosing a livelihood — Mat weaving in Pattamadai** — Soumhya Venkatesan, India Seminar. https://www.india-seminar.com/2003/523/523%20soumhya%20venkatesan.htm\n- **[S9] Quality B — Learning to weave; weaving to learn ... what?** — Journal of the Roya",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_033",
+      "craft_id": "pattamadai_pai",
+      "title": "17. References (Part 2)",
+      "content": "l Anthropological Institute. https://rai.onlinelibrary.wiley.com/doi/10.1111/j.1467-9655.2010.01615.x\n- **[S10] Quality B — Handloom Kora Grass Mat — Vellore: Tools and Raw Materials** — D'Source / National Institute of Design. https://www.dsource.in/resource/handloom-kora-grass-mat-vellore/tools-and-raw-materials\n- **[S11] Quality B — Handloom Kora Grass Mat — Vellore: Making Process** — D'Source / National Institute of Design. https://www.dsource.in/resource/handloom-kora-grass-mat-vellore/making-process\n- **[S12] Quality B — National Award for Mat Weavers in Pattamadai** — Jamal Academic Research Journal. https://www.jmcjarj.org/index.php/jarj/article/view/25\n- **[S13] Quality C — Majja Design Studio — International Folk Art Market** — International Folk Art Market. https://folkartmarket.org/ifamartiststories/majja-design-studio",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_034",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - ### GI status: What is the GI status of Pattamadai Pai?",
+      "content": "**Answer:** Registered GI Application 195, Class 27, Certificate 183, certificate date 04-03-2013, registration valid through 24-01-2030. Applicant: Tamil Nadu Handicrafts Development Corporation (Poompuhar).\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_035",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Location: Where is Pattamadai Pai made?",
+      "content": "**Answer:** Pattamadai in Tirunelveli district, Tamil Nadu is the traditional home of the craft. Pattamadai is currently a town panchayat in Tirunelveli district.\n**Source:** S3,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_036",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Raw material: What is Pattamadai Pai made from?",
+      "content": "**Answer:** Korai grass (a sedge/reed-like grass) forms the main weft material; cotton is commonly used in the warp, while silk can be used for superfine pattu pai variants.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_037",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - River: Which river is associated with the craft?",
+      "content": "**Answer:** The Thamirabharani (Tamiraparani) River and its banks are traditionally associated with the korai used for Pattamadai mats.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_038",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Community: Which community is historically associated with fine Pattamadai mats?",
+      "content": "**Answer:** Government GI documentation identifies Labbai Muslims as the traditional mat-weaving community; ethnographic research also records Labbai and Rauther weavers.\n**Source:** S3,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_039",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Origin: Who is credited in government craft documentation with introducing the craft to Pattamadai?",
+      "content": "**Answer:** The Development Commissioner (Handicrafts) page credits Syed Khalifa Meeran with introducing it after migrating from the west coast; this is presented as a government craft-history account, not an independently established archival fact.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_040",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Fine quality: What makes the finest Pattamadai mats special?",
+      "content": "**Answer:** Very fine strands and dense weaving make the mat unusually soft, flexible and silk-like. The finest are called pattu pai/silk mats.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_041",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Count: What thread counts are documented?",
+      "content": "**Answer:** The government craft page describes a historical progression from about 20-count mats to 100–140 counts; the GI compendium says mats range from soft to superfine.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_042",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Processing time: How long does it take to make a fine mat?",
+      "content": "**Answer:** The GI compendium states nearly 45 days of soaking and processing plus about 2–3 weeks to make a single mat; a superfine pattu pai can take nearly 4 months overall. These are documentation figures, not a universal fixed production time.\n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_043",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Weaving: Is Pattamadai Pai hand-woven?",
+      "content": "**Answer:** Yes. Government sources describe hand weaving, and DST says the process from harvesting to finishing is carried out by women of Pattamadai on floor looms.\n**Source:** S3,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_044",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Dye: Are mats coloured?",
+      "content": "**Answer:** Yes. Government craft documentation describes natural dyes and colours including black, brown, red and green; designs can combine plain and coloured strands.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_045",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Wedding use: Why are Pattamadai mats culturally important in weddings?",
+      "content": "**Answer:** Fine ceremonial mats can carry bride/groom names and are used as traditional gifts for weddings and special occasions.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 45
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_046",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Historical recognition: Was the craft recognized historically outside Pattamadai?",
+      "content": "**Answer:** A government GI compendium records that a superfine handwoven silk mat was sent to Queen Elizabeth II for her 1953 coronation. This is a documented historical claim in the Government of India compendium.\n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 46
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_047",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Modern science: Has Pattamadai mat been scientifically studied?",
+      "content": "**Answer:** Yes. The Department of Science & Technology reports research measuring acoustic properties of different mat densities, including 20, 50, 100 and 140 counts, and notes potential soundproofing applications.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 47
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_048",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Modern uses: What can Pattamadai mats be used for today?",
+      "content": "**Answer:** Traditional floor/seating and ceremonial uses continue; the DST research suggests acoustic/noise-control applications. Other modern products and formats are reported, but the GI craft itself is centered on mats.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 48
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_049",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Current GI recognition: Is the craft still recognized by the Government of India?",
+      "content": "**Answer:** Yes. The 2024 handicrafts award classification lists Pattamadai Pai (Pattamadai Mat) as a Tamil Nadu GI craft.\n**Source:** S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 49
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_050",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Current practitioner count: How many Pattamadai weavers are active now?",
+      "content": "**Answer:** No reliable current official total was found. An older ethnographic study found around 50 Labbai weavers regularly weaving at that time, but that is historical and must not be used as a 2026 count.\n**Source:** S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 50
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_051",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Women: What role do women play?",
+      "content": "**Answer:** Government DST documentation states that the process is carried out by women of Pattamadai and that the tradition largely involves women.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 51
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_052",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Knowledge transfer: How is weaving learned?",
+      "content": "**Answer:** Ethnographic research emphasizes embodied learning, situated practice and communication between learners and experienced weavers. It is not reducible to a written recipe.\n**Source:** S9",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 52
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_053",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Challenges: What is the biggest documented knowledge gap?",
+      "content": "**Answer:** Current official data on practitioner count, income, raw-material availability, apprenticeship numbers, exact loom configuration and current market economics are insufficient. Field interviews are needed.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "challenges",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 53
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_054",
+      "craft_id": "pattamadai_pai",
+      "title": "18. RAG Knowledge Summary - Sustainability: Is Pattamadai Pai eco-friendly?",
+      "content": "**Answer:** It uses a natural grass fibre and hand weaving, but an environmental lifecycle assessment was not located. Avoid claiming zero-impact or fully sustainable without evidence.\n**Source:** S2,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 54
+      }
+    },
+    {
+      "document_id": "DOC_PATTAMADAI_PAI_055",
+      "craft_id": "pattamadai_pai",
+      "title": "19. Research Limitations",
+      "content": "1. No reliable official 2026 practitioner count.\n2. Current raw-material supply, income and production-volume statistics were not found.\n3. Exact Pattamadai loom component names and edge-finishing methods need direct field verification; comparable NID kora-mat documentation is explicitly labelled as comparable.\n4. The Syed Khalifa Meeran origin narrative is a government craft-history account, not independently verified archival genealogy.\n5. No lifecycle assessment was found to support absolute sustainability claims.\n6. Production time varies by fineness; the Government GI compendium figures should not be converted into a fixed universal recipe.\n7. Current market economics and youth participation require field interviews.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Pattamadai Pai Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "craft_name": "Pattamadai Pai",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 55
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 55,
+    "craft": "pattamadai_pai",
+    "craft_name": "Pattamadai Pai",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "pattamadai_pai.md",
+    "source_json": "pattamadai_pai.json",
+    "notes": "Generated from real craft research files"
+  }
+}

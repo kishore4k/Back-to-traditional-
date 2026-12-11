@@ -1,0 +1,662 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_001",
+      "craft_id": "thanjavur_netti_works",
+      "title": "1. GI Identity",
+      "content": "- GI: **Thanjavur Netti Works**\n- Application: **423**\n- Status: **Registered**\n- Applicant: **Tamil Nadu Handicrafts Development Corporation (Poompuhar), Government of Tamil Nadu**\n- Filing: **22-05-2013**\n- Class: **20 — Handicraft (Pith works)**\n- Certificate: **367**, dated **14-09-2021**\n- Validity displayed: **21-05-2033**\n- Renewal documents visible: 2022 and 2023. [S1]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_002",
+      "craft_id": "thanjavur_netti_works",
+      "title": "2. Geography",
+      "content": "GI documentation identifies Thanjavur district as the core area, with Thanjavur and Kumbakonam important production centres and Pudukkottai/Mannargudi important raw-material/production contexts. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_003",
+      "craft_id": "thanjavur_netti_works",
+      "title": "3. History",
+      "content": "The GI Journal links the craft to ritual and religious needs, pith garlands and Mattu Pongal, and cites Tanjore Gazetteer records describing pith as an important historic industry. It also says Netti work existed during the Maratha period. No single founder or exact origin year is established. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_004",
+      "craft_id": "thanjavur_netti_works",
+      "title": "4. Material",
+      "content": "**Netti/Sholapith/Pith** is a milky-white, lightweight, porous material from a hydrophytic/wetland plant. The GI Journal uses both **Aeschynomene aspera** and **Aeschynomene indica** in different passages; KalaSetu preserves this discrepancy. [S2]\n\n### Quality grading\nGood pith is pure white, soft/smooth and free from cracks. Reddish-core, hard-bark and highly nodal material is described as poor and discarded. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_005",
+      "craft_id": "thanjavur_netti_works",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Netti/Sholapith | Primary craft material; sliced, carved and assembled. | Core | GI Journal |\n| Homemade paste | Joins pith substructures; GI Journal describes boiled/ground reed tendrils mixed with flour. | Adhesive | GI Journal |\n| Water colours | Optional colourful/realistic finishing. | Optional | GI Journal |\n| Wood/Plywood | Base/support for finished works. | Support | GI Journal |\n| Glass | Protective cover against dust and moisture. | Conservation | GI Journal |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_006",
+      "craft_id": "thanjavur_netti_works",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Long knife (Kathi) | Basic carving and slicing. | Core | GI Journal |\n| Small knife | Minute/detail carving. | Core | GI Journal |\n| Carborundum/Sana Kal | Sharpens knives. | Maintenance | GI Journal |\n| Scissors | Precise detailing and combinations. | Detailing | GI Journal |\n| Geometry box | Measurement and precise details. | Layout | GI Journal |\n| Glass cutter | Cuts protective display glass. | Display | GI Journal |\n| Silicon carbide stone | Sharpens knives, chisels, blades and plane iron. | Maintenance | GI Journal |\n| Small weight | Presses structures while adhesive binds. | Assembly | GI Journal |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_007",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - ### Step 1: Collect and dry pith",
+      "content": "**Explanation:** Collect reeds from wetland/lake environments; dry them and handle as lightweight raw material.\n**Materials:** Netti reed\n**Tools:** Collection tools\n**Technique:** Raw-material collection\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_008",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 2: Remove brown outer cover",
+      "content": "**Explanation:** Slice away the brown outer skin to expose the usable white pith.\n**Materials:** Netti\n**Tools:** Long knife\n**Technique:** Peeling\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_009",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 3: Grade the pith",
+      "content": "**Explanation:** Select ivory-white, soft material with minimal cracks; discard reddish, hard, highly nodal material.\n**Materials:** Netti\n**Tools:** Visual inspection\n**Technique:** Quality grading\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_010",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 4: Slice uniformly",
+      "content": "**Explanation:** Cut pith into equal dimensions so repeated structural components assemble evenly.\n**Materials:** Netti\n**Tools:** Long/small knife\n**Technique:** Precision slicing\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_011",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 5: Prepare design components",
+      "content": "**Explanation:** Use drawings/photos and measurements to cut substructures for the required model.\n**Materials:** Netti; design reference\n**Tools:** Pencil; geometry tools; knives\n**Technique:** Layout/component forming\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_012",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 6: Prepare homemade paste",
+      "content": "**Explanation:** The GI Journal describes boiled, ground reed tendrils mixed with flour as the adhesive paste.\n**Materials:** Reed tendrils; flour\n**Tools:** Grinding/cooking vessels\n**Technique:** Adhesive preparation\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_013",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 7: Assemble substructures",
+      "content": "**Explanation:** Glue individual pith components together; a small weight can press the structures while binding.\n**Materials:** Pith components; paste\n**Tools:** Small weight\n**Technique:** Assembly\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_014",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 8: Build the model",
+      "content": "**Explanation:** Construct the sculpture or miniature, including temple elements such as gopuram structures and kalasam.\n**Materials:** Assembled pith\n**Tools:** Knives; scissors\n**Technique:** Sculptural construction\n**Time:** Small figure ~1 day; detailed idol ~10–12 days; place/temple set ~1 month (GI Journal examples)\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_015",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 9: Fine-detail and finish",
+      "content": "**Explanation:** Give final carving/detailing; the GI Journal also describes final sanding.\n**Materials:** Pith model\n**Tools:** Small knife; sandpaper\n**Technique:** Fine carving\n**Time:** Product-dependent\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_016",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 10: Optional colouring",
+      "content": "**Explanation:** Some works are painted with bright water colours for colourful/realistic appearance.\n**Materials:** Water colours\n**Tools:** Brushes\n**Technique:** Colour finishing\n**Time:** Optional\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_017",
+      "craft_id": "thanjavur_netti_works",
+      "title": "7. StepbyStep Manufacturing - Step 11: Mount and protect",
+      "content": "**Explanation:** Fix the finished work to a wooden/plywood base and cover with glass to protect against dust and moisture.\n**Materials:** Wood/plywood; glass\n**Tools:** Glass cutter; display hardware\n**Technique:** Conservation/display\n**Time:** Not specified\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_018",
+      "craft_id": "thanjavur_netti_works",
+      "title": "8. Signature Techniques",
+      "content": "- Uniform pith slicing\n- Knife carving\n- Modular pith assembly\n- Temple architectural miniature construction\n- Protective glass display",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_019",
+      "craft_id": "thanjavur_netti_works",
+      "title": "9. Design & Iconography",
+      "content": "- Brihadeeshwara/Thanjavur Big Temple miniatures\n- Hindu idols\n- Garlands\n- Door hangings\n- Gopuram and kalasam\n- Nandi and other sculptural forms\n- Rural and urban place miniatures\n- Decorative showpieces [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_020",
+      "craft_id": "thanjavur_netti_works",
+      "title": "10. Traditional & Modern Uses",
+      "content": "**Traditional:** Mattu Pongal garlands; ritual/religious objects; temple-related decoration.\n\n**Modern/documented:** Temple miniatures; idols; door hangings; decorative showpieces; place/landscape miniatures; lighted miniature displays; gift/display objects. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_021",
+      "craft_id": "thanjavur_netti_works",
+      "title": "11. Artisan Knowledge & Quality Control",
+      "content": "The GI Journal documents hereditary/Guru-Shishya transmission. Master artisans traditionally guide practice, and an independent inspection body is described with government, Poompuhar, Development Commissioner, District Industries Officer, Fine Arts College and four artisan representatives. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_022",
+      "craft_id": "thanjavur_netti_works",
+      "title": "12. Conservation",
+      "content": "Because pith is delicate and brittle, finished pieces are generally mounted on a wooden/plywood base and protected with glass against dust and moisture. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_023",
+      "craft_id": "thanjavur_netti_works",
+      "title": "13. Current Status",
+      "content": "GI Application 423 is displayed as Registered with validity through 21-05-2033. Government handicrafts award documentation in 2025 lists Thanjavur Netti Works as a GI craft. No reliable 2026 official artisan census was established. [S1,S4]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_024",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - ### GI identity: What is the GI status?",
+      "content": "**Answer:** Application 423; Registered; Tamil Nadu Handicrafts Development Corporation (Poompuhar) as applicant; Class 20; Handicraft (Pith works); Certificate 367 dated 14-09-2021; validity displayed through 21-05-2033.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_025",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Material: What is Netti?",
+      "content": "**Answer:** A lightweight, milky-white, porous pith from a hydrophytic/wetland plant. The GI Journal uses both Aeschynomene aspera and Aeschynomene indica in different passages, so KalaSetu preserves the discrepancy.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_026",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Geography: Where is it produced?",
+      "content": "**Answer:** GI documentation identifies Thanjavur district as the core area, with Thanjavur and Kumbakonam important production centres and Pudukkottai/Mannargudi important raw-material/production contexts.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_027",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - History: How old is it?",
+      "content": "**Answer:** The GI Journal links it to ritual/religious needs, Mattu Pongal garlands and records pith work during the Maratha period. No exact founder or single origin year is established.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_028",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Quality: How is good pith selected?",
+      "content": "**Answer:** Good pith is pure white, soft/smooth and free from cracks; reddish-core, hard-bark and highly nodal material is described as poor and discarded.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_029",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Process: How is a miniature made?",
+      "content": "**Answer:** Collect/dry reed → remove brown cover → grade white pith → slice uniformly → design components → prepare paste → assemble → carve/build → finish → optionally colour → mount and protect with glass.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_030",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Time: How long does it take?",
+      "content": "**Answer:** The GI Journal gives examples: about one day for small figures, 10–12 days for a detailed idol, and about one month for a set of place/temple art pieces.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_031",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Tools: What tools are central?",
+      "content": "**Answer:** Long knife, small knife, carborundum/sana kal, scissors, geometry box, glass cutter, silicon carbide sharpening stone, small assembly weight and homemade paste.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_032",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Uses: What are the uses?",
+      "content": "**Answer:** Mattu Pongal garlands and religious objects historically; documented products include temple miniatures, idols, garlands, door hangings, showpieces and place/urban miniatures.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_033",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Preservation: Why is glass used?",
+      "content": "**Answer:** Because pith is delicate and brittle; the GI Journal says finished works are generally mounted on wood/plywood and covered with glass to protect against dust and moisture.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_034",
+      "craft_id": "thanjavur_netti_works",
+      "title": "14. RAG Q&A - Artisan knowledge: How is knowledge transferred?",
+      "content": "**Answer:** The GI Journal describes hereditary transfer and Guru-Shishya transmission, with master artisans providing internal inspection/guidance.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_035",
+      "craft_id": "thanjavur_netti_works",
+      "title": "15. Research Limitations",
+      "content": "- GI Journal uses both Aeschynomene aspera and Aeschynomene indica.\n- Authorized-user entries are not a current artisan census.\n- Production times are source-specific examples, not universal durations.\n- Exact adhesive formulation beyond the GI description was not established.\n- Modern commercial use of the word 'netti' can be broader than the GI-defined craft.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_NETTI_WORKS_036",
+      "craft_id": "thanjavur_netti_works",
+      "title": "16. References",
+      "content": "- **[S1] Quality A — IP India GI Registry — Application 423** — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/423\n- **[S2] Quality A — GI Journal No. 129 — Thanjavur Netti Works** — https://www.origin-gi.com/wp-content/uploads/2022/02/compilation_india_423-thanjavurnettiworks_8-13.pdf\n- **[S3] Quality A — State-wise Registered GI of India** — https://www.ipindia.gov.in/writereaddata/Portal/Images/pdf/State_wise_Registered_GI_of_India_26_07_2024.pdf\n- **[S4] Quality A — Handicrafts Awards 2024 GI craft list** — https://handicrafts.gov.in/cmsupload/03262025102630Final%20Handicrafts%20Award%202024%20letter%20dated.pdf",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Netti Works Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Netti Works",
+        "category": "Pith / Plant-fibre handicraft",
+        "language": "English",
+        "section_index": 36
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 36,
+    "craft": "thanjavur_netti_works",
+    "craft_name": "Thanjavur Netti Works",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "thanjavur_netti_works.md",
+    "source_json": "thanjavur_netti_works.json",
+    "notes": "Generated from real craft research files"
+  }
+}

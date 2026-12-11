@@ -1,0 +1,97 @@
+{
+  "evaluation_questions": [
+    {
+      "id": "Q001",
+      "question": "What is Kalamkari?",
+      "expected_knowledge_area": "overview",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q002",
+      "question": "What materials are used in Kalamkari?",
+      "expected_knowledge_area": "materials",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q003",
+      "question": "What tools are used in Kalamkari?",
+      "expected_knowledge_area": "tools",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q004",
+      "question": "What is Srikalahasti Kalamkari?",
+      "expected_knowledge_area": "styles",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q005",
+      "question": "What is Machilipatnam Kalamkari?",
+      "expected_knowledge_area": "styles",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q006",
+      "question": "What natural dyes are used in Kalamkari?",
+      "expected_knowledge_area": "natural_dyes",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q007",
+      "question": "How is the fabric prepared for Kalamkari?",
+      "expected_knowledge_area": "preparation",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q008",
+      "question": "What is the cultural significance of Kalamkari?",
+      "expected_knowledge_area": "cultural_significance",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q009",
+      "question": "What is the difference between Srikalahasti and Machilipatnam styles?",
+      "expected_knowledge_area": "styles",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q010",
+      "question": "How long does it take to make a Kalamkari piece?",
+      "expected_knowledge_area": "process",
+      "has_answer": true,
+      "craft_id": "kalamkari"
+    },
+    {
+      "id": "Q011",
+      "question": "Who invented quantum computing?",
+      "expected_knowledge_area": "none",
+      "has_answer": false,
+      "craft_id": null,
+      "notes": "This question is completely outside the knowledge base and should return a 'not found' response"
+    },
+    {
+      "id": "Q012",
+      "question": "How do I cook pasta?",
+      "expected_knowledge_area": "none",
+      "has_answer": false,
+      "craft_id": null,
+      "notes": "Unrelated question to test retrieval boundaries"
+    }
+  ],
+  "metadata": {
+    "total_questions": 12,
+    "answerable": 10,
+    "unanswerable": 2,
+    "purpose": "Testing knowledge retrieval and hallucination control",
+    "created_at": "2026-10-05"
+  }
+}

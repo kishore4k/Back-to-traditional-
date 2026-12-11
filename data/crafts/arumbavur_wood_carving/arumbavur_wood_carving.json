@@ -1,0 +1,840 @@
+{
+  "craft_id": "arumbavur_wood_carving",
+  "craft_name": "Arumbavur Wood Carving",
+  "category": "Wood carving / handicraft",
+  "gi_status": "Registered as Arumbavur Wood Carving, GI Application No. 429, Class 20, Certificate No. 368, certificate date 14-09-2021, registration valid to 04-07-2033; GI geographical area listed as Tamil Nadu.",
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Perambalur",
+    "taluk": "Veppanthattai",
+    "village_or_town": "Arumbavur",
+    "craft_cluster": "Arumbavur and surrounding Veppanthattai Taluk; Thaluthalai/SIDCO Estate is also documented in artisan/GI addresses."
+  },
+  "history": "Government and GI sources state that the artisan settlement at Arumbavur developed around 250 years ago. The GI statement says the community originated in Madurai and historically travelled to temple sites to construct temple cars before settling in Arumbavur. It also records workshop development in the 1950s. These are GI-application/government-published historical claims; the exact first settlement event was not independently reconstructed from archival primary sources.",
+  "origin": "The GI application states that the wood-carving community originated in Madurai, historically moved between temple sites for temple-car commissions, and later settled in Arumbavur around 250 years ago. It says the artisans were predominantly Boyar community. Preserve these as source-attributed historical claims.",
+  "evolution": "The craft evolved from a temple-car and religious-sculpture tradition into a broader repertoire of full-image statues, bas-reliefs, panels, vahanas, temple interiors, doors, furniture, replicas and decorative products. Traditional chisels remain central, while the GI tool inventory also records modern workshop tools. Current reporting documents wider domestic and international markets.",
+  "current_status": "GI registered and supported by government handicrafts infrastructure. Government-linked CFC/SFURTI records list 200 artisans for the Arumbavur wood-carving cluster/facility. A March 2025 report states over 250 families continue the craft. These are different measures and should not be combined into one practitioner count. Reported challenges include rising wood costs and need for stronger promotion. Artisan reporting indicates youth interest and post-GI business growth.",
+  "materials": [
+    [
+      "Vaagai / Indian siris",
+      "Albizia lebbeck",
+      "Documented carving wood; temple vahanas in GI statement",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Mavilangam",
+      "Crataeva religiosa / roxburghii (GI wording)",
+      "Sculptural carving wood",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Athi",
+      "Ficus racemosa",
+      "Sculptural carving; temple vahanas",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Mango",
+      "Mangifera indica",
+      "Sculptural carving",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Rosewood",
+      "Dalbergia sissoo (GI wording)",
+      "Heavy, polishable carving wood",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Iluppai / Mahua",
+      "Madhuca longifolia",
+      "Temple-car wood in GI statement",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Teak",
+      "Tectona grandis",
+      "Carving and temple-car work; customer may supply teak",
+      "Traditional/modern market",
+      "S4"
+    ],
+    [
+      "Vengai",
+      "Documented local name; species not stated in GI journal passage",
+      "Local wood used by artisans",
+      "Traditional",
+      "S2, S3"
+    ],
+    [
+      "Neem / Vembu",
+      "Azadirachta indica",
+      "Sculptural wood in GI application",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Paints / natural colours",
+      "—",
+      "Surface finishing and visual detailing",
+      "Traditional + modern",
+      "S2, S3, S9"
+    ],
+    [
+      "Lacquer / antique finish",
+      "—",
+      "Protective/decorative finishing",
+      "Traditional/adapted",
+      "S4"
+    ],
+    [
+      "Limestone coating",
+      "—",
+      "Undercoat before enamel in TN district description",
+      "Modern/adapted",
+      "S2"
+    ]
+  ],
+  "tools": [
+    [
+      "Uli / chisel",
+      "Uli",
+      "Primary carving, shaping and detailing; multiple profiles/sizes",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Thulavu uli",
+      "—",
+      "Carving",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Aenthal uli",
+      "—",
+      "Carving",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Seruva uli",
+      "—",
+      "Carving",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Tiruppu uli",
+      "—",
+      "Turning screw",
+      "Traditional/adapted",
+      "S4"
+    ],
+    [
+      "Sitra uli",
+      "—",
+      "Small-idol carving",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Ezhuppu uli",
+      "—",
+      "Smoothing/levelling",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Keethu uli",
+      "—",
+      "Light incisions",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Patta uli",
+      "—",
+      "Flat/broad chisel",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Dokku uli",
+      "—",
+      "Small chisel",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Tachchu uli",
+      "—",
+      "Pointed chisel",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Suthiyal",
+      "Hammer",
+      "Striking chisels",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Vaal / Rambam",
+      "Hand saw",
+      "Sizing/cutting wood",
+      "Traditional",
+      "S4"
+    ],
+    [
+      "Ruler / measuring tape / scales",
+      "—",
+      "Geometric measurement and scale",
+      "Traditional/adapted",
+      "S4"
+    ],
+    [
+      "Dividers / T-square",
+      "—",
+      "Measurement and layout",
+      "Traditional/adapted",
+      "S4"
+    ],
+    [
+      "Files",
+      "—",
+      "Surface/detail work",
+      "Traditional/adapted",
+      "S4"
+    ],
+    [
+      "Sandpaper",
+      "—",
+      "Smoothing and polishing",
+      "Traditional/adapted",
+      "S2, S4"
+    ],
+    [
+      "Drilling machine",
+      "—",
+      "Listed in GI tool inventory; exact stage not specified",
+      "Modern",
+      "S4"
+    ],
+    [
+      "Puffing machine",
+      "—",
+      "Listed in GI tool inventory; exact stage not specified",
+      "Modern",
+      "S4"
+    ],
+    [
+      "Screwdrivers / spanners / cutting pliers",
+      "—",
+      "Assembly/utility workshop tasks; exact craft stage not fully specified",
+      "Modern/adapted",
+      "S4"
+    ]
+  ],
+  "preparation": [
+    "Select timber according to intended sculpture and scale.",
+    "Naturally season the wood; exact duration is not standardized in reviewed sources.",
+    "Measure geometric proportions and prepare design.",
+    "Prepare appropriate chisel profiles and cutting/measuring tools.",
+    "Transfer layout to wood using chalk."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "1. Select the wood block",
+      "detailed_explanation": "The GI statement says block dimensions depend on the sculpture. Wood choice is linked to the intended object and required size. Customer-supplied teak/rosewood may be used in specific orders.",
+      "materials_used": "Selected timber",
+      "tools_used": "Measuring tools",
+      "technique": "Wood selection and dimensional planning",
+      "approximate_time": "Not verified",
+      "important_conditions": "The block must be appropriate to the intended form and scale.",
+      "common_problems": "Poor wood selection can create later carving or durability problems; exact corrective rules require artisan interview.",
+      "craftsperson_skill": "Judging grain, size and suitability.",
+      "source": "S2, S4"
+    },
+    {
+      "step": 2,
+      "name": "2. Season the timber",
+      "detailed_explanation": "The GI application describes natural seasoning by exposure to changing weather conditions. It also states that Shilpa Shastra guidance concerns timber felling seasons and seasoning to reduce cracking and unequal drying.",
+      "materials_used": "Wood block",
+      "tools_used": "Drying/seasoning environment",
+      "technique": "Natural seasoning",
+      "approximate_time": "No universal duration verified",
+      "important_conditions": "Moisture condition must be suitable for carving.",
+      "common_problems": "Cracking/unequal drying are explicitly identified as risks in the GI statement.",
+      "craftsperson_skill": "Recognising suitable seasoned timber.",
+      "source": "S4"
+    },
+    {
+      "step": 3,
+      "name": "3. Size and cut the block",
+      "detailed_explanation": "The first formal production step in the GI statement is sizing and cutting the wood as required.",
+      "materials_used": "Seasoned wood",
+      "tools_used": "Saw / Vaal / Rambam; measuring tools",
+      "technique": "Sizing and cutting",
+      "approximate_time": "Not verified",
+      "important_conditions": "Dimensions depend on the sculpture.",
+      "common_problems": "Exact cutting allowance and correction procedure not verified.",
+      "craftsperson_skill": "Accurate sizing without compromising the design.",
+      "source": "S4"
+    },
+    {
+      "step": 4,
+      "name": "4. Transfer the design",
+      "detailed_explanation": "A layout of the design is drawn on the cut wood using chalk. The GI statement emphasizes geometric proportions and scale.",
+      "materials_used": "Cut wood; chalk",
+      "tools_used": "Chalk; ruler, scale, divider, T-square",
+      "technique": "Layout / marking",
+      "approximate_time": "Not verified",
+      "important_conditions": "Proportions must correspond to the intended sculpture.",
+      "common_problems": "Specific layout errors/corrections not publicly documented.",
+      "craftsperson_skill": "Understanding iconographic proportions and spatial layout.",
+      "source": "S2, S4"
+    },
+    {
+      "step": 5,
+      "name": "5. Rough carving",
+      "detailed_explanation": "Wood is chiselled along the layout to create the rough sculpture. This establishes the major masses and silhouette.",
+      "materials_used": "Wood block",
+      "tools_used": "Chisels / Uli; hammer",
+      "technique": "Rough carving",
+      "approximate_time": "Not verified",
+      "important_conditions": "The carver must preserve enough wood for later detailing.",
+      "common_problems": "Exact safe-removal sequence is artisan knowledge not adequately documented.",
+      "craftsperson_skill": "Controlled material removal and grain awareness.",
+      "source": "S2, S4"
+    },
+    {
+      "step": 6,
+      "name": "6. Smooth and refine",
+      "detailed_explanation": "Smaller chisels are used to smooth the rough form and carve finer details. The GI statement lists many chisel profiles for different jobs.",
+      "materials_used": "Partially carved sculpture",
+      "tools_used": "Smaller chisels / specialist Uli",
+      "technique": "Refining and detailing",
+      "approximate_time": "Not verified",
+      "important_conditions": "Fine details require controlled cuts.",
+      "common_problems": "Specific error-recovery methods not verified.",
+      "craftsperson_skill": "Fine motor control and tool selection.",
+      "source": "S2, S4"
+    },
+    {
+      "step": 7,
+      "name": "7. Add ornamental/details",
+      "detailed_explanation": "Current reporting describes jewellery and other small details being added before the face is sculpted; the GI specification also lists elaborate deity, floral and mythological motifs.",
+      "materials_used": "Carved sculpture",
+      "tools_used": "Fine chisels; measuring/detail tools",
+      "technique": "Detail carving",
+      "approximate_time": "Not verified",
+      "important_conditions": "Details must remain structurally supported.",
+      "common_problems": "No standardized public defect/correction guide found.",
+      "craftsperson_skill": "Iconographic and ornamental knowledge.",
+      "source": "S9, S4"
+    },
+    {
+      "step": 8,
+      "name": "8. Sculpt the face",
+      "detailed_explanation": "The 2025 artisan report identifies face carving as the most important and defining feature in its four-step summary.",
+      "materials_used": "Carved figure",
+      "tools_used": "Fine chisels",
+      "technique": "Facial modelling",
+      "approximate_time": "Not verified",
+      "important_conditions": "Expression and proportion are critical.",
+      "common_problems": "Exact facial proportion rules vary by iconographic subject and require artisan documentation.",
+      "craftsperson_skill": "High-level sculptural judgement.",
+      "source": "S9"
+    },
+    {
+      "step": 9,
+      "name": "9. Sand and polish",
+      "detailed_explanation": "The GI process states that the sculpture is polished with sandpaper to obtain a smooth finish.",
+      "materials_used": "Completed carving",
+      "tools_used": "Sandpaper",
+      "technique": "Smoothing/polishing",
+      "approximate_time": "Not verified",
+      "important_conditions": "Surface must be sufficiently refined before finishing.",
+      "common_problems": "Specific grit sequence not verified.",
+      "craftsperson_skill": "Surface judgement and finishing skill.",
+      "source": "S2, S4"
+    },
+    {
+      "step": 10,
+      "name": "10. Apply finish",
+      "detailed_explanation": "The GI process records natural colours, lacquer or antique finish. The Perambalur district page also records natural colours, antique finish and enamel paint preceded by limestone.",
+      "materials_used": "Smoothed sculpture",
+      "tools_used": "Brushes; finishing materials",
+      "technique": "Painting / lacquer / antique finish",
+      "approximate_time": "Not verified",
+      "important_conditions": "Finish depends on product specification.",
+      "common_problems": "Exact coating sequence and drying times not universally verified.",
+      "craftsperson_skill": "Colour, finish and detail control.",
+      "source": "S2, S4, S9"
+    },
+    {
+      "step": 11,
+      "name": "11. Final inspection / assembly",
+      "detailed_explanation": "The public sources do not provide a standardized final inspection checklist. Temple-car work additionally requires structural weight distribution and assembly, with GI documentation describing base logs called Boothapaar.",
+      "materials_used": "Finished component / temple-car sections",
+      "tools_used": "Measuring/assembly tools",
+      "technique": "Quality inspection and assembly",
+      "approximate_time": "Not verified",
+      "important_conditions": "Large architectural pieces require structural judgement.",
+      "common_problems": "Formal workshop QC criteria not found.",
+      "craftsperson_skill": "Structural and visual quality judgement.",
+      "source": "S2, S4"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Natural timber seasoning",
+      "description": "Natural seasoning before carving; GI statement links seasoning with reducing cracking and unequal drying.",
+      "importance": "Wood stability.",
+      "skill_level": "High",
+      "source": "S4"
+    },
+    {
+      "name": "Chalk layout",
+      "description": "Design transferred onto wood using chalk and geometric measurement.",
+      "importance": "Controls proportions and carving boundaries.",
+      "skill_level": "High",
+      "source": "S2, S4"
+    },
+    {
+      "name": "Rough carving",
+      "description": "Major wood removal along the design layout.",
+      "importance": "Establishes the main form.",
+      "skill_level": "High",
+      "source": "S4"
+    },
+    {
+      "name": "Fine chiselling",
+      "description": "Smaller/specialized chisels create details.",
+      "importance": "Defines iconography and ornament.",
+      "skill_level": "Very high",
+      "source": "S2, S4"
+    },
+    {
+      "name": "Bas-relief carving",
+      "description": "Relief designs carved onto a wood surface.",
+      "importance": "Important GI product category.",
+      "skill_level": "High",
+      "source": "S4"
+    },
+    {
+      "name": "Full-image carving",
+      "description": "Three-dimensional image carved from the block.",
+      "importance": "Core sculptural category.",
+      "skill_level": "Very high",
+      "source": "S4"
+    },
+    {
+      "name": "Hand finishing",
+      "description": "Sandpaper polishing followed by natural colour, lacquer or antique finish.",
+      "importance": "Final surface quality.",
+      "skill_level": "High",
+      "source": "S2, S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "No standardized public list of carving mistakes/corrections was verified.",
+      "why_it_happens": "Public sources document process but not workshop troubleshooting in sufficient detail.",
+      "how_experienced_craftsperson_avoids_it": "Requires field interview.",
+      "corrective_method": "Requires field interview.",
+      "source": "Research limitation"
+    }
+  ],
+  "cultural_significance": "The craft is closely associated with temple architecture, deity iconography, temple chariots, vahanas and ritual objects. The GI statement describes temple-car iconographic layers and the use of Boothapaar logs to support the structure. Government sources state that artisans follow Shilpa Shastra principles.",
+  "traditional_uses": [
+    "Temple chariots/rathas",
+    "Temple vahanas",
+    "Deity sculptures",
+    "Temple doors and panels",
+    "Puja-room interiors and mandapas",
+    "Temple architectural woodwork",
+    "Bas-relief panels",
+    "Ritual/processional objects",
+    "Household doors and furniture"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "S. Vasu",
+      "location": "Arumbavur",
+      "experience": "The 2025 report identifies him as 31 and says his family has done various wood carving for 50 years; he learned while in school.",
+      "knowledge": "He and his brothers continued the family business after their father's death. He reported choosing the craft over engineering job offers because he did not want the tradition to perish, and said many young people were showing interest.",
+      "source": "S9",
+      "type": "ARTISAN-REPORTED"
+    },
+    {
+      "name": "S. Mahendran",
+      "location": "Arumbavur",
+      "experience": "Not verified",
+      "knowledge": "Reported that Arumbavur sculptors make idols, toys, bells and large temple chariots, often sold to temples for rituals and processions. He also identified increased raw-material costs as a challenge.",
+      "source": "S9",
+      "type": "ARTISAN-REPORTED"
+    },
+    {
+      "name": "P. Murugesan",
+      "location": "SIDCO Colony, Thazhuthalai, Arumbavur, Veppanthattai, Perambalur",
+      "experience": "Listed by the Development Commissioner (Handicrafts) as a wood-carving artisan in the 2018 Selected Master Craftsmen list; the list marks him with award status 'SA'.",
+      "knowledge": "The public award list confirms his craft, identity and Arumbavur-area address but does not provide a detailed technical interview.",
+      "source": "S8",
+      "type": "VERIFIED artisan record"
+    },
+    {
+      "name": "M. Manikandan",
+      "location": "Arumbavur, Veppanthattai",
+      "experience": "Current GI authorized user record.",
+      "knowledge": "The GI Registry identifies him as Authorized User No. AU/42740/GI/429/1. No public technical interview was located.",
+      "source": "S1",
+      "type": "VERIFIED artisan record"
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "description": "Arumbavur carving/product images",
+        "source": "Arumbavur Udaya Wood Carvings",
+        "url": "https://www.arumbavurwoodcarvings.com/",
+        "license": "Not verified",
+        "usage": "Reference/source link unless permission is obtained."
+      },
+      {
+        "description": "Arumbavur wood carving images",
+        "source": "Perambalur District Administration, Government of Tamil Nadu",
+        "url": "https://perambalur.nic.in/arumbavur_wood_carving/",
+        "license": "Not independently verified",
+        "usage": "Prefer source link/permission before republication."
+      },
+      {
+        "description": "Arumbavur carving detail",
+        "source": "Development Commissioner (Handicrafts), Ministry of Textiles",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Wood/Wood_carving/Arumbavur_Wood_Carvings/ArumbavurWoodCarvingsWebPage.html",
+        "license": "Not independently verified",
+        "usage": "Prefer source link/permission before republication."
+      }
+    ],
+    "videos": [
+      {
+        "title": "The greatness of Arumbavur wood carvings",
+        "channel": "News7 Tamil",
+        "url": "https://www.youtube.com/watch?v=Wfr3kq7kdMA",
+        "date": "2015-02-10",
+        "duration": "Not visible in retrieved result",
+        "demonstrates": "Arumbavur wood carving reportage",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Wood Carving Statue Place Vlog in Tamil — UDAYA WOOD CRAFTS",
+        "channel": "Anitha Samy's World",
+        "url": "https://www.youtube.com/watch?v=vrW5nk96bAs",
+        "date": "2019-09-12",
+        "duration": "Not visible in retrieved result",
+        "demonstrates": "Workshop/product visual evidence",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Arumbavur Wood Carvings workshop media",
+        "channel": "Udaya Wood Carvings / linked media",
+        "url": "https://www.arumbavurwoodcarvings.com/home",
+        "date": "Current page accessed 2026-10-05",
+        "duration": "Not verified",
+        "demonstrates": "Embedded Sun News, News7 Tamil and Vendhar TV coverage",
+        "actual_craft_production": true
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "S1",
+      "quality": "A",
+      "title": "Arumbavur Wood Carving — GI Search Details",
+      "organization": "Intellectual Property India, Government of India",
+      "date": "Current record accessed 05-10-2026",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/429",
+      "use": "GI status, application, class, applicants, geographical area, certificate and validity, authorized user."
+    },
+    {
+      "id": "S2",
+      "quality": "A",
+      "title": "Arumbavur Wood Carving — Perambalur District",
+      "organization": "Government of Tamil Nadu, Perambalur District",
+      "date": "Current page accessed 05-10-2026",
+      "url": "https://perambalur.nic.in/arumbavur_wood_carving/",
+      "use": "Location, history framing, products, woods, process, Shilpa Shastra, temple-car description."
+    },
+    {
+      "id": "S3",
+      "quality": "A",
+      "title": "Arumbavur Wood Carvings",
+      "organization": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "date": "Current craft portal page accessed 05-10-2026",
+      "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Wood/Wood_carving/Arumbavur_Wood_Carvings/ArumbavurWoodCarvingsWebPage.html",
+      "use": "History, woods, chisels, sandpaper, chalk and process summary."
+    },
+    {
+      "id": "S4",
+      "quality": "A",
+      "title": "GI Journal No. 129 — Application 429, Arumbavur Wood Carvings",
+      "organization": "Geographical Indications Registry, Government of India",
+      "date": "10-01-2020",
+      "url": "https://www.origin-gi.com/wp-content/uploads/2022/02/compilation_india_429-arumbavurwoodcarvings_14-20.pdf",
+      "use": "Detailed GI statement of case: materials, product types, temple cars, tools, production process, geographical area, origin history, artisan families and inspection structure."
+    },
+    {
+      "id": "S5",
+      "quality": "A",
+      "title": "Common Facility Centre — Arumbavur, Perambalur",
+      "organization": "Tamil Nadu Handicrafts Development Corporation / Poompuhar",
+      "date": "Current PDF accessed 05-10-2026",
+      "url": "https://tnhdc.poompuhar.com/downloads/CFC.pdf",
+      "use": "CFC for wood carving; 200 artisans; construction completed and machinery procurement status."
+    },
+    {
+      "id": "S6",
+      "quality": "A",
+      "title": "SFURTI Cluster Status — Arumbavur Wood Carving Cluster",
+      "organization": "Ministry-linked SFURTI cluster information",
+      "date": "Updated to 31-05-2024",
+      "url": "https://itcot.com/webroot/img/SFURTI%20CLUSTERS-%20updated%20as%20on%2031.05.2024.pdf",
+      "use": "Cluster listing, products and 200 artisan count; status completed."
+    },
+    {
+      "id": "S7",
+      "quality": "A",
+      "title": "Final Handicrafts Award 2024 — GI craft list",
+      "organization": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "date": "2025 publication",
+      "url": "https://handicrafts.gov.in/cmsUpload/20250403102543Final%20Handicrafts%20Award%202024%20letter%20dated.pdf",
+      "use": "Confirms Arumbavur Wood Carvings as a GI wood-carving craft in 2024 awards documentation."
+    },
+    {
+      "id": "S8",
+      "quality": "A",
+      "title": "Selected Master Craftsmen List 2018",
+      "organization": "Office of Development Commissioner (Handicrafts), Ministry of Textiles",
+      "date": "2018 list; accessed 05-10-2026",
+      "url": "https://handicrafts.nic.in/cmsUpload/20180104172827SKMList2018.pdf",
+      "use": "Named Arumbavur wood-carving artisan P. Murugesan, award/status and Arumbavur address."
+    },
+    {
+      "id": "S9",
+      "quality": "B",
+      "title": "Arumbavur's claim to fame",
+      "organization": "The New Indian Express",
+      "date": "31-03-2025",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2025/Mar/31/arumbavurs-claim-to-fame",
+      "use": "Current artisan interviews, 250-family claim, process summary, markets, challenges, women’s work and youth transmission."
+    },
+    {
+      "id": "S10",
+      "quality": "B",
+      "title": "Arumbavur artisans stay true to craft",
+      "organization": "The New Indian Express",
+      "date": "16-07-2023",
+      "url": "https://www.newindianexpress.com/amp/story/good-news/2023/Jul/16/arumbavur-artisans-stay-true-to-craft-2595388.html",
+      "use": "Artisan interview, materials and post-GI market assessment."
+    },
+    {
+      "id": "S11",
+      "quality": "B",
+      "title": "The greatness of Arumbavur wood carvings",
+      "organization": "News7 Tamil",
+      "date": "10-02-2015",
+      "url": "https://www.youtube.com/watch?v=Wfr3kq7kdMA",
+      "use": "Supporting visual/reportage evidence of Arumbavur carving."
+    },
+    {
+      "id": "S12",
+      "quality": "C",
+      "title": "Arumbavur Wood Carvings",
+      "organization": "Sahasa / Lakshmi Subramanian",
+      "date": "20-04-2021",
+      "url": "https://sahasa.in/2021/04/20/arumbavur-wood-carvings/",
+      "use": "Secondary synthesis of woods, products, temple-car structure and process; used only where it aligns with GI/TN government evidence."
+    },
+    {
+      "id": "S13",
+      "quality": "C",
+      "title": "Arumbavur Udaya Wood Carvings",
+      "organization": "Arumbavur Udaya Wood Carvings",
+      "date": "Current website accessed 05-10-2026",
+      "url": "https://www.arumbavurwoodcarvings.com/",
+      "use": "Workshop-level visual evidence and current product examples; not used for historical claims."
+    }
+  ],
+  "rag_questions": [
+    {
+      "topic": "Location",
+      "question": "Where is Arumbavur Wood Carving traditionally practiced?",
+      "answer": "Arumbavur and surrounding areas of Veppanthattai Taluk, Perambalur District, Tamil Nadu. The GI statement specifies Arumbavur and around Veppanthattai Taluk; the legal GI geographical area is Tamil Nadu.",
+      "source": "S1, S4"
+    },
+    {
+      "topic": "GI",
+      "question": "Does Arumbavur Wood Carving have a GI registration?",
+      "answer": "Yes. GI Application No. 429 is registered as Arumbavur Wood Carving, Class 20, Certificate No. 368, dated 14-09-2021, valid to 04-07-2033.",
+      "source": "S1"
+    },
+    {
+      "topic": "Applicants",
+      "question": "Who applied for the GI?",
+      "answer": "Tamil Nadu Handicrafts Development Corporation Limited (Poompuhar), Arumbavur Wood Carvers Handicrafts Industrial Cooperative Society Limited, and Arumbavur Temple Car and Woodcarving Artisans Welfare Society.",
+      "source": "S1"
+    },
+    {
+      "topic": "History",
+      "question": "How old is the settlement tradition?",
+      "answer": "The Tamil Nadu district site and GI statement say a cluster of artisans settled in Arumbavur around 250 years ago. The GI statement also traces the artisans' origin to Madurai and describes earlier mobile temple-car work.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Origin",
+      "question": "What is the historical origin claim?",
+      "answer": "The GI application states that the community of wood carvers originated in Madurai and historically travelled to temple sites to construct temple cars before settling in Arumbavur. This is a GI-application historical claim, not independently reconstructed here from archival primary sources.",
+      "source": "S4"
+    },
+    {
+      "topic": "Community",
+      "question": "Which community is named in the GI application?",
+      "answer": "The GI statement says the artisans were predominantly from the Boyar community. This should be preserved as a source-attributed historical claim rather than generalized to every current artisan.",
+      "source": "S4"
+    },
+    {
+      "topic": "Materials",
+      "question": "Which woods are documented?",
+      "answer": "Vaagai/Indian siris, Mavilangam, Athi, Rosewood, Mango, Iluppai/Mahua and Teak are explicitly described in the GI statement; the district and handicrafts portals also mention Vengai, Mavilangam, Athi and Ma maram.",
+      "source": "S2, S3, S4"
+    },
+    {
+      "topic": "Wood preparation",
+      "question": "How is the wood prepared before carving?",
+      "answer": "The GI production method says the wood is naturally seasoned, including exposure to changing weather conditions; the GI historical statement connects seasoning to preventing cracks and unequal drying.",
+      "source": "S4"
+    },
+    {
+      "topic": "Tools",
+      "question": "What tools are used?",
+      "answer": "Traditional chisels/Uli of different profiles, hammers, hand saws, measuring tools, files, sandpaper, dividers and T-squares are documented. The GI tool list also includes some modern workshop tools such as a drilling machine and puffing machine.",
+      "source": "S4"
+    },
+    {
+      "topic": "Design",
+      "question": "How is the design transferred to wood?",
+      "answer": "The design layout is drawn on the cut wood using chalk, with geometric measurement and scale used for sculpture proportions.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Process",
+      "question": "What is the first manufacturing step?",
+      "answer": "The GI production process begins by sizing and cutting the seasoned wood block according to the sculpture required.",
+      "source": "S4"
+    },
+    {
+      "topic": "Process",
+      "question": "What happens after rough carving?",
+      "answer": "Smaller chisels are used to smooth the rough carving and create finer details, followed by sanding/polishing.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Finishing",
+      "question": "How are carvings finished?",
+      "answer": "The GI statement records natural colours, lacquer or antique finish. The district government page also describes enamel painting preceded by a limestone layer.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Products",
+      "question": "What products are made?",
+      "answer": "Documented products include full-image and bas-relief sculptures, panels, vahanas, temple flagstaffs, temple cars/rathas, puja-room interiors, designed doors, furniture and other objects.",
+      "source": "S4"
+    },
+    {
+      "topic": "Temple cars",
+      "question": "Why are temple cars important?",
+      "answer": "The GI statement identifies temple cars as a major Arumbavur speciality and describes their multi-layered iconographic structure and Boothapaar wooden base logs.",
+      "source": "S4"
+    },
+    {
+      "topic": "Scale",
+      "question": "How large are the sculptures?",
+      "answer": "The GI specification and Tamil Nadu district page state a typical statue size range of about 1–12 feet. Large temple-car works are much larger architectural structures.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Current status",
+      "question": "How many artisans are currently associated with the cluster?",
+      "answer": "Government-linked CFC and SFURTI records list 200 artisans for the Arumbavur wood-carving facility/cluster. A 2025 newspaper report says over 250 families continue the craft. These are different measures and dates; they should not be treated as a single population figure.",
+      "source": "S5, S6, S9"
+    },
+    {
+      "topic": "Market",
+      "question": "Where are Arumbavur carvings sold?",
+      "answer": "A 2025 report says demand exists within Tamil Nadu and in Malaysia, Singapore, Canada, the US and UK. This is current media reporting, not official export statistics.",
+      "source": "S9"
+    },
+    {
+      "topic": "Challenges",
+      "question": "What challenges do artisans report?",
+      "answer": "The 2025 artisan report identifies rising raw-material/wood costs and calls for more government exhibitions and support. Earlier reporting also described a 2000–2012 decline.",
+      "source": "S9"
+    },
+    {
+      "topic": "Revival",
+      "question": "Is the craft declining or reviving?",
+      "answer": "Evidence indicates a historical decline between 2000 and 2012 followed by growth in the subsequent period, with artisans associating increased business with GI recognition. This is reported industry evidence, not a quantified time series.",
+      "source": "S9"
+    },
+    {
+      "topic": "Youth",
+      "question": "Are young people continuing the craft?",
+      "answer": "S. Vasu reported that he and his brothers continued the family craft after engineering opportunities and that many young people were showing interest. This is artisan-reported evidence, not a population-level survey.",
+      "source": "S9"
+    },
+    {
+      "topic": "Women",
+      "question": "What roles do women play?",
+      "answer": "The 2025 report says women increasingly contribute to finer work such as painting and polishing, while heavy carving remains more male-dominated in the reported cluster.",
+      "source": "S9"
+    },
+    {
+      "topic": "Training",
+      "question": "How was the craft historically transmitted?",
+      "answer": "The GI statement says trained artisans began independent workshops ('Pattarai') in the 1950s and trained newcomers; younger members learned through this workshop tradition. It does not provide a current standardized curriculum.",
+      "source": "S4"
+    },
+    {
+      "topic": "Shilpa Shastra",
+      "question": "What is the role of Shilpa Shastra?",
+      "answer": "Government and GI sources state that artisans follow Shilpa Shastra/iconographic principles, including rules concerning timber selection, seasoning and iconography. The precise texts used by each workshop were not identified.",
+      "source": "S2, S4"
+    },
+    {
+      "topic": "Mistakes",
+      "question": "What are the common carving mistakes?",
+      "answer": "Reliable public sources reviewed do not provide a sufficiently detailed standardized mistake-and-correction list. This requires direct artisan interviews.",
+      "source": "Limitation"
+    },
+    {
+      "topic": "Artisan",
+      "question": "Who is a documented current artisan?",
+      "answer": "S. Vasu is identified in a 31-03-2025 interview as a 31-year-old Arumbavur sculptor running Baghavan Wood Crafts. M. Manikandan is listed in the GI Registry as an authorized user.",
+      "source": "S1, S9"
+    },
+    {
+      "topic": "Preservation",
+      "question": "What information should be collected in field interviews?",
+      "answer": "Exact local names of all chisels, wood-selection tests, seasoning indicators, iconographic proportion rules, carving-error correction, apprenticeship sequence, current prices, wood sourcing and workshop quality checks.",
+      "source": "Research limitation"
+    }
+  ]
+}

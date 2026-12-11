@@ -1,0 +1,553 @@
+{
+  "craft_id": "thanjavur_doll",
+  "craft_name": "Thanjavur Doll",
+  "aliases": [
+    "Thanjavur Bommai",
+    "Thanjavur Thalaiyatti Bommai",
+    "Talai Aati Bommai",
+    "Uruttu Bommai",
+    "Tanjore Bobblehead Doll"
+  ],
+  "category": "Figurines and Toys",
+  "gi": {
+    "application_number": 96,
+    "status": "Registered",
+    "applicant": "Thanjavur Chamber of Commerce",
+    "filing_date": "2007-05-18",
+    "class": "28",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": "Supp - 2",
+    "availability_date": "2008-05-26",
+    "certificate_number": 89,
+    "certificate_date": "2008-09-09",
+    "registration_valid_upto": "2027-05-17",
+    "authorized_users_count_listed": 34,
+    "authorized_users_note": "IP India record lists 34 entries; see S1 for names and addresses."
+  },
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "traditional_center": "Thanjavur",
+    "gi_geographical_area": "Tamil Nadu"
+  },
+  "history": "Government and tourism sources associate the Thanjavur bobble/rocking doll with Thanjavur's artistic tradition. Incredible India places its origin in the 19th century during the reign of Serfoji/Saraboji II. This is a tourism-history account and should be kept separate from the GI registration fact. The craft is now recognized through GI registration.",
+  "history_caution": "The 19th-century Serfoji attribution is a government tourism source, not a detailed archival history. The exact first maker and earliest documented workshop remain a field-research priority.",
+  "materials": [
+    [
+      "Plaster of Paris (POP)",
+      "Main moulded body material / casting dough component.",
+      "Government GI + craft page",
+      "S2,S3"
+    ],
+    [
+      "Paper / wood pulp",
+      "Mixed with POP; reinforces the moulded form and contributes to body material.",
+      "Government GI",
+      "S2,S3"
+    ],
+    [
+      "Clay / mud",
+      "Base/weighting material; government source says clay is added at the bottom.",
+      "Government GI",
+      "S2,S3"
+    ],
+    [
+      "Tuber flour / sago",
+      "Binder/thickening ingredient in the moulding dough.",
+      "Government GI",
+      "S2,S3"
+    ],
+    [
+      "Paper sheets",
+      "Applied to moulded sections before joining/finishing.",
+      "Government GI",
+      "S3"
+    ],
+    [
+      "Paint / colouring agents",
+      "Surface decoration, clothing, facial features and finishing.",
+      "Government GI / Tourism",
+      "S2,S3,S6"
+    ],
+    [
+      "Coconut husk",
+      "Listed as an organic raw material on the current government craft page; exact role is not explained there.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Oil",
+      "Listed among raw materials; exact role is not specified in current government craft page.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Clay/terracotta component",
+      "Some traditional descriptions identify clay/terracotta in the base; exact formulation varies by workshop.",
+      "Institutional/secondary",
+      "S5,S6"
+    ]
+  ],
+  "tools": [
+    [
+      "Stone mould / die",
+      "Shapes body/head components into the desired form.",
+      "Government craft page",
+      "S2,S3"
+    ],
+    [
+      "Kneading machine",
+      "Listed by Government of India as a current craft tool for preparing dough.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Rolling pin",
+      "Listed as a craft tool; used in material preparation/shaping.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Chiwari",
+      "Listed as a traditional/current craft tool; exact workshop function needs field verification.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Air spray gun",
+      "Listed for finishing/painting on the current government craft page.",
+      "Government craft page",
+      "S2"
+    ],
+    [
+      "Brushes / painting tools",
+      "Used to apply decorative colours and facial/clothing details; exact set varies by artisan.",
+      "Process evidence",
+      "S2,S4"
+    ],
+    [
+      "Cement + POP",
+      "Used in NID documentation to join body to the clay base in one documented process.",
+      "NID process source",
+      "S4"
+    ]
+  ],
+  "preparation": [
+    "Prepare POP + paper/wood pulp dough with tuber flour/sago.",
+    "Prepare clay base/weight.",
+    "Prepare stone moulds/dies.",
+    "Set up paper, filler and painting materials."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Prepare the dough",
+      "detailed_explanation": "Government GI documentation specifies POP and paper/wood pulp in a 1:3 ratio, combined with tuber flour/sago and mixed into a dough with a poori-like consistency. [VERIFIED]",
+      "materials": "POP; paper/wood pulp; tuber flour/sago",
+      "tools": "Kneading equipment / hand preparation",
+      "technique": "Dough preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Correct consistency is essential for mould filling and strength.",
+      "common_problems": "Incorrect ratio or consistency can cause cracking, weak casts or poor mould release.",
+      "craftsperson_skill": "Judging workable dough consistency.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 2,
+      "name": "Prepare the base",
+      "detailed_explanation": "A clay base is formed in a dish-like shape and allowed to dry. NID's process describes the base as clay; government GI documentation says clay is added at the bottom after joining/filling gaps. [VERIFIED/PARTLY VARIANT]",
+      "materials": "Clay/mud",
+      "tools": "Hand tools",
+      "technique": "Base forming",
+      "approximate_time": "Not specified",
+      "important_conditions": "Base geometry and weight distribution affect stability.",
+      "common_problems": "Too-light or poorly shaped base can reduce the rocking response.",
+      "craftsperson_skill": "Controlling base mass and symmetry.",
+      "source": "S3,S4"
+    },
+    {
+      "step": 3,
+      "name": "Fill the mould",
+      "detailed_explanation": "Dough is pressed into stone moulds/dies to obtain the body or other shaped sections. [VERIFIED]",
+      "materials": "POP/paper-pulp dough",
+      "tools": "Stone mould/die",
+      "technique": "Moulding",
+      "approximate_time": "Not specified",
+      "important_conditions": "Pack the material evenly into the cavity.",
+      "common_problems": "Air pockets or uneven packing create weak spots and surface defects.",
+      "craftsperson_skill": "Even pressure and mould handling.",
+      "source": "S2,S3,S5"
+    },
+    {
+      "step": 4,
+      "name": "Initial drying",
+      "detailed_explanation": "The moulded section is removed/allowed to dry. Government sources give different timings: the current craft page says about 12 hours; the GI compendium gives roughly 30 minutes shade drying for a die-cast figurine before paper is applied. [VERIFIED, SOURCE VARIATION]",
+      "materials": "Moulded doll parts",
+      "tools": "Drying area",
+      "technique": "Drying",
+      "approximate_time": "~30 min in GI compendium for one stage; ~12 h on current craft page for a drying stage",
+      "important_conditions": "Dry sufficiently before next operation.",
+      "common_problems": "Joining too early can deform or crack parts.",
+      "craftsperson_skill": "Judging dryness rather than relying only on clock time.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 5,
+      "name": "Apply paper layers",
+      "detailed_explanation": "Paper is affixed over the moulded parts before final assembly/finishing. [VERIFIED]",
+      "materials": "Paper; moulded parts",
+      "tools": "Brush/hand tools",
+      "technique": "Papier-mâché reinforcement",
+      "approximate_time": "~1.5 h drying after paper stage in GI compendium",
+      "important_conditions": "Paper must adhere smoothly.",
+      "common_problems": "Wrinkles and incomplete adhesion affect surface finish.",
+      "craftsperson_skill": "Smooth paper application.",
+      "source": "S3"
+    },
+    {
+      "step": 6,
+      "name": "Join sections",
+      "detailed_explanation": "The main sections are joined; gaps are filled carefully. NID documents joining body to the base using cement and POP, while GI documentation describes joining two doll parts and filling gaps with flour coating. [VERIFIED WITH PROCESS VARIANTS]",
+      "materials": "Moulded sections; POP/cement/flour mixture depending process",
+      "tools": "Hand tools",
+      "technique": "Assembly",
+      "approximate_time": "Not specified",
+      "important_conditions": "Alignment is critical to balance and appearance.",
+      "common_problems": "Off-centre joining changes the centre of gravity and visual symmetry.",
+      "craftsperson_skill": "Accurate alignment.",
+      "source": "S3,S4"
+    },
+    {
+      "step": 7,
+      "name": "Fill and smooth gaps",
+      "detailed_explanation": "A flour-based coating/filler is used in the GI description to fill gaps; other documented processes use POP slurry/coating. [VERIFIED WITH VARIANTS]",
+      "materials": "Flour filler / POP slurry",
+      "tools": "Hand tools",
+      "technique": "Surface filling",
+      "approximate_time": "Not specified",
+      "important_conditions": "Surface must be smooth before painting.",
+      "common_problems": "Visible seams and pits remain after paint if under-filled.",
+      "craftsperson_skill": "Surface inspection and smoothing.",
+      "source": "S3,S4"
+    },
+    {
+      "step": 8,
+      "name": "Add weighted bottom",
+      "detailed_explanation": "Clay is added to the bottom-most area, concentrating weight toward the base. This is central to the gravity-driven rocking/oscillation behaviour. [VERIFIED]",
+      "materials": "Clay/mud",
+      "tools": "Hand tools",
+      "technique": "Weight distribution",
+      "approximate_time": "Not specified",
+      "important_conditions": "Centre of gravity must remain appropriately low and aligned.",
+      "common_problems": "Uneven mass causes leaning, weak rocking or instability.",
+      "craftsperson_skill": "Balancing the finished form.",
+      "source": "S2,S3,S6"
+    },
+    {
+      "step": 9,
+      "name": "Dry completely",
+      "detailed_explanation": "The assembled form is dried before final finishing and painting. [VERIFIED]",
+      "materials": "Assembled doll",
+      "tools": "Drying area",
+      "technique": "Curing/drying",
+      "approximate_time": "Not specified",
+      "important_conditions": "Moisture must be sufficiently removed before paint.",
+      "common_problems": "Residual moisture can affect surface and paint adhesion.",
+      "craftsperson_skill": "Judging final dryness.",
+      "source": "S2,S3,S4"
+    },
+    {
+      "step": 10,
+      "name": "Apply surface coat",
+      "detailed_explanation": "NID describes a POP slurry coat before painting to obtain shine/lustre. The current government page also describes finishing after drying. [VERIFIED]",
+      "materials": "POP slurry / surface material",
+      "tools": "Brush/hand tools",
+      "technique": "Surface preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Create an even surface without obscuring details.",
+      "common_problems": "Uneven coating produces patchy finish.",
+      "craftsperson_skill": "Controlled coating thickness.",
+      "source": "S4"
+    },
+    {
+      "step": 11,
+      "name": "Paint and decorate",
+      "detailed_explanation": "Dolls are hand-painted with vibrant colours; clothing, accessories and facial expressions are defined. [VERIFIED]",
+      "materials": "Paint/colouring agents",
+      "tools": "Brushes / air spray gun",
+      "technique": "Painting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain symmetry and clean colour boundaries.",
+      "common_problems": "Overpainting can obscure details; inconsistent facial features reduce quality.",
+      "craftsperson_skill": "Decorative and figurative painting skill.",
+      "source": "S2,S4,S6"
+    },
+    {
+      "step": 12,
+      "name": "Final balancing and inspection",
+      "detailed_explanation": "The finished doll is checked for visual finish and rocking/bobbing response. The gravitational design means balance is a functional quality parameter. [INFERRED FROM DESIGN PRINCIPLE]",
+      "materials": "Finished doll",
+      "tools": "Manual inspection",
+      "technique": "QC",
+      "approximate_time": "Not specified",
+      "important_conditions": "Test movement on a stable surface.",
+      "common_problems": "Poor balance causes sticking, leaning or unstable oscillation.",
+      "craftsperson_skill": "Tactile/visual judgement.",
+      "source": "S2,S3,S6"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Gravity-based rocking",
+      "description": "Weight is concentrated toward the bottom so the doll oscillates/returns after being pushed.",
+      "source": "S3,S6"
+    },
+    {
+      "name": "Bobble-head movement",
+      "description": "A separate head/body arrangement produces head movement when tapped; mechanism details vary by doll type and should be field-verified.",
+      "source": "S4,S5"
+    },
+    {
+      "name": "Stone-mould forming",
+      "description": "Body sections are formed by pressing prepared dough into specific moulds/dies.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Papier-mâché reinforcement",
+      "description": "Paper is applied over moulded material before joining/finishing.",
+      "source": "S3,S5"
+    },
+    {
+      "name": "Weighted clay base",
+      "description": "Clay at the bottom provides the low centre of gravity required for stable rocking.",
+      "source": "S2,S3,S6"
+    },
+    {
+      "name": "Hand painting",
+      "description": "Clothing, ornaments, facial expression and colour are painted after surface preparation.",
+      "source": "S2,S4"
+    }
+  ],
+  "varieties": [
+    "Roly-poly Raja-Rani pair",
+    "Dancing dolls — Bharatanatyam",
+    "Dancing dolls — Kathakali",
+    "Dancing dolls — Poi-Kal Kuthirai",
+    "Bobbling-head Chettiar",
+    "Bobbling-head Aachi"
+  ],
+  "cultural_significance": "Thanjavur Dolls are strongly associated with Thanjavur's craft identity and Navaratri Golu displays. The rocking/bobbling motion is both a mechanical novelty and a recognizable cultural feature. The 2026 Thanjavur District Government campaign using 'Meiyan' and 'Meiyaal' bobbleheads demonstrates a contemporary public-cultural application.",
+  "traditional_uses": [
+    "Navaratri Golu display",
+    "Children's toy",
+    "Decorative household object",
+    "Gift/souvenir"
+  ],
+  "modern_or_experimental_uses": [
+    "Cultural branding and public-awareness objects",
+    "Contemporary character/theme dolls",
+    "Design variations while retaining rocking/bobbling behavior"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "S. Boopathy",
+      "status": "GI authorized user",
+      "detail": "Listed in the current IP India authorized-user record for Thanjavur Doll.",
+      "source": "S1"
+    },
+    {
+      "name": "J. Sakthivel",
+      "status": "GI authorized user",
+      "detail": "Listed in the current IP India authorized-user record.",
+      "source": "S1"
+    },
+    {
+      "name": "S. Rajendraprabhu",
+      "status": "GI authorized user",
+      "detail": "Listed in the current IP India authorized-user record; additional family-linked authorized users are also listed.",
+      "source": "S1"
+    },
+    {
+      "name": "Tamil Nadu Handicrafts Development Corporation Ltd",
+      "status": "GI authorized user",
+      "detail": "Listed as an authorized user and currently promotes Thanjavur Dolls among Tamil Nadu GI crafts.",
+      "source": "S1,S7"
+    }
+  ],
+  "current_status": {
+    "official": "GI registered and currently valid through 17 May 2027; TNHDC continues to list it as a Tamil Nadu GI craft.",
+    "current_2026_activity": "Thanjavur District Government used Thanjavur bobbleheads in a March 2026 voter-awareness art initiative.",
+    "practitioner_count": "No reliable current official census found."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Thanjavur Doll craft page and gallery",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Figurines%26Toys/Thanjavur_Doll/ThanjavurDollWebPage.html",
+        "license": "Verify reuse conditions."
+      },
+      {
+        "source": "Incredible India",
+        "description": "Official tourism page with Thanjavur bobblehead doll context/image",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/thanjavur/art-and-craft.html",
+        "license": "Verify reuse conditions."
+      },
+      {
+        "source": "Wikimedia Commons",
+        "description": "Search for Thanjavur doll images; individual file licenses vary.",
+        "url": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Thanjavur%20Doll",
+        "license": "Per-file license required."
+      }
+    ],
+    "videos": [
+      {
+        "source": "D'Source / NID",
+        "description": "Talai Aati Bommai making-process resource; includes process documentation and media.",
+        "url": "https://www.dsource.in/resource/talai-aati-bommai/making-process"
+      },
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Thanjavur Doll craft page with gallery/media resources.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Figurines%26Toys/Thanjavur_Doll/ThanjavurDollWebPage.html"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI status of Thanjavur Doll?",
+      "answer": "Registered GI, Application 96, Certificate 89, Class 28, Handicraft. The current IP India record states validity through 17 May 2027.",
+      "source": "S1"
+    },
+    {
+      "topic": "Applicant",
+      "question": "Who filed the GI application?",
+      "answer": "Thanjavur Chamber of Commerce, Thanjavur.",
+      "source": "S1"
+    },
+    {
+      "topic": "Filing",
+      "question": "When was the GI application filed?",
+      "answer": "18 May 2007.",
+      "source": "S1"
+    },
+    {
+      "topic": "Certificate",
+      "question": "When was the GI certificate issued?",
+      "answer": "9 September 2008.",
+      "source": "S1"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is the craft associated with?",
+      "answer": "Thanjavur, Tamil Nadu; the GI geographical area is recorded as Tamil Nadu.",
+      "source": "S1"
+    },
+    {
+      "topic": "Aliases",
+      "question": "What are common names?",
+      "answer": "Thanjavur Doll, Thanjavur Bommai, Thanjavur Thalaiyatti Bommai, Talai Aati Bommai and Uruttu Bommai are used in sources. Names can refer to somewhat different rocking/bobble forms.",
+      "source": "S2,S4,S6"
+    },
+    {
+      "topic": "Core property",
+      "question": "Why does the doll rock?",
+      "answer": "Its mass is concentrated toward the bottom, producing a low centre of gravity and gravitational restoring behaviour.",
+      "source": "S3,S6"
+    },
+    {
+      "topic": "Main material",
+      "question": "What is the body made from?",
+      "answer": "Government documentation describes POP, paper/wood pulp and clay; the current craft page also lists cloth, mud, chalk powder, coconut husk and oil.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "POP ratio",
+      "question": "What ratio is documented?",
+      "answer": "The GI compendium documents POP to paper/wood pulp at 1:3, with tuber flour/sago added to make the dough.",
+      "source": "S3"
+    },
+    {
+      "topic": "Mould",
+      "question": "How is the shape formed?",
+      "answer": "Prepared dough is pressed into stone moulds/dies to form the figurine sections.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Drying",
+      "question": "How long does drying take?",
+      "answer": "Sources vary: the current government craft page says about 12 hours for a drying stage, while the GI compendium documents a 30-minute shade-drying stage before paper application and 1.5 hours after that stage. These are process-stage times, not a universal total drying time.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Types",
+      "question": "What varieties are documented?",
+      "answer": "The current government craft page identifies five varieties: roly-poly Raja-Rani pair; dancing dolls including Bharatanatyam, Kathakali and Poi-Kal Kuthirai; and bobbling-head Chettiar and Aachi figures.",
+      "source": "S2"
+    },
+    {
+      "topic": "Cultural use",
+      "question": "Where are the dolls used?",
+      "answer": "They are strongly associated with Navaratri Golu displays and are also sold as decorative toys/souvenirs.",
+      "source": "S2,S6"
+    },
+    {
+      "topic": "History",
+      "question": "When did the craft originate?",
+      "answer": "Incredible India states the bobblehead tradition originated in the 19th century under King Serfoji/Saraboji II; this is a tourism-history claim and should not be treated as the only historical account.",
+      "source": "S6"
+    },
+    {
+      "topic": "GI history",
+      "question": "When did GI recognition happen?",
+      "answer": "Certificate date: 9 September 2008.",
+      "source": "S1"
+    },
+    {
+      "topic": "Current recognition",
+      "question": "Is it still recognized by Tamil Nadu?",
+      "answer": "TNHDC's current GI page lists Thanjavur Dolls among Tamil Nadu GI handicrafts.",
+      "source": "S7"
+    },
+    {
+      "topic": "Modern revival",
+      "question": "Is the doll still used for public cultural communication?",
+      "answer": "Yes. In March 2026, Thanjavur District Government announced 'Meiyan' and 'Meiyaal' Thanjavur bobbleheads as an awareness art performance supporting 100% voter turnout.",
+      "source": "S8"
+    },
+    {
+      "topic": "Authorized users",
+      "question": "Who are listed as GI authorized users?",
+      "answer": "The IP India record lists 34 authorized-user entries, including S. Boopathy, Tamil Nadu Handicrafts Development Corporation, J. Sakthivel, S. Rajendraprabhu, N. Nandhini, the Thanjavur Handicrafts Workers Cooperative Cottage Industrial Society and others.",
+      "source": "S1"
+    },
+    {
+      "topic": "Current practitioner count",
+      "question": "How many active Thanjavur doll artisans are there in 2026?",
+      "answer": "No reliable current official total was found in the reviewed sources. The GI authorized-user list is not equivalent to a current active-worker census.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is the craft fully eco-friendly?",
+      "answer": "Do not make that claim. It uses clay, paper pulp and some organic materials, but POP, paints and other inputs have environmental footprints; no lifecycle assessment was located.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Mechanism",
+      "question": "Is every Thanjavur doll's mechanism identical?",
+      "answer": "No. Sources describe roly-poly/tilting bodies and bobble-head forms. Mechanism details can differ, so the RAG model should not collapse all forms into one mechanical construction.",
+      "source": "S2,S4,S5"
+    }
+  ],
+  "research_limitations": [
+    "No reliable current 2026 artisan census.",
+    "GI authorized-user count is not equivalent to active artisan count.",
+    "Exact mechanical construction differs between roly-poly/tilting and bobble-head variants.",
+    "Current government craft page lists several raw materials/tools without explaining their exact role; those are not over-interpreted.",
+    "No lifecycle assessment found to support absolute sustainability claims.",
+    "The 19th-century Serfoji attribution is a government tourism claim requiring deeper archival corroboration."
+  ]
+}

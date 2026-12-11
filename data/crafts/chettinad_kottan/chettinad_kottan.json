@@ -1,0 +1,76 @@
+{
+  "craft_id": "chettinad_kottan",
+  "craft_name": "Chettinad Kottan",
+  "state": "Tamil Nadu",
+  "district": "Sivaganga",
+  "category": "Basketry",
+  "description": "Traditional Chettinad baskets",
+  "directory": "chettinad_kottan",
+  "history": "Chettinad Kottan is a palm-leaf basket weaving tradition associated with the Chettinad region of Tamil Nadu. The GI application identifies the palm-leaf knitting society in Kanadukathan, Karaikudi Taluk, Sivagangai district.",
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Sivaganga"
+  },
+  "materials": [
+    [
+      "Palm leaves",
+      "Hand-woven basket material"
+    ]
+  ],
+  "references": [
+    {
+      "title": "IP India – GI Registry",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/200"
+    },
+    {
+      "title": "GI Heritage – Chettinad Kottan",
+      "url": "https://giheritage.com/collections/chettinad-kottan-1"
+    },
+    {
+      "title": "IP India – GI Registry",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/200"
+    }
+  ],
+  "research_status": "Introductory public-source notes; full artisan dossier pending.",
+  "knowledge_records": [
+    {
+      "document_id": "chettinad_kottan_1",
+      "craft_id": "chettinad_kottan",
+      "title": "Overview and origin",
+      "content": "Chettinad Kottan is a palm-leaf basket weaving tradition associated with the Chettinad region of Tamil Nadu. The GI application identifies the palm-leaf knitting society in Kanadukathan, Karaikudi Taluk, Sivagangai district.",
+      "source_type": "public_reference",
+      "source_name": "IP India – GI Registry",
+      "source_url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/200",
+      "metadata": {
+        "topic": "Overview and origin",
+        "craft_name": "Chettinad Kottan"
+      }
+    },
+    {
+      "document_id": "chettinad_kottan_2",
+      "craft_id": "chettinad_kottan",
+      "title": "Materials and techniques",
+      "content": "Chettinad Kottan baskets are made by hand weaving palm leaves. The available reference describes palmyra leaves as a material for woven baskets and storage items.",
+      "source_type": "public_reference",
+      "source_name": "GI Heritage – Chettinad Kottan",
+      "source_url": "https://giheritage.com/collections/chettinad-kottan-1",
+      "metadata": {
+        "topic": "Materials and techniques",
+        "craft_name": "Chettinad Kottan"
+      }
+    },
+    {
+      "document_id": "chettinad_kottan_3",
+      "craft_id": "chettinad_kottan",
+      "title": "Geographical indication",
+      "content": "Chettinad Kottan is listed in the Indian Geographical Indications registry under application 200. The named applicant is the Kottan palm-leaf knitting society.",
+      "source_type": "public_reference",
+      "source_name": "IP India – GI Registry",
+      "source_url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/200",
+      "metadata": {
+        "topic": "Geographical indication",
+        "craft_name": "Chettinad Kottan"
+      }
+    }
+  ]
+}

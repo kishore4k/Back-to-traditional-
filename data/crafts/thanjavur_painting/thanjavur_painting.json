@@ -1,0 +1,643 @@
+{
+  "craft_id": "thanjavur_painting",
+  "craft_name": "Thanjavur Paintings",
+  "aliases": [
+    "Tanjore Painting",
+    "Thanjavur Painting",
+    "Tanjore Art"
+  ],
+  "category": "Folk Painting / GI Handicraft",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 47,
+    "status_as_displayed_by_ipindia": "Registered",
+    "legal_status_current_assessment": "Renewal/status requires verification because the public IP India page displays Registration Valid Upto 03-01-2026 while 2024/2025 Government of India handicraft documents still classify Thanjavur Paintings as GI.",
+    "applicant": "Thanjavur Oviya Padhukaapu Sangam (Reg Body)",
+    "filing_date": "2006-01-04",
+    "class": "16",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 14,
+    "availability_date": "2007-02-06",
+    "certificate_number": 32,
+    "certificate_date": "2007-05-16",
+    "displayed_valid_upto": "2026-01-03",
+    "renewal_documents_visible": "2016 renewal notices and reply; no later renewal document was identified in the public record reviewed.",
+    "authorized_user_entries_visible": 21
+  },
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "traditional_center": "Thanjavur",
+    "district_context": "Cauvery delta; Thanjavur district headquarters is Thanjavur."
+  },
+  "history": "Government handicrafts material describes Thanjavur painting as originating in the 16th century during the Nayak dynasty and rooted in temple traditions. The GI compendium describes a highly stylized, devotional, gem-set and gilded painting tradition with more than three centuries of development.",
+  "history_caution": "Do not compress the history into a single founder/ruler. Nayak-period origins, later Thanjavur court patronage, and Rajus/Naidus artisan histories represent different layers of the tradition.",
+  "materials": [
+    [
+      "Jackfruit wood / plywood",
+      "Rigid panel base; jackfruit wood traditionally used, plywood common today.",
+      "Traditional + modern",
+      "S4,S5"
+    ],
+    [
+      "Cotton/Gada cloth",
+      "Stretched and pasted over the wooden panel to create the painting support.",
+      "Traditional",
+      "S4,S5"
+    ],
+    [
+      "Indigenous gum / root gum",
+      "Adhesive for fixing cloth to the panel.",
+      "Traditional",
+      "S4,S5"
+    ],
+    [
+      "Chukangu powder",
+      "Root powder mixed with adhesive for board coating.",
+      "Traditional craft material",
+      "S4,S5"
+    ],
+    [
+      "Calcium carbonate / sunnambu kallu",
+      "Fine mineral powder in the ground/base coating and relief preparation.",
+      "Traditional",
+      "S2,S5"
+    ],
+    [
+      "Chalk powder",
+      "Main component of the relief/gesso paste.",
+      "Traditional",
+      "S4,S5"
+    ],
+    [
+      "Karuvela/babul gum",
+      "Binder used in relief paste and gold-leaf adhesion.",
+      "Traditional",
+      "S4,S5"
+    ],
+    [
+      "Gold leaf",
+      "Applied over raised/embossed areas; traditional Thanjavur painting uses gilded gold leaf.",
+      "Defining material",
+      "S2,S3,S4"
+    ],
+    [
+      "Kundan / coloured glass / stones",
+      "Jewelled embellishment for ornaments and borders.",
+      "Traditional + modern",
+      "S3,S5"
+    ],
+    [
+      "Pigments / paints",
+      "Figure, background and detail colours; natural pigments and modern poster/opaque colours are documented.",
+      "Traditional + modern",
+      "S4,S5"
+    ],
+    [
+      "Mooligai (herbal) colours",
+      "Natural pigments from leaves, roots and bark; require preparation and have limited shelf life.",
+      "Traditional",
+      "S5"
+    ],
+    [
+      "Teak wood",
+      "Frame material.",
+      "Modern/common",
+      "S5"
+    ],
+    [
+      "Glass",
+      "Protective cover over the finished framed painting.",
+      "Modern/common",
+      "S4,S5"
+    ]
+  ],
+  "tools": [
+    [
+      "Palagai / wooden panel",
+      "Painting support.",
+      "Base preparation",
+      "S5"
+    ],
+    [
+      "Metal blade",
+      "Removing air bubbles and smoothing cloth-covered board.",
+      "Surface preparation",
+      "S4"
+    ],
+    [
+      "Polishing stone + emery sheet",
+      "Smooth the coated board before tracing.",
+      "Surface preparation",
+      "S4,S5"
+    ],
+    [
+      "Tracing sheet/template",
+      "Transfers established religious/iconographic composition.",
+      "Drawing",
+      "S4,S5"
+    ],
+    [
+      "Squirrel-tail (anil vaal) brush",
+      "Fine outlining and detail work.",
+      "Painting/detail",
+      "S4,S5"
+    ],
+    [
+      "Squeeze bottle/cone",
+      "Applies thick relief/gesso paste for raised designs.",
+      "Embossing",
+      "S6,S4"
+    ],
+    [
+      "Scissors",
+      "Cuts gold leaf to required size.",
+      "Gold leaf",
+      "S5"
+    ],
+    [
+      "Cloth",
+      "Presses/smooths gold leaf and relief work.",
+      "Gold leaf",
+      "S4,S5"
+    ],
+    [
+      "Diamond cutter",
+      "Traditional cutting of coloured glass shapes.",
+      "Stone/glass work",
+      "S4,S5"
+    ],
+    [
+      "Lac stick",
+      "Holds glass during shaping.",
+      "Glass work",
+      "S5"
+    ],
+    [
+      "Brushes",
+      "Painting and detailing.",
+      "Painting",
+      "S4,S5"
+    ]
+  ],
+  "preparation": [
+    "Select rigid panel.",
+    "Mount cotton cloth.",
+    "Apply multi-coat ground.",
+    "Smooth and polish.",
+    "Trace established composition.",
+    "Prepare relief paste and embellishments.",
+    "Prepare gold leaf and colours."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and size the panel",
+      "detailed_explanation": "Traditionally jackfruit wood was used because of resistance to termites/rot; waterproof plywood is common today. The panel is cut to the required dimensions. [VERIFIED]",
+      "materials": "Jackfruit wood or plywood",
+      "tools": "Saw/cutting tools",
+      "technique": "Panel preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Panel must be rigid and appropriately sized.",
+      "common_problems": "Warped or unstable support can damage the painting later.",
+      "craftsperson_skill": "Judging panel quality.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 2,
+      "name": "Mount cotton cloth",
+      "detailed_explanation": "Cotton cloth is pasted/stretched over the panel using indigenous gum/adhesive. A metal blade is used to remove air bubbles. [VERIFIED]",
+      "materials": "Cotton/Gada cloth; indigenous gum",
+      "tools": "Metal blade",
+      "technique": "Cloth mounting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Cloth should be evenly tensioned and bonded.",
+      "common_problems": "Bubbles/wrinkles create surface defects.",
+      "craftsperson_skill": "Even stretching and smoothing.",
+      "source": "S4"
+    },
+    {
+      "step": 3,
+      "name": "Apply ground coating",
+      "detailed_explanation": "A paste made from chukangu powder and adhesive is applied in multiple coats. NID documentation describes three coats over about ten days including drying between coats. [VERIFIED]",
+      "materials": "Chukangu powder; adhesive; cloth panel",
+      "tools": "Brush/applicator; smoothing tools",
+      "technique": "Ground preparation",
+      "approximate_time": "~10 days for three coats in one documented NID process",
+      "important_conditions": "Allow adequate drying between coats.",
+      "common_problems": "Premature sanding or uneven coats can produce pits/roughness.",
+      "craftsperson_skill": "Consistency control and patience.",
+      "source": "S4"
+    },
+    {
+      "step": 4,
+      "name": "Smooth and polish",
+      "detailed_explanation": "The dried coated board is rubbed with a polishing stone and emery sheet to create a smooth surface with mild sheen. [VERIFIED]",
+      "materials": "Coated panel",
+      "tools": "Polishing stone; emery sheet",
+      "technique": "Surface finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Surface should be smooth enough for accurate tracing and relief.",
+      "common_problems": "Roughness remains visible under paint/gold.",
+      "craftsperson_skill": "Tactile surface judgement.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 5,
+      "name": "Trace the composition",
+      "detailed_explanation": "A pierced/tracing template can transfer the established religious composition using charcoal dust; soot is used for clearer preliminary outlining. [VERIFIED]",
+      "materials": "Tracing sheet; charcoal dust; soot",
+      "tools": "Template; brush",
+      "technique": "Tracing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Proportions and iconographic placement must be correct.",
+      "common_problems": "Misregistration becomes difficult to hide after embossing.",
+      "craftsperson_skill": "Iconographic drawing knowledge.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 6,
+      "name": "Prepare relief/gesso paste",
+      "detailed_explanation": "A paste of chalk/calcium carbonate with gum is prepared for raised areas. D'Source documents chalk + sunnambu kallu + karuvela gum. [VERIFIED]",
+      "materials": "Chalk; calcium carbonate; karuvela gum",
+      "tools": "Mixing/applicator",
+      "technique": "Gesso/relief preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Paste needs sufficient body to hold raised profiles.",
+      "common_problems": "Too thin collapses; too thick becomes difficult to shape.",
+      "craftsperson_skill": "Relief-paste consistency judgement.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 7,
+      "name": "Build embossed areas",
+      "detailed_explanation": "Relief paste is applied in layers to jewellery, borders and selected motifs, creating the characteristic raised surface. Fine details are added after initial drying. [VERIFIED]",
+      "materials": "Relief paste",
+      "tools": "Brush; squeeze bottle/cone",
+      "technique": "Embossing / gesso relief",
+      "approximate_time": "Not specified",
+      "important_conditions": "Raised height and edges should remain controlled.",
+      "common_problems": "Uneven relief creates distorted gold surface.",
+      "craftsperson_skill": "Steady hand and spatial control.",
+      "source": "S4,S6"
+    },
+    {
+      "step": 8,
+      "name": "Set stones / glass",
+      "detailed_explanation": "Kundan, coloured glass or other documented stones are fixed into designated jewellery/ornament areas. Traditional coloured-glass preparation used cutting, lac and shaping; current practice often uses ready-made stones. [VERIFIED WITH HISTORICAL VARIATION]",
+      "materials": "Kundan/glass/stones; adhesive",
+      "tools": "Diamond cutter/lac stick in traditional glass method",
+      "technique": "Gem setting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Stones must sit flush and align with the design.",
+      "common_problems": "Loose or misaligned stones spoil the relief pattern.",
+      "craftsperson_skill": "Fine placement skill.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 9,
+      "name": "Apply gold leaf",
+      "detailed_explanation": "Gold foil is cut to size and adhered over the embossed areas using gum. The leaf is smoothed/pressed so the relief details remain visible; excess is trimmed. [VERIFIED]",
+      "materials": "Gold leaf; gum",
+      "tools": "Scissors; cloth; pointed brush handle",
+      "technique": "Gold leafing",
+      "approximate_time": "About 3 hours drying in summer is documented for one NID process stage",
+      "important_conditions": "Avoid contamination and tears in the foil.",
+      "common_problems": "Wrinkles, tears or exposed gaps reduce finish quality.",
+      "craftsperson_skill": "Extremely delicate handling.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 10,
+      "name": "Paint the figures and background",
+      "detailed_explanation": "Colours are applied in several coats. NID documents poster/opaque colours and natural herbal colours; skin tones may be built using graded strokes and fine outlines. [VERIFIED]",
+      "materials": "Poster/opaque or natural pigments",
+      "tools": "Fine brushes",
+      "technique": "Painting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Colour layers should dry before subsequent detail work.",
+      "common_problems": "Over-dark or uneven layers obscure modelling.",
+      "craftsperson_skill": "Colour mixing and fine brush control.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 11,
+      "name": "Detail gold and facial features",
+      "detailed_explanation": "Fine black/soot lines and decorative details may be added over or around gold areas. Eyes and facial features receive careful outlining. [VERIFIED]",
+      "materials": "Soot/black paint; pigments",
+      "tools": "Fine brush",
+      "technique": "Detailing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Iconographic proportions must be maintained.",
+      "common_problems": "Incorrect eye placement can materially alter the figure's expression.",
+      "craftsperson_skill": "Specialized figurative detail skill.",
+      "source": "S4"
+    },
+    {
+      "step": 12,
+      "name": "Frame and protect",
+      "detailed_explanation": "Completed work is placed in a teakwood frame with clear glass in the documented NID process. [VERIFIED]",
+      "materials": "Teak frame; glass",
+      "tools": "Framing tools",
+      "technique": "Framing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Glass should not contact the raised painting surface.",
+      "common_problems": "Improper clearance or frame stress can damage relief/gold.",
+      "craftsperson_skill": "Framing and conservation judgement.",
+      "source": "S4,S5"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Panel-based construction",
+      "description": "Painting is executed on a rigid wooden panel covered with cloth and prepared ground.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Gesso/relief embossing",
+      "description": "Raised paste creates three-dimensional jewellery, borders and motifs.",
+      "source": "S3,S4"
+    },
+    {
+      "name": "Gold-leaf gilding",
+      "description": "Gold leaf is applied over relief areas, producing the signature luminous surface.",
+      "source": "S2,S3,S4"
+    },
+    {
+      "name": "Gem/glass setting",
+      "description": "Kundan, coloured glass or stones are embedded into ornament areas.",
+      "source": "S3,S4,S5"
+    },
+    {
+      "name": "Iconographic tracing",
+      "description": "Templates/pierced tracing help maintain established religious compositions.",
+      "source": "S4"
+    },
+    {
+      "name": "Natural-pigment painting",
+      "description": "Traditional herbal pigments from plant sources remain documented alongside modern poster/opaque colours.",
+      "source": "S4,S5"
+    },
+    {
+      "name": "Fine squirrel-hair detailing",
+      "description": "Anil vaal brushes are used for fine outlines and facial details.",
+      "source": "S4,S5"
+    }
+  ],
+  "design_characteristics": [
+    "Large rounded/frontal devotional figures",
+    "Large stylized eyes",
+    "Strong central deity/figure",
+    "Rich flat or saturated colours",
+    "Raised relief/gesso",
+    "Gold leaf",
+    "Kundan/coloured glass/semi-precious stone ornament",
+    "Decorative borders"
+  ],
+  "subjects": [
+    "Krishna",
+    "Lakshmi",
+    "Ganesha",
+    "Vishnu/Balaji forms",
+    "Other Hindu deities",
+    "Mythological scenes",
+    "Limited historical/royal portraits"
+  ],
+  "cultural_significance": "Thanjavur painting is closely associated with temple and devotional visual culture and the historic Thanjavur court region. Its combination of relief, gold leaf and gem/glass setting makes it a hybrid of painting, surface sculpture and ornament.",
+  "traditional_uses": [
+    "Devotional images",
+    "Temple-associated visual culture",
+    "Household worship",
+    "Portraits of kings/patrons"
+  ],
+  "modern_uses": [
+    "Home décor",
+    "Religious gifts",
+    "Housewarming gifts",
+    "Cultural exhibitions",
+    "Museum/heritage education",
+    "Contemporary commissioned devotional and non-devotional paintings"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "S. Chitra",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "M. Bhavani",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "M. Radhakrishnan",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "T. Swaminathan",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "V. Gopiraaju",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "A. Kumaresan",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "K. Indhira",
+      "status": "GI authorized user listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "T. Venkatesa Raja",
+      "status": "GI authorized user entry listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "Lalitha Lakshmi",
+      "status": "GI authorized user entry listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "G. Latha",
+      "status": "GI authorized user entry listed by IP India",
+      "source": "S1"
+    },
+    {
+      "name": "Valli Sevugan",
+      "status": "2026 exhibition artist/instructor, not treated as GI authorized-user evidence here",
+      "source": "S13"
+    }
+  ],
+  "current_status": {
+    "gi_public_record": "Registered status displayed, but displayed validity ends 03-01-2026; renewal/legal status needs direct verification.",
+    "government_classification": "Listed as GI in Government of India handicrafts award documents for 2024 and 2025.",
+    "2026_activity": "May 2026 exhibition in Kuala Lumpur by Valli Sevugan and students; Poompuhar currently sells handmade Thanjavur paintings.",
+    "practitioner_count": "No reliable official 2026 census found."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Thanjavur Paintings craft page/gallery",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Folk_Painting/Thanjavur_painting/Thanjavur_paintingwebpage.html",
+        "license": "Verify reuse conditions."
+      },
+      {
+        "source": "D'Source/NID",
+        "description": "Process photographs and craft documentation",
+        "url": "https://dsource.in/resource/thanjavur-painting/making-process",
+        "license": "Educational source; verify image reuse terms."
+      },
+      {
+        "source": "Wikimedia Commons",
+        "description": "Search for Thanjavur painting images; verify each individual file license.",
+        "url": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Thanjavur%20painting",
+        "license": "Per-file license required."
+      }
+    ],
+    "videos": [
+      {
+        "source": "D'Source/NID",
+        "description": "Thanjavur Painting process resource with media/video section.",
+        "url": "https://dsource.in/resource/thanjavur-painting/making-process"
+      },
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official craft page with image/gallery resources.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Folk_Painting/Thanjavur_painting/Thanjavur_paintingwebpage.html"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI status of Thanjavur Paintings?",
+      "answer": "IP India Application 47 is listed as Registered, Class 16, Handicraft, Certificate 32 dated 16-05-2007. However, the public record displays 'Registration Valid Upto: 03-01-2026'. Because the current date is October 2026, renewal/legal status must be verified directly before claiming an active registration.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI applicant",
+      "question": "Who applied for the GI?",
+      "answer": "Thanjavur Oviya Padhukaapu Sangam (registered body), Thanjavur.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI filing",
+      "question": "When was it filed?",
+      "answer": "04-01-2006.",
+      "source": "S1"
+    },
+    {
+      "topic": "Geography",
+      "question": "What geographical area does the GI record show?",
+      "answer": "Tamil Nadu. The craft is culturally and historically centered on Thanjavur.",
+      "source": "S1,S11"
+    },
+    {
+      "topic": "Current government classification",
+      "question": "Is it still treated as a GI craft by government handicrafts documents?",
+      "answer": "Yes. The Government of India 2024 and 2025 handicrafts award documents list Thanjavur Paintings as GI, while the official GI public record still displays the older validity date. This creates a status discrepancy that should be preserved rather than silently resolved.",
+      "source": "S8,S9,S1"
+    },
+    {
+      "topic": "History",
+      "question": "When did the tradition develop?",
+      "answer": "Government handicrafts material describes origins in the 16th century under the Nayak dynasty, with temple-linked devotional painting; broader historical accounts connect later development with Thanjavur court culture. Exact chronology should not be reduced to a single ruler or date.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Subjects",
+      "question": "What are typical subjects?",
+      "answer": "Hindu deities and mythological/religious scenes dominate; the GI compendium notes devotional purpose, with portraits of kings/patrons as a more limited secular category.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Base",
+      "question": "What is the traditional painting base?",
+      "answer": "A wooden panel, traditionally jackfruit wood, covered with cotton cloth and prepared ground; waterproof plywood is widely used today.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Relief",
+      "question": "What makes Thanjavur painting visually distinctive?",
+      "answer": "Raised gesso/relief work, especially on jewellery and borders, combined with gold leaf and stone/glass embellishment.",
+      "source": "S2,S3,S4"
+    },
+    {
+      "topic": "Gold",
+      "question": "Is real gold used?",
+      "answer": "Traditional Thanjavur paintings use gold leaf. Modern sellers may use substitutes; visual appearance alone does not prove gold purity. Poompuhar's current listings explicitly market handmade pieces with gold foil, but each product's specification should be checked.",
+      "source": "S3,S14"
+    },
+    {
+      "topic": "Gold purity",
+      "question": "What karat is documented?",
+      "answer": "Recent institutional craft documentation describes 22-carat gold foil; the GI/older sources simply describe gold leaf. Do not infer purity for every painting without product-specific evidence.",
+      "source": "S12,S14"
+    },
+    {
+      "topic": "Stones",
+      "question": "What embellishments are used?",
+      "answer": "Kundan, coloured glass, semi-precious stones and, for some commissions, precious stones are documented.",
+      "source": "S3,S5"
+    },
+    {
+      "topic": "Relief paste",
+      "question": "What is the relief made from?",
+      "answer": "Chalk/calcium carbonate combined with gum; NID documents chalk, sunnambu kallu and karuvela gum, with other contemporary binders also used.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Painting colours",
+      "question": "What colours are used?",
+      "answer": "Traditional natural pigments from leaves, roots and bark are documented; modern poster and opaque water colours are also widely documented.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Knowledge transfer",
+      "question": "How is the craft learned?",
+      "answer": "The process is highly skill-based: surface preparation, iconographic tracing, relief control, stone placement, gold leaf handling and fine painting all require repeated practical training.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Current activity",
+      "question": "Is the craft active in 2026?",
+      "answer": "Yes. A May 2026 Indian government cultural centre programme in Kuala Lumpur held an exhibition of Thanjavur Paintings by Valli Sevugan and students; Poompuhar also currently lists handmade Thanjavur paintings for sale.",
+      "source": "S13,S14"
+    },
+    {
+      "topic": "Artisan count",
+      "question": "How many active artisans are there?",
+      "answer": "No reliable 2026 official artisan census was found. The GI record contains authorized-user entries, but those should not be treated as a current workforce count.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "Does every Tanjore-style painting have GI provenance?",
+      "answer": "No. Style alone does not establish GI authorization or provenance. The RAG system should distinguish stylistic identification from GI-authorized production.",
+      "source": "S1,S12"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is it fully eco-friendly?",
+      "answer": "Do not make an absolute claim. It uses natural/traditional materials, but also plywood, synthetic adhesives, modern paints and other inputs in contemporary practice. No lifecycle assessment was located.",
+      "source": "Research limitation"
+    }
+  ],
+  "research_limitations": [
+    "Current legal GI status requires direct renewal verification because the public IP India page displays a validity date that ended 03-01-2026.",
+    "Government 2024/2025 handicraft documents still classify Thanjavur Paintings as GI, creating a source-status discrepancy.",
+    "No reliable current artisan census.",
+    "Exact material ratios and workshop-specific drying times vary; only documented process figures are encoded.",
+    "No lifecycle assessment supports absolute sustainability claims.",
+    "Modern 'Tanjore style' paintings cannot automatically be treated as GI-authorized Thanjavur Paintings."
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "craft_id": "bhavani_jamakkalam",
+  "craft_number": 11,
+  "craft_name": "Bhavani Jamakkalam",
+  "aliases": [
+    "Bhavani Jamakkalam",
+    "Bhavani Jamakalam",
+    "Bhavani Durrie"
+  ],
+  "category": "Handloom Textile / Carpet",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 16,
+    "status": "Registered",
+    "applicant": "Department of Handlooms and Textiles",
+    "filing_date": "2004-10-25",
+    "classes": "24, 27",
+    "goods": "Textile & Textile Goods",
+    "geographical_area": "Tamil Nadu",
+    "certificate_number": 9,
+    "certificate_date": "2005-07-05",
+    "valid_upto": "2034-10-24",
+    "renewal_documents": [
+      "Renewal Letter — 22-12-2023",
+      "Renewal Details — 27-10-2025"
+    ]
+  },
+  "location": {
+    "primary_center": "Bhavani",
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "documented_centres_note": "GI statement lists Bhavani plus numerous centres in Erode and some centres in Salem."
+  },
+  "definition": "Fine/thick cotton carpet or spread woven on pit looms in and around Bhavani, characterized by multicoloured crossbar effects on both sides and a fine feel/texture.",
+  "history": "The GI statement says the craft is believed to have begun with Lingayat/Veera Saivite Jangamat migrants from Mysore in the 16th century, with later participation by the Okkiliar community. It also records 1883 exhibition recognition in Madras according to the 1887 Coimbatore District Manual.",
+  "history_caution": "Origin and community statements are preserved as the GI application's historical account. They should not be treated as a complete archival genealogy.",
+  "materials": [
+    [
+      "Cotton yarn",
+      "Primary traditional yarn for warp/weft; GI statement records historical and later yarn counts.",
+      "Core",
+      "S3,S4"
+    ],
+    [
+      "Grey warp yarn",
+      "GI statement says grey-coloured yarn is used in the warp; modern warp counts include 21/17, 21/10 and 21/20 in the statement's notation.",
+      "GI statement",
+      "S4"
+    ],
+    [
+      "Dyed weft yarn",
+      "Creates the strong multicoloured horizontal/crossbar effect.",
+      "Core",
+      "S3,S4"
+    ],
+    [
+      "Karaikan thread",
+      "GI statement identifies it as a modern warp thread.",
+      "Documented modern material",
+      "S4"
+    ],
+    [
+      "Acrylic / artificial-silk yarn",
+      "Documented as additional yarn types used in some contemporary production.",
+      "Documented variant",
+      "S4"
+    ],
+    [
+      "Natural dye materials",
+      "Historical dyeing used materials including kadukkai (gall-nut) husk, green vitriol, turmeric and indigo.",
+      "Historical process",
+      "S4"
+    ],
+    [
+      "Aniline / synthetic dyes",
+      "The GI statement records historical use of aniline dyes and says artificial dyes later became dominant.",
+      "Modern/historical transition",
+      "S4"
+    ]
+  ],
+  "tools": [
+    [
+      "Pit loom",
+      "Primary handloom structure for weaving Jamakkalam.",
+      "Core",
+      "S2,S4,S5"
+    ],
+    [
+      "Treadles",
+      "Foot-operated mechanism controls shedding/heald movement.",
+      "Loom control",
+      "S5"
+    ],
+    [
+      "Healds/string heddles",
+      "Raise/lower selected warp groups to form the shed.",
+      "Loom control",
+      "S5"
+    ],
+    [
+      "Bamboo reed / sley",
+      "Guides warp spacing and beats the weft into the cloth.",
+      "Beat-up",
+      "S5"
+    ],
+    [
+      "Throw shuttle",
+      "Carries the weft across the shed; GI statement specifically calls the loom a throw-shuttle pit loom.",
+      "Weft insertion",
+      "S4,S5"
+    ],
+    [
+      "Pirn/bobbin",
+      "Carries wound weft inside the shuttle.",
+      "Weft preparation",
+      "S5"
+    ],
+    [
+      "Warp beam",
+      "Holds/feeds the warp yarns.",
+      "Warp control",
+      "S5"
+    ],
+    [
+      "Cloth roller / beam",
+      "Takes up completed cloth.",
+      "Take-up",
+      "S5"
+    ],
+    [
+      "Tamarind-wood shuttle",
+      "Documented because it is sturdy and slides through the coarse warp; it is oiled periodically.",
+      "Shuttle variant",
+      "S5"
+    ],
+    [
+      "Dyeing vessels/tanks",
+      "Used to prepare and hold dye baths in the documented historical process.",
+      "Dyeing",
+      "S4"
+    ]
+  ],
+  "preparation": [
+    "Source suitable yarn.",
+    "Dye yarn using documented natural or synthetic methods depending on workshop practice.",
+    "Dry and prepare dyed yarn.",
+    "Warp and set pit loom.",
+    "Wind weft onto pirns.",
+    "Load shuttle.",
+    "Establish shed using treadles/heddles.",
+    "Throw shuttle and beat up weft.",
+    "Build multicoloured crossbars/stripes.",
+    "Add Korvai motifs where required.",
+    "Coordinate multiple weavers for wide pieces.",
+    "Weave to required dimensions.",
+    "Cut and knot warp ends.",
+    "Inspect and grade."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and prepare yarn",
+      "detailed_explanation": "Yarn is the basic raw material. The GI statement records different counts over time and notes modern warp/weft specifications; the Government GI compendium describes the product as a thick cotton durrie/carpet. [VERIFIED]",
+      "materials": "Cotton yarn; documented variants",
+      "tools": "Yarn handling tools",
+      "technique": "Material preparation",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Yarn count and type affect thickness, texture and achievable design.",
+      "common_problems": "Incorrect count or damaged yarn can alter density and durability.",
+      "craftsperson_skill": "Selecting yarn suitable for the intended Jamakkalam.",
+      "source": "S3,S4"
+    },
+    {
+      "step": 2,
+      "name": "Prepare and dye yarn",
+      "detailed_explanation": "Historically, colours such as black, blue and khaki were made using materials including gall-nut husk, green vitriol, turmeric and indigo. The GI statement says artificial dyes later became common. [VERIFIED WITH HISTORICAL/MODERN VARIANT]",
+      "materials": "Yarn; dye materials",
+      "tools": "Dye vessels/tanks; heating setup",
+      "technique": "Yarn dyeing",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Colour recipe and dye method depend on workshop practice.",
+      "common_problems": "Uneven dye uptake produces shade variation.",
+      "craftsperson_skill": "Colour and dye-bath control.",
+      "source": "S4"
+    },
+    {
+      "step": 3,
+      "name": "Dry dyed yarn",
+      "detailed_explanation": "The historical statement describes repeatedly immersing yarn in hot dye, squeezing it and sun-drying it. [VERIFIED HISTORICAL PROCESS]",
+      "materials": "Dyed yarn",
+      "tools": "Drying area",
+      "technique": "Drying",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Yarn should dry adequately before winding/warping.",
+      "common_problems": "Incomplete drying can complicate subsequent handling.",
+      "craftsperson_skill": "Judging yarn readiness.",
+      "source": "S4"
+    },
+    {
+      "step": 4,
+      "name": "Prepare warp",
+      "detailed_explanation": "Warp yarns are measured, arranged and placed on the loom. The GI statement records grey warp as a characteristic feature and modern warp yarn counts. [VERIFIED]",
+      "materials": "Warp yarn",
+      "tools": "Warping/loom setup tools",
+      "technique": "Warp preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain even spacing and tension.",
+      "common_problems": "Uneven warp produces density and edge problems.",
+      "craftsperson_skill": "Warp alignment and tension judgement.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 5,
+      "name": "Set the pit loom",
+      "detailed_explanation": "The traditional loom is a wooden pit loom. The weaver sits at the level of the weaving surface and operates treadles with the feet while the hands handle the shuttle. [VERIFIED]",
+      "materials": "Prepared warp; loom",
+      "tools": "Pit loom; treadles; heddles; reed",
+      "technique": "Loom setting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Warp must be correctly threaded through heddles and reed.",
+      "common_problems": "Incorrect threading causes pattern or shed errors.",
+      "craftsperson_skill": "Loom dressing.",
+      "source": "S5"
+    },
+    {
+      "step": 6,
+      "name": "Wind weft onto pirns",
+      "detailed_explanation": "Weft yarn is wound onto a pirn/bobbin and loaded into the shuttle. [VERIFIED]",
+      "materials": "Dyed weft yarn",
+      "tools": "Pirn; shuttle",
+      "technique": "Weft preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Wind consistently so the shuttle feeds smoothly.",
+      "common_problems": "Loose or uneven winding causes stoppages and irregular picks.",
+      "craftsperson_skill": "Weft preparation.",
+      "source": "S5"
+    },
+    {
+      "step": 7,
+      "name": "Form the shed",
+      "detailed_explanation": "Treadles raise/lower heddles to create the opening through which the shuttle passes. [VERIFIED]",
+      "materials": "Warp",
+      "tools": "Treadles; heddles",
+      "technique": "Shedding",
+      "approximate_time": "Continuous",
+      "important_conditions": "The shed must open cleanly.",
+      "common_problems": "Mis-shed warp creates errors and can damage yarn.",
+      "craftsperson_skill": "Foot-hand coordination.",
+      "source": "S5"
+    },
+    {
+      "step": 8,
+      "name": "Throw the shuttle",
+      "detailed_explanation": "The weaver passes the shuttle carrying coloured weft across the shed. [VERIFIED]",
+      "materials": "Dyed weft",
+      "tools": "Shuttle",
+      "technique": "Picking/weft insertion",
+      "approximate_time": "Continuous",
+      "important_conditions": "Consistent shuttle movement maintains pick regularity.",
+      "common_problems": "Uneven insertion creates loose/tight sections.",
+      "craftsperson_skill": "Rhythm and coordination.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 9,
+      "name": "Beat up the weft",
+      "detailed_explanation": "The reed/sley is moved to pack each weft pick into the fabric, building the heavy, dense structure. [VERIFIED]",
+      "materials": "Warp and weft",
+      "tools": "Bamboo reed/sley",
+      "technique": "Beat-up",
+      "approximate_time": "Continuous",
+      "important_conditions": "Beat density controls thickness and compactness.",
+      "common_problems": "Over/under beating changes texture and dimensions.",
+      "craftsperson_skill": "Tension and beat judgement.",
+      "source": "S5"
+    },
+    {
+      "step": 10,
+      "name": "Build crossbar/stripe design",
+      "detailed_explanation": "Different coloured wefts are interlaced to create the characteristic multicoloured horizontal crossbar effect. [VERIFIED]",
+      "materials": "Multiple dyed wefts",
+      "tools": "Shuttle; reed",
+      "technique": "Striped composition",
+      "approximate_time": "Continuous",
+      "important_conditions": "Colour sequence and pick count must remain consistent.",
+      "common_problems": "Incorrect colour sequence or pick density disrupts the design.",
+      "craftsperson_skill": "Pattern memory and counting.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 11,
+      "name": "Work Korvai motifs where required",
+      "detailed_explanation": "The GI statement says letters, figures and natural scenes can be woven by hand using the Korvai method. [VERIFIED]",
+      "materials": "Coloured yarns",
+      "tools": "Shuttle; hand-weaving tools",
+      "technique": "Korvai / discontinuous colour joining",
+      "approximate_time": "Not specified",
+      "important_conditions": "Motif edges require controlled interlacing.",
+      "common_problems": "Poor joins create gaps or loose floats.",
+      "craftsperson_skill": "Motif weaving skill.",
+      "source": "S4"
+    },
+    {
+      "step": 12,
+      "name": "Coordinate multiple weavers for wide pieces",
+      "detailed_explanation": "The GI statement documents that large/wide Jamakkalams can require two or three weavers on one pit loom, with coordinated shuttle work. [VERIFIED]",
+      "materials": "Warp/weft; large loom setup",
+      "tools": "Pit loom; shuttles",
+      "technique": "Team weaving",
+      "approximate_time": "Size-dependent",
+      "important_conditions": "Weavers must maintain synchronized rhythm and tension.",
+      "common_problems": "Timing mismatch causes uneven edges and density.",
+      "craftsperson_skill": "Team coordination.",
+      "source": "S4"
+    },
+    {
+      "step": 13,
+      "name": "Continue to required dimensions",
+      "detailed_explanation": "Documented traditional sizes include examples such as 34×72, 40×78, 46×84, 52×90 and 60×90; these are historical/documented sizes, not universal modern standards. [VERIFIED]",
+      "materials": "Woven Jamakkalam",
+      "tools": "Loom; measuring tools",
+      "technique": "Dimension control",
+      "approximate_time": "Size-dependent",
+      "important_conditions": "Measure during take-up to avoid cumulative size errors.",
+      "common_problems": "Warp/weft shrinkage or uneven take-up can alter dimensions.",
+      "craftsperson_skill": "Dimension judgement.",
+      "source": "S4"
+    },
+    {
+      "step": 14,
+      "name": "Finish ends",
+      "detailed_explanation": "When the required length is reached, the warp threads are cut and knotted at the ends. [VERIFIED]",
+      "materials": "Finished woven textile",
+      "tools": "Scissors/cutting tool; hands",
+      "technique": "End finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Secure ends to prevent unraveling.",
+      "common_problems": "Loose knots can cause fraying.",
+      "craftsperson_skill": "Finishing skill.",
+      "source": "S4"
+    },
+    {
+      "step": 15,
+      "name": "Inspect and grade",
+      "detailed_explanation": "The GI statement describes cooperative quality appraisers checking size, warp and weft against specification/rule-book criteria. [VERIFIED HISTORICAL GI-PROCESS DESCRIPTION]",
+      "materials": "Finished Jamakkalam",
+      "tools": "Measuring tools; visual/physical inspection",
+      "technique": "Quality inspection",
+      "approximate_time": "Not specified",
+      "important_conditions": "Specifications vary by product/period; use current applicable standards where available.",
+      "common_problems": "Wrong dimensions/yarn specifications can lead to rejection.",
+      "craftsperson_skill": "Experienced inspection.",
+      "source": "S4"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Pit-loom weaving",
+      "description": "Jamakkalams are woven on traditional pit looms, with the weaver operating treadles at ground level.",
+      "source": "S2,S4,S5"
+    },
+    {
+      "name": "Throw-shuttle weaving",
+      "description": "The GI statement explicitly identifies a throw shuttle in the pit-loom process.",
+      "source": "S4"
+    },
+    {
+      "name": "Dense beat-up",
+      "description": "Closely packed weft creates the characteristic heavy, durable carpet/spread structure.",
+      "source": "S4,S5"
+    },
+    {
+      "name": "Multicoloured crossbars",
+      "description": "Different coloured wefts create the signature horizontal/crossbar effect visible on both sides.",
+      "source": "S2,S3,S4"
+    },
+    {
+      "name": "Korvai",
+      "description": "The GI statement documents hand-woven letters, figures and natural scenes using Korvai.",
+      "source": "S4"
+    },
+    {
+      "name": "Team weaving",
+      "description": "Wide Jamakkalams may require coordinated work by multiple weavers on one loom.",
+      "source": "S4"
+    },
+    {
+      "name": "Yarn dyeing before weaving",
+      "description": "Colour is built into dyed yarn before the textile is woven, rather than printing the completed carpet.",
+      "source": "S4"
+    }
+  ],
+  "design_characteristics": [
+    "Heavy/dense cotton construction",
+    "Multicoloured horizontal crossbars",
+    "Two-sided visual effect",
+    "Strong colour contrasts",
+    "Handwoven Korvai letters/figures/scenes on selected products",
+    "Grey warp described in GI statement"
+  ],
+  "traditional_uses": [
+    "Floor spreads",
+    "Carpets/durries",
+    "Marriage-hall spreads",
+    "Dining-hall spreads",
+    "Mosque floor spreads",
+    "Traditional gift use",
+    "Warm-clothing/spread use in some regions"
+  ],
+  "modern_uses": [
+    "Easy-chair spreads",
+    "Table spreads",
+    "Carry bags",
+    "Backpacks",
+    "Contemporary fashion/accessory products",
+    "Decorative and home-furnishing applications"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Bhavani handloom weavers",
+      "status": "Craft-practitioner group",
+      "detail": "The GI statement describes skilled artisans, predominantly women in the production system at the time of the application, and documents cooperative quality appraisers.",
+      "source": "S4"
+    },
+    {
+      "name": "Sakthivel Periyasamy",
+      "status": "Contemporary practitioner documented by Vino Supraja Atelier",
+      "detail": "A contemporary Bhavani Jamakkalam weaver documented working on a pit loom and maintaining knowledge of yarn alignment, loom construction, interlocked weft work and tension control. This is a secondary practitioner profile, not a government census.",
+      "source": "S7"
+    }
+  ],
+  "current_status": {
+    "gi": "Current IP India record displays Registered and validity through 24-10-2034; renewal documents dated 2023 and 2025 are visible.",
+    "government_activity": "Erode District Government currently lists Bhavani and Anthiyur as Jamakkalam/mat handloom-production areas.",
+    "workforce": "No reliable 2026 Jamakkalam-specific official artisan count found.",
+    "challenge": "Secondary sources and research literature describe pressure from powerloom/cheap-machine-made competition; do not use historical workforce figures as current counts."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Erode District Government",
+        "description": "Government page with Bhavani Jamakkalam product information.",
+        "url": "https://erode.nic.in/handlooms-erode/",
+        "license": "Check site terms before reuse."
+      },
+      {
+        "source": "Oriental Rug & Textile Society",
+        "description": "Illustrated PDF explaining pit loom structure, shuttle, pirn, warp and weaving mechanics.",
+        "url": "https://www.orientalrugandtextilesociety.org.uk/_files/ugd/a762d0_bfcd2d6828ec4ca98af00598f7e19210.pdf",
+        "license": "Check publication/image permissions."
+      }
+    ],
+    "videos": [
+      {
+        "source": "Vino Supraja Atelier",
+        "description": "Contemporary Bhavani Jamakkalam weaving documentation and practitioner profile.",
+        "url": "https://vinosupraja.com/pages/sakthivel-periyasamy"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI registration for Bhavani Jamakkalam?",
+      "answer": "GI Application 16; Registered; applicant Department of Handlooms and Textiles; filed 25-10-2004; Classes 24 and 27; goods Textile & Textile Goods; GI area Tamil Nadu; Certificate 9 dated 05-07-2005.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI validity",
+      "question": "Is Bhavani Jamakkalam currently registered?",
+      "answer": "The current IP India record displays Registered and a validity date of 24-10-2034. It also shows renewal documents dated 22-12-2023 and 27-10-2025. This is a stronger current-status record than several older GI crafts in the sequence.",
+      "source": "S1"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is Bhavani Jamakkalam made?",
+      "answer": "The GI statement identifies Bhavani and surrounding areas in Erode district, with a long list of manufacturing centres; the current Erode District Government page identifies Bhavani and Anthiyur as Jamakkalam/mat production areas.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Product",
+      "question": "What is Bhavani Jamakkalam?",
+      "answer": "A thick/fine cotton carpet or spread woven on pit looms around Bhavani, recognized for multicoloured crossbar effects on both sides and a fine texture.",
+      "source": "S3,S4"
+    },
+    {
+      "topic": "History",
+      "question": "What is the documented origin story?",
+      "answer": "The GI statement says the craft is believed to have begun with Lingayat/Veera Saivite Jangamat migrants from Mysore in the 16th century; it also credits named community figures with promoting/popularizing the craft. Treat this as the GI statement's historical account, not complete archival proof.",
+      "source": "S4"
+    },
+    {
+      "topic": "Materials",
+      "question": "What is the main raw material?",
+      "answer": "Yarn, especially cotton yarn. The GI statement records historical yarn counts and modern warp/weft specifications, with additional yarn types documented for some production.",
+      "source": "S4"
+    },
+    {
+      "topic": "Dyeing",
+      "question": "Are the colours traditionally natural?",
+      "answer": "Historical dyeing used gall-nut husk, green vitriol, turmeric and indigo for colours including khaki, black and blue. The GI statement also records aniline/synthetic dyes and says artificial dyes later became common.",
+      "source": "S4"
+    },
+    {
+      "topic": "Weaving",
+      "question": "What loom is used?",
+      "answer": "A pit loom with foot-operated treadles and a shuttle. The GI statement calls it a throw-shuttle pit loom.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Design",
+      "question": "What is the signature visual feature?",
+      "answer": "Multicoloured horizontal/crossbar effects on both sides. Hand-woven letters, figures and natural scenes may be produced using Korvai.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Size",
+      "question": "What sizes are documented?",
+      "answer": "Historical GI documentation lists examples including 34×72, 40×78, 46×84, 52×90 and 60×90. These should be stored as documented historical examples, not universal current specifications.",
+      "source": "S4"
+    },
+    {
+      "topic": "Quality",
+      "question": "How was quality traditionally checked?",
+      "answer": "The GI statement describes cooperative appraisers checking size, warp and weft against specifications and a rule book through physical examination/comparison.",
+      "source": "S4"
+    },
+    {
+      "topic": "Current ecosystem",
+      "question": "What does the current Erode Government page show?",
+      "answer": "The Department of Handlooms says Bhavani and Anthiyur produce Jamakkalam and mats; the district department currently reports 191 handloom weavers' cooperative societies across Erode district, but this is not a Jamakkalam-specific artisan count.",
+      "source": "S2"
+    },
+    {
+      "topic": "Artisan count",
+      "question": "How many people currently make Bhavani Jamakkalam?",
+      "answer": "Do not use the old GI statement's approximately 10,000 direct and 15,000 ancillary figures as a 2026 census. No reliable current Jamakkalam-specific official workforce census was found.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Modern uses",
+      "question": "What are current uses?",
+      "answer": "Floor spreads, mats, easy-chair/table spreads and contemporary products/accessories such as carry bags/backpacks. Government GI material specifically notes backpacks and carry bags.",
+      "source": "S3,S6"
+    },
+    {
+      "topic": "Powerloom",
+      "question": "Is it powerloom-made?",
+      "answer": "The GI statement says experiments with power looms did not yield the desired result and states that power looms were not used for the weaving process at the time of that statement. Contemporary market sources report competition from powerloom products, so GI provenance should not be inferred from appearance alone.",
+      "source": "S4, secondary sources"
+    }
+  ],
+  "research_limitations": [
+    "The GI statement's workforce figures are historical and should not be used as a 2026 census.",
+    "Exact modern yarn counts and dye recipes vary; historical specifications are preserved as source-specific data.",
+    "The origin story is a GI application historical account, not a complete archival genealogy.",
+    "No single universal current production time was established.",
+    "Powerloom competition exists in the wider market, but appearance alone cannot establish GI provenance."
+  ]
+}

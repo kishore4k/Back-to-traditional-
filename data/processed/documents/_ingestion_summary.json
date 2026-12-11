@@ -1,0 +1,174 @@
+{
+  "total_crafts": 16,
+  "successful": 16,
+  "failed": 0,
+  "missing": 0,
+  "crafts": {
+    "thanjavur_doll": {
+      "craft_id": "thanjavur_doll",
+      "status": "success",
+      "documents_created": 49,
+      "files_found": {
+        "markdown": "data/crafts/thanjavur_doll/thanjavur_doll-1.md",
+        "json": "data/crafts/thanjavur_doll/thanjavur_doll-2.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/thanjavur_doll_docs.json"
+    },
+    "arumbavur_wood_carving": {
+      "craft_id": "arumbavur_wood_carving",
+      "status": "success",
+      "documents_created": 63,
+      "files_found": {
+        "markdown": "data/crafts/arumbavur_wood_carving/arumbavur_wood_carving.md",
+        "json": "data/crafts/arumbavur_wood_carving/arumbavur_wood_carving.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/arumbavur_wood_carving_docs.json"
+    },
+    "nachiarkoil_kuthuvilakku": {
+      "craft_id": "nachiarkoil_kuthuvilakku",
+      "status": "success",
+      "documents_created": 69,
+      "files_found": {
+        "markdown": "data/crafts/nachiarkoil_kuthuvilakku/nachiarkoil_kuthuvilakku.md",
+        "json": "data/crafts/nachiarkoil_kuthuvilakku/nachiarkoil_kuthuvilakku.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/nachiarkoil_kuthuvilakku_docs.json"
+    },
+    "mahabalipuram_stone_sculpture": {
+      "craft_id": "mahabalipuram_stone_sculpture",
+      "status": "success",
+      "documents_created": 24,
+      "files_found": {
+        "markdown": "data/crafts/mahabalipuram_stone_sculpture/mahabalipuram_stone_sculpture.md",
+        "json": "data/crafts/mahabalipuram_stone_sculpture/mahabalipuram_stone_sculpture.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/mahabalipuram_stone_sculpture_docs.json"
+    },
+    "pattamadai_pai": {
+      "craft_id": "pattamadai_pai",
+      "status": "success",
+      "documents_created": 55,
+      "files_found": {
+        "markdown": "data/crafts/pattamadai_pai/pattamadai_pai.md",
+        "json": "data/crafts/pattamadai_pai/pattamadai_pai.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/pattamadai_pai_docs.json"
+    },
+    "toda_embroidery": {
+      "status": "success",
+      "documents_created": 3,
+      "issues": [],
+      "files_found": {}
+    },
+    "thanjavur_painting": {
+      "craft_id": "thanjavur_painting",
+      "status": "success",
+      "documents_created": 49,
+      "files_found": {
+        "markdown": "data/crafts/thanjavur_painting/thanjavur_painting.md",
+        "json": "data/crafts/thanjavur_painting/thanjavur_painting.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/thanjavur_painting_docs.json"
+    },
+    "thanjavur_veenai": {
+      "craft_id": "thanjavur_veenai",
+      "status": "success",
+      "documents_created": 53,
+      "files_found": {
+        "markdown": "data/crafts/thanjavur_veena/thanjavur_veena.md",
+        "json": "data/crafts/thanjavur_veena/thanjavur_veena.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/thanjavur_veenai_docs.json"
+    },
+    "chettinad_kottan": {
+      "status": "success",
+      "documents_created": 3,
+      "issues": [],
+      "files_found": {}
+    },
+    "madurai_sungudi": {
+      "craft_id": "madurai_sungudi",
+      "status": "success",
+      "documents_created": 47,
+      "files_found": {
+        "markdown": "data/crafts/madurai_sungudi/madurai_sungudi.md",
+        "json": "data/crafts/madurai_sungudi/madurai_sungudi.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/madurai_sungudi_docs.json"
+    },
+    "bhavani_jamakkalam": {
+      "craft_id": "bhavani_jamakkalam",
+      "status": "success",
+      "documents_created": 51,
+      "files_found": {
+        "markdown": "data/crafts/bhavani_jamakkalam/bhavani_jamakkalam.md",
+        "json": "data/crafts/bhavani_jamakkalam/bhavani_jamakkalam.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/bhavani_jamakkalam_docs.json"
+    },
+    "kallakurichi_wood_carving": {
+      "craft_id": "kallakurichi_wood_carving",
+      "status": "success",
+      "documents_created": 46,
+      "files_found": {
+        "markdown": "data/crafts/kallakurichi_wood_carving/kallakurichi_wood_carving.md",
+        "json": "data/crafts/kallakurichi_wood_carving/kallakurichi_wood_carving.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/kallakurichi_wood_carving_docs.json"
+    },
+    "karuppur_kalamkari": {
+      "craft_id": "karuppur_kalamkari",
+      "status": "success",
+      "documents_created": 35,
+      "files_found": {
+        "markdown": "data/crafts/karuppur_kalamkari/karuppur_kalamkari.md",
+        "json": "data/crafts/karuppur_kalamkari/karuppur_kalamkari.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/karuppur_kalamkari_docs.json"
+    },
+    "temple_jewellery_nagercoil": {
+      "craft_id": "temple_jewellery_nagercoil",
+      "status": "success",
+      "documents_created": 44,
+      "files_found": {
+        "markdown": "data/crafts/temple_jewellery_nagercoil/temple_jewellery_nagercoil.md",
+        "json": "data/crafts/temple_jewellery_nagercoil/temple_jewellery_nagercoil.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/temple_jewellery_nagercoil_docs.json"
+    },
+    "thanjavur_netti_works": {
+      "craft_id": "thanjavur_netti_works",
+      "status": "success",
+      "documents_created": 36,
+      "files_found": {
+        "markdown": "data/crafts/thanjavur_netti_works/thanjavur_netti_works.md",
+        "json": "data/crafts/thanjavur_netti_works/thanjavur_netti_works.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/thanjavur_netti_works_docs.json"
+    },
+    "thanjavur_art_plate": {
+      "craft_id": "thanjavur_art_plate",
+      "status": "success",
+      "documents_created": 45,
+      "files_found": {
+        "markdown": "data/crafts/thanjavur_art_plate/thanjavur_art_plate.md",
+        "json": "data/crafts/thanjavur_art_plate/thanjavur_art_plate.json"
+      },
+      "issues": [],
+      "output_file": "/mnt/data/btt_work/data/processed/documents/thanjavur_art_plate_docs.json"
+    }
+  }
+}

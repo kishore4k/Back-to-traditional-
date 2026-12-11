@@ -1,0 +1,65 @@
+.crafts-page {
+  padding: 3rem 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.crafts-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.crafts-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 1rem 0;
+}
+
+.crafts-subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin: 0;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.crafts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .crafts-page {
+    padding: 2rem 0;
+  }
+
+  .crafts-title {
+    font-size: 2rem;
+  }
+
+  .crafts-subtitle {
+    font-size: 1rem;
+  }
+
+  .crafts-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .crafts-title {
+    color: #f9fafb;
+  }
+
+  .crafts-subtitle {
+    color: #9ca3af;
+  }
+}

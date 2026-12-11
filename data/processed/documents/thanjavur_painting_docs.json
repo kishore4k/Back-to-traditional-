@@ -1,0 +1,896 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_001",
+      "craft_id": "thanjavur_painting",
+      "title": "Thanjavur Paintings — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft 7 in the KalaSetu sequence**  \n**Category:** Folk Painting / GI Handicraft  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_002",
+      "craft_id": "thanjavur_painting",
+      "title": "Evidence labels",
+      "content": "- **[A] Official/primary:** GI Registry, Government of India/Tamil Nadu, official institutional records.\n- **[B] Institutional research:** NID/D'Source and specialist documentation.\n- **[LIMITATION]** Evidence insufficient for a hard claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_003",
+      "craft_id": "thanjavur_painting",
+      "title": "1. GI Identity",
+      "content": "- GI: **Thanjavur Paintings**\n- Application: **47**\n- IP India displayed status: **Registered**\n- Applicant: **Thanjavur Oviya Padhukaapu Sangam (Reg Body)**\n- Filing: **04-01-2006**\n- Class: **16**\n- Goods: **Handicraft**\n- Geographical area: **Tamil Nadu**\n- Certificate: **32**\n- Certificate date: **16-05-2007**\n- Public IP India page displays validity through **03-01-2026**. [S1]\n\n### Critical current-status warning\nAs of the research date **05-10-2026**, the displayed validity date has passed. The public IP India record still says “Registered,” and its visible renewal documents are from 2016. Meanwhile, Government of India handicraft documents for **2024 and 2025** still classify Thanjavur Paintings as a GI craft. [S1,S8,S9]\n\nTherefore the RAG answer must be:\n\n> **“GI registration is recorded as Registered, but the public record displays validity ending 03-01-2026; current renewal/legal status must be verified directly with IP India.”**\n\nDo **not** simplify this to “active GI” without verification.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_004",
+      "craft_id": "thanjavur_painting",
+      "title": "2. Geography",
+      "content": "Thanjavur is the traditional centre of the craft in Tamil Nadu. The current district is in the Cauvery delta and its headquarters is Thanjavur. [S11]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_005",
+      "craft_id": "thanjavur_painting",
+      "title": "3. History",
+      "content": "The Development Commissioner (Handicrafts) describes Thanjavur painting as originating in the **16th century during the Nayak dynasty**, with deep roots in temple traditions and devotional imagery. [S2]\n\nThe GI compendium describes a highly stylized, devotional, gem-set and gilded painting tradition with more than three centuries of development. [S3]\n\n**Historical caution:** The tradition should not be reduced to a single founder or ruler. Nayak-period development, later Thanjavur court patronage and artisan-family histories are separate layers of the historical record.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_006",
+      "craft_id": "thanjavur_painting",
+      "title": "4. Core Identity",
+      "content": "Thanjavur painting is distinctive because several crafts are combined:\n1. rigid wooden panel,\n2. cloth-covered prepared ground,\n3. raised gesso/relief,\n4. gold-leaf gilding,\n5. coloured glass/kundan/stone setting,\n6. detailed figurative painting.\n\nThe result is closer to a **painted relief + jewellery-like surface + devotional image** than to a flat painting alone. [S2,S3,S4]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_007",
+      "craft_id": "thanjavur_painting",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Jackfruit wood / plywood | Rigid panel base; jackfruit wood traditionally used, plywood common today. | Traditional + modern | S4,S5 |\n| Cotton/Gada cloth | Stretched and pasted over the wooden panel to create the painting support. | Traditional | S4,S5 |\n| Indigenous gum / root gum | Adhesive for fixing cloth to the panel. | Traditional | S4,S5 |\n| Chukangu powder | Root powder mixed with adhesive for board coating. | Traditional craft material | S4,S5 |\n| Calcium carbonate / sunnambu kallu | Fine mineral powder in the ground/base coating and relief preparation. | Traditional | S2,S5 |\n| Chalk powder | Main component of the relief/gesso paste. | Traditional | S4,S5 |\n| Karuvela/babul gum | Binder used in relief paste and gold-leaf adhesion. | Traditional | S4,S5 |\n| Gold leaf | Applied over raised/embossed areas; traditional Thanjavur painting uses gilded gold leaf. | Defining material | S2,S3,S4 |\n| Kundan / coloured glass / stones | Jewelled embellishment for ornaments and borders. | Traditional + modern | S3,S5 |\n| Pigments / paints | Figure, background and detail colours; natural pigments and modern poster/opaque colours are documented. | Traditional + modern | S4,S5 |\n| Mooligai (herbal) colours | Natural pigments from leaves, roots and bark; require preparation and have limited shelf life. | Traditional | S5 |\n| Teak wood | Frame material. | Modern/common | S5 |\n| Glass | Protective cover over the finished framed painting. | Modern/common | S4,S5 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_008",
+      "craft_id": "thanjavur_painting",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Palagai / wooden panel | Painting support. | Base preparation | S5 |\n| Metal blade | Removing air bubbles and smoothing cloth-covered board. | Surface preparation | S4 |\n| Polishing stone + emery sheet | Smooth the coated board before tracing. | Surface preparation | S4,S5 |\n| Tracing sheet/template | Transfers established religious/iconographic composition. | Drawing | S4,S5 |\n| Squirrel-tail (anil vaal) brush | Fine outlining and detail work. | Painting/detail | S4,S5 |\n| Squeeze bottle/cone | Applies thick relief/gesso paste for raised designs. | Embossing | S6,S4 |\n| Scissors | Cuts gold leaf to required size. | Gold leaf | S5 |\n| Cloth | Presses/smooths gold leaf and relief work. | Gold leaf | S4,S5 |\n| Diamond cutter | Traditional cutting of coloured glass shapes. | Stone/glass work | S4,S5 |\n| Lac stick | Holds glass during shaping. | Glass work | S5 |\n| Brushes | Painting and detailing. | Painting | S4,S5 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_009",
+      "craft_id": "thanjavur_painting",
+      "title": "7. Preparation",
+      "content": "1. Select rigid panel.\n2. Mount cotton cloth.\n3. Apply multi-coat ground.\n4. Smooth and polish.\n5. Trace established composition.\n6. Prepare relief paste.\n7. Prepare stones/glass and gold leaf.\n8. Prepare colours.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_010",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - ### Step 1: Select and size the panel",
+      "content": "**Explanation:** Traditionally jackfruit wood was used because of resistance to termites/rot; waterproof plywood is common today. The panel is cut to the required dimensions. [VERIFIED]  \n**Materials:** Jackfruit wood or plywood  \n**Tools:** Saw/cutting tools  \n**Technique:** Panel preparation  \n**Approximate time:** Not specified  \n**Important conditions:** Panel must be rigid and appropriately sized.  \n**Common problems:** Warped or unstable support can damage the painting later.  \n**Craftsperson skill:** Judging panel quality.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_011",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 2: Mount cotton cloth",
+      "content": "**Explanation:** Cotton cloth is pasted/stretched over the panel using indigenous gum/adhesive. A metal blade is used to remove air bubbles. [VERIFIED]  \n**Materials:** Cotton/Gada cloth; indigenous gum  \n**Tools:** Metal blade  \n**Technique:** Cloth mounting  \n**Approximate time:** Not specified  \n**Important conditions:** Cloth should be evenly tensioned and bonded.  \n**Common problems:** Bubbles/wrinkles create surface defects.  \n**Craftsperson skill:** Even stretching and smoothing.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_012",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 3: Apply ground coating",
+      "content": "**Explanation:** A paste made from chukangu powder and adhesive is applied in multiple coats. NID documentation describes three coats over about ten days including drying between coats. [VERIFIED]  \n**Materials:** Chukangu powder; adhesive; cloth panel  \n**Tools:** Brush/applicator; smoothing tools  \n**Technique:** Ground preparation  \n**Approximate time:** ~10 days for three coats in one documented NID process  \n**Important conditions:** Allow adequate drying between coats.  \n**Common problems:** Premature sanding or uneven coats can produce pits/roughness.  \n**Craftsperson skill:** Consistency control and patience.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_013",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 4: Smooth and polish",
+      "content": "**Explanation:** The dried coated board is rubbed with a polishing stone and emery sheet to create a smooth surface with mild sheen. [VERIFIED]  \n**Materials:** Coated panel  \n**Tools:** Polishing stone; emery sheet  \n**Technique:** Surface finishing  \n**Approximate time:** Not specified  \n**Important conditions:** Surface should be smooth enough for accurate tracing and relief.  \n**Common problems:** Roughness remains visible under paint/gold.  \n**Craftsperson skill:** Tactile surface judgement.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_014",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 5: Trace the composition",
+      "content": "**Explanation:** A pierced/tracing template can transfer the established religious composition using charcoal dust; soot is used for clearer preliminary outlining. [VERIFIED]  \n**Materials:** Tracing sheet; charcoal dust; soot  \n**Tools:** Template; brush  \n**Technique:** Tracing  \n**Approximate time:** Not specified  \n**Important conditions:** Proportions and iconographic placement must be correct.  \n**Common problems:** Misregistration becomes difficult to hide after embossing.  \n**Craftsperson skill:** Iconographic drawing knowledge.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_015",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 6: Prepare relief/gesso paste",
+      "content": "**Explanation:** A paste of chalk/calcium carbonate with gum is prepared for raised areas. D'Source documents chalk + sunnambu kallu + karuvela gum. [VERIFIED]  \n**Materials:** Chalk; calcium carbonate; karuvela gum  \n**Tools:** Mixing/applicator  \n**Technique:** Gesso/relief preparation  \n**Approximate time:** Not specified  \n**Important conditions:** Paste needs sufficient body to hold raised profiles.  \n**Common problems:** Too thin collapses; too thick becomes difficult to shape.  \n**Craftsperson skill:** Relief-paste consistency judgement.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_016",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 7: Build embossed areas",
+      "content": "**Explanation:** Relief paste is applied in layers to jewellery, borders and selected motifs, creating the characteristic raised surface. Fine details are added after initial drying. [VERIFIED]  \n**Materials:** Relief paste  \n**Tools:** Brush; squeeze bottle/cone  \n**Technique:** Embossing / gesso relief  \n**Approximate time:** Not specified  \n**Important conditions:** Raised height and edges should remain controlled.  \n**Common problems:** Uneven relief creates distorted gold surface.  \n**Craftsperson skill:** Steady hand and spatial control.  \n**Source:** S4,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_017",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 8: Set stones / glass",
+      "content": "**Explanation:** Kundan, coloured glass or other documented stones are fixed into designated jewellery/ornament areas. Traditional coloured-glass preparation used cutting, lac and shaping; current practice often uses ready-made stones. [VERIFIED WITH HISTORICAL VARIATION]  \n**Materials:** Kundan/glass/stones; adhesive  \n**Tools:** Diamond cutter/lac stick in traditional glass method  \n**Technique:** Gem setting  \n**Approximate time:** Not specified  \n**Important conditions:** Stones must sit flush and align with the design.  \n**Common problems:** Loose or misaligned stones spoil the relief pattern.  \n**Craftsperson skill:** Fine placement skill.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_018",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 9: Apply gold leaf",
+      "content": "**Explanation:** Gold foil is cut to size and adhered over the embossed areas using gum. The leaf is smoothed/pressed so the relief details remain visible; excess is trimmed. [VERIFIED]  \n**Materials:** Gold leaf; gum  \n**Tools:** Scissors; cloth; pointed brush handle  \n**Technique:** Gold leafing  \n**Approximate time:** About 3 hours drying in summer is documented for one NID process stage  \n**Important conditions:** Avoid contamination and tears in the foil.  \n**Common problems:** Wrinkles, tears or exposed gaps reduce finish quality.  \n**Craftsperson skill:** Extremely delicate handling.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_019",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 10: Paint the figures and background",
+      "content": "**Explanation:** Colours are applied in several coats. NID documents poster/opaque colours and natural herbal colours; skin tones may be built using graded strokes and fine outlines. [VERIFIED]  \n**Materials:** Poster/opaque or natural pigments  \n**Tools:** Fine brushes  \n**Technique:** Painting  \n**Approximate time:** Not specified  \n**Important conditions:** Colour layers should dry before subsequent detail work.  \n**Common problems:** Over-dark or uneven layers obscure modelling.  \n**Craftsperson skill:** Colour mixing and fine brush control.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_020",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 11: Detail gold and facial features",
+      "content": "**Explanation:** Fine black/soot lines and decorative details may be added over or around gold areas. Eyes and facial features receive careful outlining. [VERIFIED]  \n**Materials:** Soot/black paint; pigments  \n**Tools:** Fine brush  \n**Technique:** Detailing  \n**Approximate time:** Not specified  \n**Important conditions:** Iconographic proportions must be maintained.  \n**Common problems:** Incorrect eye placement can materially alter the figure's expression.  \n**Craftsperson skill:** Specialized figurative detail skill.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_021",
+      "craft_id": "thanjavur_painting",
+      "title": "8. StepbyStep Manufacturing - Step 12: Frame and protect",
+      "content": "**Explanation:** Completed work is placed in a teakwood frame with clear glass in the documented NID process. [VERIFIED]  \n**Materials:** Teak frame; glass  \n**Tools:** Framing tools  \n**Technique:** Framing  \n**Approximate time:** Not specified  \n**Important conditions:** Glass should not contact the raised painting surface.  \n**Common problems:** Improper clearance or frame stress can damage relief/gold.  \n**Craftsperson skill:** Framing and conservation judgement.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_022",
+      "craft_id": "thanjavur_painting",
+      "title": "9. Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Panel-based construction | Painting is executed on a rigid wooden panel covered with cloth and prepared ground. | S2,S4 |\n| Gesso/relief embossing | Raised paste creates three-dimensional jewellery, borders and motifs. | S3,S4 |\n| Gold-leaf gilding | Gold leaf is applied over relief areas, producing the signature luminous surface. | S2,S3,S4 |\n| Gem/glass setting | Kundan, coloured glass or stones are embedded into ornament areas. | S3,S4,S5 |\n| Iconographic tracing | Templates/pierced tracing help maintain established religious compositions. | S4 |\n| Natural-pigment painting | Traditional herbal pigments from plant sources remain documented alongside modern poster/opaque colours. | S4,S5 |\n| Fine squirrel-hair detailing | Anil vaal brushes are used for fine outlines and facial details. | S4,S5 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_023",
+      "craft_id": "thanjavur_painting",
+      "title": "10. Design Characteristics",
+      "content": "- Large rounded/frontal devotional figures.\n- Stylized large eyes.\n- Dominant central figure.\n- Strong saturated colours.\n- Raised gesso relief.\n- Gold leaf.\n- Kundan/coloured glass/semi-precious stones.\n- Decorative borders.\n- Strict iconographic conventions in traditional devotional work. [S3,S4]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_024",
+      "craft_id": "thanjavur_painting",
+      "title": "11. Common Mistakes",
+      "content": "No authoritative standardized defect catalogue was found. Evidence-supported production risks include:\n- **Uneven cloth mounting:** bubbles/wrinkles become permanent surface defects.\n- **Incorrect ground consistency:** affects smoothness and durability.\n- **Poor relief consistency:** raised areas can collapse, crack or become uneven.\n- **Stone misalignment:** disrupts jewellery/border geometry.\n- **Gold-leaf tearing/wrinkling:** reduces surface quality.\n- **Incorrect iconographic proportions:** particularly visible in eyes and facial features.\n- **Insufficient drying between coats:** can damage later layers.\n\nThese are process risks derived from documented production, not an official defect standard.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_025",
+      "craft_id": "thanjavur_painting",
+      "title": "12. Cultural Significance",
+      "content": "Thanjavur paintings have a strong devotional and temple-linked identity. The GI compendium states that Hindu deities such as Krishna and others dominate the tradition, while secular painting was more limited and included portraits of rulers/patrons. [S2,S3]\n\nThe combination of gold, relief and jewel-like ornament also reflects the historic courtly and ceremonial visual culture of Thanjavur.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_026",
+      "craft_id": "thanjavur_painting",
+      "title": "13. Traditional & Modern Uses",
+      "content": "### Traditional\n- Devotional images\n- Temple-associated visual culture\n- Household worship\n- Royal/patron portraits\n\n### Modern\n- Home décor\n- Religious gifts\n- Housewarming gifts\n- Cultural exhibitions\n- Heritage education\n- Contemporary commissioned paintings\n\nPoompuhar currently sells handmade Thanjavur paintings, including Murugan and other subjects. [S14]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_027",
+      "craft_id": "thanjavur_painting",
+      "title": "14. Artisan Knowledge",
+      "content": "The IP India record lists numerous authorized-user entries, including:\n- S. Chitra\n- M. Bhavani\n- M. Radhakrishnan\n- T. Swaminathan\n- V. Gopiraaju\n- A. Kumaresan\n- K. Indhira\n- T. Venkatesa Raja\n- Lalitha Lakshmi\n- G. Latha\n- M.Ramesh Raj\n- M.Mahesh\n- Ranjeeth Ramesh Chandra\n- Usha Kannan\n- and others. [S1]\n\n**Important:** An authorized-user entry is not equivalent to proof that the person is actively producing paintings in 2026.\n\nA May 2026 government cultural-centre programme also documents an exhibition of Thanjavur Paintings by **Valli Sevugan and her students**, providing recent evidence of active teaching/exhibition. [S13]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_028",
+      "craft_id": "thanjavur_painting",
+      "title": "15. Current Status",
+      "content": "- IP India public page: Registered, but displayed validity ended **03-01-2026**. [S1]\n- Government of India 2024 handicraft award list: classifies Thanjavur Paintings as GI. [S8]\n- Government of India 2025 award document: also classifies it as GI. [S9]\n- May 2026: government cultural-centre exhibition by Valli Sevugan and students. [S13]\n- Poompuhar currently lists handmade Thanjavur paintings for sale. [S14]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_029",
+      "craft_id": "thanjavur_painting",
+      "title": "16. Media Research",
+      "content": "### Recommended primary/institutional resources\n- Government of India Development Commissioner (Handicrafts — craft page)\n- D'Source/NID making-process documentation\n- D'Source/NID tools and raw-material documentation\n- Poompuhar current product listings\n- Wikimedia Commons — verify each individual file licence before reuse.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_030",
+      "craft_id": "thanjavur_painting",
+      "title": "17. References",
+      "content": "- **[S1] Quality A — GI Registry — Thanjavur Paintings, Application 47** — Intellectual Property India, Government of India — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/47\n- **[S2] Quality A — Thanjavur Paintings** — Development Commissioner (Handicrafts), Ministry of Textiles, Government of India — https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Folk_Painting/Thanjavur_painting/Thanjavur_paintingwebpage.html\n- **[S3] Quality A — GI Compendium — Thanjavur Paintings** — Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/CmsUpload/12222017102212GI%20BOOK%20FINAL%202-5-17_resized.pdf\n- **[S4] Quality A — Thanjavur Painting — Making Process** — D'Source / National Institute of Design — https://dsource.in/resource/thanjavur-painting/making-process\n- **[S5] Quality A — Thanjavur Painting — Tools and Raw Materials** — D'Source / National Institute of Design — https://dsource.in/resource/thanjavur-painting/tools-and-raw-materials\n- **[S6] Quality A — Tanjore Painting — Tanjore, Tamil Nadu** — D'Source / National Institute of Design — https://www.dsource.in/resource/tanjore-painting-tanjore-tamil-nadu/tools-and-raw-materials\n- **[S7] Quality A — Registered GI Handicrafts List** — Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/pdf/LIST_OF_CRAFT_REGISTRED_UNDER_GEOGRAPHICAL_INDICATION_HANDICRAFTS.pdf\n- **[S8] Quality A — Final Handicrafts Award 2024 — GI craft list** — Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/CmsUpload/20250403102543Final%20Handicrafts%20Award%202024%20letter%20dated.pdf\n- **[S9] Quality A — Handicrafts Award 2025 — GI craft list** — Development Commissioner (Handicrafts), Government of I",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_031",
+      "craft_id": "thanjavur_painting",
+      "title": "17. References (Part 2)",
+      "content": "ndia — https://handicrafts.nic.in/CmsUpload/19542026085428Letter%20to%20RDs%20for%20Inviting%20Online%20Applications%20for%20Award%202025.PDF\n- **[S10] Quality A — Poompuhar GI Crafts** — Tamil Nadu Handicrafts Development Corporation — https://tnhdc.poompuhar.com/welcome/GI\n- **[S11] Quality A — Thanjavur District Geography** — Government of Tamil Nadu — https://thanjavur.nic.in/geography/\n- **[S12] Quality B — Thanjavur Painting: Gold Leaf, Gesso and Relief** — Handicrafts of India / institutional craft documentation, 2026 — https://hop.ind.in/thanjavur-painting-gold-leaf-artists-of-tamil-nadu/\n- **[S13] Quality A — Ponnovisyam-2 Exhibition of Thanjavur Paintings, 23 May 2026** — High Commission of India / NSCBICC, Kuala Lumpur — https://hcikl.gov.in/nscbicc/2026jan-dec/index.html\n- **[S14] Quality A — Murugar Thanjavur Painting** — Poompuhar current product listing — https://poompuhar.com/products/murugar-thanjavur-painting-5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_032",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - ### GI identity: What is the GI status of Thanjavur Paintings?",
+      "content": "**Answer:** IP India Application 47 is listed as Registered, Class 16, Handicraft, Certificate 32 dated 16-05-2007. However, the public record displays 'Registration Valid Upto: 03-01-2026'. Because the current date is October 2026, renewal/legal status must be verified directly before claiming an active registration.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_033",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Geography: What geographical area does the GI record show?",
+      "content": "**Answer:** Tamil Nadu. The craft is culturally and historically centered on Thanjavur.\n**Source:** S1,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_034",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Current government classification: Is it still treated as a GI craft by government handicrafts documents?",
+      "content": "**Answer:** Yes. The Government of India 2024 and 2025 handicrafts award documents list Thanjavur Paintings as GI, while the official GI public record still displays the older validity date. This creates a status discrepancy that should be preserved rather than silently resolved.\n**Source:** S8,S9,S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_035",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - History: When did the tradition develop?",
+      "content": "**Answer:** Government handicrafts material describes origins in the 16th century under the Nayak dynasty, with temple-linked devotional painting; broader historical accounts connect later development with Thanjavur court culture. Exact chronology should not be reduced to a single ruler or date.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_036",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Subjects: What are typical subjects?",
+      "content": "**Answer:** Hindu deities and mythological/religious scenes dominate; the GI compendium notes devotional purpose, with portraits of kings/patrons as a more limited secular category.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_037",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Base: What is the traditional painting base?",
+      "content": "**Answer:** A wooden panel, traditionally jackfruit wood, covered with cotton cloth and prepared ground; waterproof plywood is widely used today.\n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_038",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Relief: What makes Thanjavur painting visually distinctive?",
+      "content": "**Answer:** Raised gesso/relief work, especially on jewellery and borders, combined with gold leaf and stone/glass embellishment.\n**Source:** S2,S3,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_039",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Gold: Is real gold used?",
+      "content": "**Answer:** Traditional Thanjavur paintings use gold leaf. Modern sellers may use substitutes; visual appearance alone does not prove gold purity. Poompuhar's current listings explicitly market handmade pieces with gold foil, but each product's specification should be checked.\n**Source:** S3,S14",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_040",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Gold purity: What karat is documented?",
+      "content": "**Answer:** Recent institutional craft documentation describes 22-carat gold foil; the GI/older sources simply describe gold leaf. Do not infer purity for every painting without product-specific evidence.\n**Source:** S12,S14",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_041",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Stones: What embellishments are used?",
+      "content": "**Answer:** Kundan, coloured glass, semi-precious stones and, for some commissions, precious stones are documented.\n**Source:** S3,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_042",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Relief paste: What is the relief made from?",
+      "content": "**Answer:** Chalk/calcium carbonate combined with gum; NID documents chalk, sunnambu kallu and karuvela gum, with other contemporary binders also used.\n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_043",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Painting colours: What colours are used?",
+      "content": "**Answer:** Traditional natural pigments from leaves, roots and bark are documented; modern poster and opaque water colours are also widely documented.\n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_044",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Knowledge transfer: How is the craft learned?",
+      "content": "**Answer:** The process is highly skill-based: surface preparation, iconographic tracing, relief control, stone placement, gold leaf handling and fine painting all require repeated practical training.\n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_045",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Current activity: Is the craft active in 2026?",
+      "content": "**Answer:** Yes. A May 2026 Indian government cultural centre programme in Kuala Lumpur held an exhibition of Thanjavur Paintings by Valli Sevugan and students; Poompuhar also currently lists handmade Thanjavur paintings for sale.\n**Source:** S13,S14",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 45
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_046",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Artisan count: How many active artisans are there?",
+      "content": "**Answer:** No reliable 2026 official artisan census was found. The GI record contains authorized-user entries, but those should not be treated as a current workforce count.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 46
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_047",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Authenticity: Does every Tanjore-style painting have GI provenance?",
+      "content": "**Answer:** No. Style alone does not establish GI authorization or provenance. The RAG system should distinguish stylistic identification from GI-authorized production.\n**Source:** S1,S12",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 47
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_048",
+      "craft_id": "thanjavur_painting",
+      "title": "18. RAG Knowledge Summary - Sustainability: Is it fully eco-friendly?",
+      "content": "**Answer:** Do not make an absolute claim. It uses natural/traditional materials, but also plywood, synthetic adhesives, modern paints and other inputs in contemporary practice. No lifecycle assessment was located.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 48
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_PAINTING_049",
+      "craft_id": "thanjavur_painting",
+      "title": "19. Research Limitations",
+      "content": "1. Current legal GI status requires direct renewal verification.\n2. Government 2024/2025 classifications and the IP India displayed validity date create a status discrepancy.\n3. No reliable 2026 artisan census.\n4. Workshop-specific material ratios and drying times vary.\n5. No lifecycle assessment supports absolute sustainability claims.\n6. Modern Tanjore-style paintings cannot automatically be treated as GI-authorized Thanjavur Paintings.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Painting Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Painting",
+        "category": "Painting",
+        "language": "English",
+        "section_index": 49
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 49,
+    "craft": "thanjavur_painting",
+    "craft_name": "Thanjavur Painting",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "thanjavur_painting.md",
+    "source_json": "thanjavur_painting.json",
+    "notes": "Generated from real craft research files"
+  }
+}

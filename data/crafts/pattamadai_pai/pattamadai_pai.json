@@ -1,0 +1,575 @@
+{
+  "craft_id": "pattamadai_pai",
+  "craft_name": "Pattamadai Pai (Pattamadai Mat)",
+  "category": "Natural fibre / grass work",
+  "gi": {
+    "application_number": 195,
+    "status": "Registered",
+    "applicant": "Tamil Nadu Handicrafts Development Corporation (Poompuhar)",
+    "filing_date": "2010-01-25",
+    "class": "27",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 47,
+    "availability_date": "2012-10-30",
+    "certificate_number": 183,
+    "certificate_date": "2013-03-04",
+    "registration_valid_upto": "2030-01-24",
+    "authorized_users": [
+      {
+        "name": "M/s Tradedition Ventures Private Limited",
+        "address": "Tc 29 / 3372, All India Road",
+        "status": "Listed in current IP India record"
+      }
+    ]
+  },
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Tirunelveli",
+    "town": "Pattamadai",
+    "current_local_body": "Pattamadai Town Panchayat",
+    "associated_ecology": "Thamirabharani River and its banks"
+  },
+  "history": "Government handicraft documentation says the exact origins remain unclear but credits Syed Khalifa Meeran with introducing the craft to Pattamadai after migrating from the west coast; his descendants are said to have refined the process by soaking korai in Thamirabharani water. Government GI documentation identifies Labbai Muslims as the traditional community and records long-standing fine mat production.",
+  "origin_note": "The Syed Khalifa Meeran narrative is a government craft-history account. It should be labelled as such rather than treated as independently proven archival history.",
+  "materials": [
+    [
+      "Korai grass (Cyperus/sedge)",
+      "Primary structural fibre; traditionally associated with Thamirabharani riverbanks.",
+      "Traditional",
+      "S2,S3"
+    ],
+    [
+      "Cotton yarn/thread",
+      "Warp and/or weaving support; GI compendium describes cotton warps and cotton/silk thread use.",
+      "Traditional",
+      "S3"
+    ],
+    [
+      "Silk thread",
+      "Used for superfine 'pattu pai' variants; gives sheen.",
+      "Traditional/specialty",
+      "S3"
+    ],
+    [
+      "Natural dyes",
+      "Colouring of grass; Government source gives sappan-tree-derived colours including black, brown, red and green.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Sisal fibre",
+      "Edge-stitching material documented for comparable handloom kora grass mats.",
+      "Comparable process",
+      "S10"
+    ],
+    [
+      "Thin coir rope",
+      "Edge stiffness in comparable kora grass mat weaving.",
+      "Comparable process",
+      "S10"
+    ],
+    [
+      "Water",
+      "Soaking/softening korai and preventing breakage during weaving; running-water processing is central to the Pattamadai description.",
+      "Traditional",
+      "S2,S3,S10"
+    ]
+  ],
+  "tools": [
+    [
+      "Knife",
+      "Splitting/cutting korai and trimming extra material.",
+      "Traditional",
+      "S2,S10"
+    ],
+    [
+      "Scraper",
+      "Removing central pith from korai strands.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Ground/floor loom",
+      "Traditional hand-weaving platform; Pattamadai mats are hand-woven.",
+      "Traditional",
+      "S3,S6"
+    ],
+    [
+      "Warp support/reed components",
+      "Maintain and separate warp threads during weaving.",
+      "Traditional",
+      "S10,S11"
+    ],
+    [
+      "Vaalae",
+      "Bamboo stick used to separate warp threads in comparable kora-grass ground loom.",
+      "Comparable terminology",
+      "S10,S11"
+    ],
+    [
+      "Pithaalae",
+      "Slender wood piece used to insert kora between warp threads in comparable ground loom.",
+      "Comparable terminology",
+      "S10,S11"
+    ],
+    [
+      "Mukoonam kol",
+      "Three-stick triangular support for raising warp threads in comparable ground loom.",
+      "Comparable terminology",
+      "S10,S11"
+    ],
+    [
+      "Pallani manae",
+      "Wooden support under woven mat for the weaver in comparable ground loom.",
+      "Comparable terminology",
+      "S10,S11"
+    ],
+    [
+      "Maezuthatae",
+      "Bamboo foot-support piece in comparable ground loom.",
+      "Comparable terminology",
+      "S10,S11"
+    ],
+    [
+      "Scissors/knife",
+      "Cutting threads and final trimming.",
+      "Traditional/current",
+      "S10,S11"
+    ]
+  ],
+  "preparation": [
+    "Select mature korai.",
+    "Harvest/cut and bundle.",
+    "Soak/process in running water.",
+    "Clean and scrape central pith.",
+    "Split into fine strands.",
+    "Dry.",
+    "Dye selected strands if required.",
+    "Prepare warp and loom.",
+    "Condition strands with moisture before weaving."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select mature korai",
+      "detailed_explanation": "Korai is the defining raw material. Government documentation connects Pattamadai mats with korai grown around the Thamirabharani river. [VERIFIED]",
+      "materials": "Korai grass",
+      "tools": "Knife",
+      "technique": "Material selection",
+      "approximate_time": "Not specified",
+      "important_conditions": "Choose stems suitable for fine splitting.",
+      "common_problems": "Using unsuitable/thin/damaged grass reduces strand quality.",
+      "craftsperson_skill": "Experience in judging fibre maturity.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 2,
+      "name": "Harvest and bundle",
+      "detailed_explanation": "Fully grown korai is cut/collected before processing. [VERIFIED at GI-profile level]",
+      "materials": "Korai grass",
+      "tools": "Knife",
+      "technique": "Harvesting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid damaging usable stems.",
+      "common_problems": "Public sources do not give a standardized harvest calendar.",
+      "craftsperson_skill": "Recognizing mature stems.",
+      "source": "S3"
+    },
+    {
+      "step": 3,
+      "name": "Soak in running water",
+      "detailed_explanation": "Grass is soaked in running water to soften it. The government GI compendium records about 45 days for soaking and processing for fine mats; the craft portal says longer soaking produces finer strands. [VERIFIED, but duration varies by product/process]",
+      "materials": "Korai; running water",
+      "tools": "Water/soaking setup",
+      "technique": "Retting/softening",
+      "approximate_time": "~45 days in GI compendium for soaking + processing; not a universal soak time",
+      "important_conditions": "Fibre must become workable without destroying usable material.",
+      "common_problems": "Under-processing leaves coarse strands; over-processing can damage fibre.",
+      "craftsperson_skill": "Judging softness and fibre condition.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 4,
+      "name": "Clean and remove pith",
+      "detailed_explanation": "Outer material is cleaned and the central pith is scraped away. [VERIFIED]",
+      "materials": "Soaked korai",
+      "tools": "Knife; scraper",
+      "technique": "Cleaning/scraping",
+      "approximate_time": "Not specified",
+      "important_conditions": "Remove pith while preserving the outer fibre.",
+      "common_problems": "Uneven scraping creates weak/uneven strands.",
+      "craftsperson_skill": "Fine hand control.",
+      "source": "S2"
+    },
+    {
+      "step": 5,
+      "name": "Split into fine strands",
+      "detailed_explanation": "Korai stems are split into thin strands; finer mats require finer strands. [VERIFIED]",
+      "materials": "Prepared korai",
+      "tools": "Knife/splitting tool",
+      "technique": "Slitting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain consistent strand width.",
+      "common_problems": "Too-thick strands lower fineness; overly thin strands may break.",
+      "craftsperson_skill": "Uniform splitting skill.",
+      "source": "S2,S3,S8"
+    },
+    {
+      "step": 6,
+      "name": "Dry the strands",
+      "detailed_explanation": "Prepared strands are dried before weaving. [VERIFIED]",
+      "materials": "Korai strands",
+      "tools": "Drying surface/sun",
+      "technique": "Drying",
+      "approximate_time": "Not specified",
+      "important_conditions": "Dry evenly without excessive exposure that damages fibre.",
+      "common_problems": "Residual moisture can affect handling; exact moisture target not documented.",
+      "craftsperson_skill": "Judging readiness for weaving.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 7,
+      "name": "Dye selected strands",
+      "detailed_explanation": "For coloured designs, grass is dyed; Government documentation lists natural dyes and colours. [VERIFIED]",
+      "materials": "Korai strands; natural dyes",
+      "tools": "Dyeing vessel/materials",
+      "technique": "Dyeing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Colour must be compatible with fibre and intended pattern.",
+      "common_problems": "Uneven dye uptake can create pattern inconsistency.",
+      "craftsperson_skill": "Colour preparation knowledge.",
+      "source": "S2"
+    },
+    {
+      "step": 8,
+      "name": "Prepare warp",
+      "detailed_explanation": "Cotton or other documented yarn is arranged as warp on the loom. The exact Pattamadai loom setup is not fully specified in the government craft page. [PARTLY VERIFIED]",
+      "materials": "Cotton/silk yarn",
+      "tools": "Ground loom",
+      "technique": "Warping",
+      "approximate_time": "Not specified",
+      "important_conditions": "Warp density affects final fineness/count.",
+      "common_problems": "Incorrect tension changes width and pattern.",
+      "craftsperson_skill": "Warp-setting skill.",
+      "source": "S3,S10,S11"
+    },
+    {
+      "step": 9,
+      "name": "Set loom and heddle/reed components",
+      "detailed_explanation": "Comparable South Indian kora-grass ground-loom documentation describes supports and thread-separation sticks used to prepare the weaving path. These component names should be field-verified for Pattamadai before being encoded as mandatory. [RESEARCH SOURCE]",
+      "materials": "Warp threads",
+      "tools": "Vaalae, Mukoonam kol, Pithaalae, Pallani manae, Maezuthatae",
+      "technique": "Loom setup",
+      "approximate_time": "Not specified",
+      "important_conditions": "Correct tension and spacing are essential.",
+      "common_problems": "Misalignment affects density and edge quality.",
+      "craftsperson_skill": "Loom-setting expertise.",
+      "source": "S10,S11"
+    },
+    {
+      "step": 10,
+      "name": "Moisten strands before insertion",
+      "detailed_explanation": "Kora grass is immersed in a little water before weaving in comparable handloom documentation to avoid breakage; Pattamadai government documentation also emphasizes water processing. [PARTLY VERIFIED]",
+      "materials": "Kora strands; water",
+      "tools": "Water",
+      "technique": "Pre-weaving conditioning",
+      "approximate_time": "Not specified",
+      "important_conditions": "Strands should be pliable.",
+      "common_problems": "Dry strands can break during insertion.",
+      "craftsperson_skill": "Judging pliability.",
+      "source": "S10,S11"
+    },
+    {
+      "step": 11,
+      "name": "Weave korai with warp",
+      "detailed_explanation": "Artisans interlace the prepared korai strands with the warp by hand. Pattamadai mats are hand-woven; fine mats use high thread counts. [VERIFIED]",
+      "materials": "Korai; cotton/silk warp",
+      "tools": "Handloom",
+      "technique": "Hand weaving",
+      "approximate_time": "~2–3 weeks weaving after processing in GI compendium; super-fine pattu pai can extend overall process to ~4 months",
+      "important_conditions": "Maintain even density and tension.",
+      "common_problems": "Uneven beating/spacing causes holes or inconsistent count.",
+      "craftsperson_skill": "Highly embodied hand coordination.",
+      "source": "S2,S3,S6,S8"
+    },
+    {
+      "step": 12,
+      "name": "Create borders and motifs",
+      "detailed_explanation": "Traditional and ceremonial mats may have borders, stripes, names or other patterns. Names of bride/groom are documented as a wedding use. [VERIFIED at design/use level]",
+      "materials": "Plain/coloured korai",
+      "tools": "Handloom",
+      "technique": "Pattern insertion",
+      "approximate_time": "Not specified",
+      "important_conditions": "Pattern alignment must remain consistent across width.",
+      "common_problems": "Miscounting threads can shift motifs.",
+      "craftsperson_skill": "Counting, pattern and memory skill.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 13,
+      "name": "Finish edges",
+      "detailed_explanation": "Edges are secured/trimmmed. Comparable kora-grass handloom documentation uses sisal fibre and thin coir rope for stiffness; Pattamadai-specific edge construction should be field verified. [PARTLY VERIFIED]",
+      "materials": "Sisal/coir/korai",
+      "tools": "Knife/scissors",
+      "technique": "Edge finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Secure edge without bulky distortion.",
+      "common_problems": "Loose edges unravel; over-tightening may warp the mat.",
+      "craftsperson_skill": "Finishing judgement.",
+      "source": "S10,S11"
+    },
+    {
+      "step": 14,
+      "name": "Final trimming and inspection",
+      "detailed_explanation": "Extra threads/grass are cut neatly and the finished mat is checked for evenness, density, pattern and surface. [PARTLY VERIFIED]",
+      "materials": "Finished mat",
+      "tools": "Knife/scissors",
+      "technique": "Finishing/QC",
+      "approximate_time": "Not specified",
+      "important_conditions": "Surface should be even and flexible.",
+      "common_problems": "Loose fibres and inconsistent density reduce quality.",
+      "craftsperson_skill": "Experienced visual/tactile inspection.",
+      "source": "S10,S11"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Fine-count weaving",
+      "description": "Higher counts and finer strands create softer, more silk-like mats; government GI documentation describes 100–140 count mats and older 20-count mats.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Long water processing",
+      "description": "Soaking/processing of korai softens and conditions the grass; longer processing is associated with finer strands in government documentation.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Hand weaving on ground loom",
+      "description": "Pattamadai mats are hand-woven; DST describes the full process as carried out by women of Pattamadai on floor looms.",
+      "source": "S6"
+    },
+    {
+      "name": "Pattern insertion",
+      "description": "Plain and coloured korai can be arranged to create stripes, borders and ceremonial designs.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Silk-thread variant",
+      "description": "Superfine 'pattu pai' uses silk thread and has a silk-like feel and sheen.",
+      "source": "S3"
+    },
+    {
+      "name": "Embodied tension control",
+      "description": "Ethnographic work emphasizes that learning to weave involves embodied, situated knowledge rather than only written rules.",
+      "source": "S9"
+    }
+  ],
+  "cultural_significance": "Pattamadai Pai is associated with the local ecology of the Thamirabharani river, fine hand weaving, Labbai and Rauther mat-weaving traditions, and ceremonial wedding gifting. Government documentation records a superfine mat being sent to Queen Elizabeth II for her 1953 coronation.",
+  "traditional_uses": [
+    "Floor mats",
+    "Seating/relaxation",
+    "Prayer/Puja mats",
+    "Wedding gifts",
+    "Ceremonial mats",
+    "Decorative mats"
+  ],
+  "modern_or_experimental_uses": [
+    "Acoustic/noise-control applications studied by the Department of Science & Technology",
+    "Contemporary mats and related grass products; exact GI classification should be checked product-by-product"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Kavva Beevi",
+      "status": "Recent secondary/institutional artisan reference",
+      "detail": "International Folk Art Market describes master artisan Kavva Beevi and collaboration with her family; a recent 2024-founded design studio is reported to work with nearly 20 women artisans. This is not an official government practitioner count.",
+      "source": "S13"
+    },
+    {
+      "name": "Ibrahim Beevi / Rahmathulla",
+      "status": "Academic award-history references",
+      "detail": "A Jamal Academic Research Journal article focuses on National Award/handicraft award history involving Pattamadai mat weavers, including Ibrahim Beevi and Rahmathulla. Exact award dates/technical interview details should be verified from primary award records before using as hard facts.",
+      "source": "S12"
+    }
+  ],
+  "current_status": {
+    "official": "GI active through 2030; government handicraft profile remains published; Pattamadai is an official town panchayat; craft listed as GI in 2024 handicrafts classification.",
+    "practitioner_count": "No reliable 2026 official count found.",
+    "current_challenges": "Need current field data on raw-material supply, income, apprenticeship, loom ownership, production volume and youth participation."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Tirunelveli District Government",
+        "description": "Pattamadai–Korai Mat official district image/slider",
+        "url": "https://tirunelveli.nic.in/ta/slider/%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%9F%E0%AF%88-%E0%AE%95%E0%AF%8B%E0%AE%B0%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%8D/",
+        "license": "Government page; verify reuse conditions."
+      },
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Pattamadai Pai craft page and gallery",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Natural_Fiber_%26_Grass/Grass_Work/Pattamadai_Pai_%28_Pattamadai%20Mat_%29/PattamadaiWebPage.html",
+        "license": "Government source; verify image reuse conditions."
+      },
+      {
+        "source": "Wikimedia Commons",
+        "description": "Pattamadai-related image search/category; verify individual file license before redistribution.",
+        "url": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Pattamadai%20mat",
+        "license": "Per-file licenses vary."
+      }
+    ],
+    "videos": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Pattamadai Pai craft page includes image/video gallery resources",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Natural_Fiber_%26_Grass/Grass_Work/Pattamadai_Pai_%28_Pattamadai%20Mat_%29/PattamadaiWebPage.html"
+      },
+      {
+        "source": "Tirunelveli District Government",
+        "description": "Pattamadai–Korai Mat official district media page",
+        "url": "https://tirunelveli.nic.in/ta/slider/%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%9F%E0%AF%88-%E0%AE%95%E0%AF%8B%E0%AE%B0%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AF%8D/"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI status",
+      "question": "What is the GI status of Pattamadai Pai?",
+      "answer": "Registered GI Application 195, Class 27, Certificate 183, certificate date 04-03-2013, registration valid through 24-01-2030. Applicant: Tamil Nadu Handicrafts Development Corporation (Poompuhar).",
+      "source": "S1"
+    },
+    {
+      "topic": "GI filing",
+      "question": "When was the GI application filed?",
+      "answer": "25-01-2010. This is the filing date, not the certificate date.",
+      "source": "S1"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is Pattamadai Pai made?",
+      "answer": "Pattamadai in Tirunelveli district, Tamil Nadu is the traditional home of the craft. Pattamadai is currently a town panchayat in Tirunelveli district.",
+      "source": "S3,S4"
+    },
+    {
+      "topic": "Raw material",
+      "question": "What is Pattamadai Pai made from?",
+      "answer": "Korai grass (a sedge/reed-like grass) forms the main weft material; cotton is commonly used in the warp, while silk can be used for superfine pattu pai variants.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "River",
+      "question": "Which river is associated with the craft?",
+      "answer": "The Thamirabharani (Tamiraparani) River and its banks are traditionally associated with the korai used for Pattamadai mats.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Community",
+      "question": "Which community is historically associated with fine Pattamadai mats?",
+      "answer": "Government GI documentation identifies Labbai Muslims as the traditional mat-weaving community; ethnographic research also records Labbai and Rauther weavers.",
+      "source": "S3,S8"
+    },
+    {
+      "topic": "Origin",
+      "question": "Who is credited in government craft documentation with introducing the craft to Pattamadai?",
+      "answer": "The Development Commissioner (Handicrafts) page credits Syed Khalifa Meeran with introducing it after migrating from the west coast; this is presented as a government craft-history account, not an independently established archival fact.",
+      "source": "S2"
+    },
+    {
+      "topic": "Fine quality",
+      "question": "What makes the finest Pattamadai mats special?",
+      "answer": "Very fine strands and dense weaving make the mat unusually soft, flexible and silk-like. The finest are called pattu pai/silk mats.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Count",
+      "question": "What thread counts are documented?",
+      "answer": "The government craft page describes a historical progression from about 20-count mats to 100–140 counts; the GI compendium says mats range from soft to superfine.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Processing time",
+      "question": "How long does it take to make a fine mat?",
+      "answer": "The GI compendium states nearly 45 days of soaking and processing plus about 2–3 weeks to make a single mat; a superfine pattu pai can take nearly 4 months overall. These are documentation figures, not a universal fixed production time.",
+      "source": "S3"
+    },
+    {
+      "topic": "Weaving",
+      "question": "Is Pattamadai Pai hand-woven?",
+      "answer": "Yes. Government sources describe hand weaving, and DST says the process from harvesting to finishing is carried out by women of Pattamadai on floor looms.",
+      "source": "S3,S6"
+    },
+    {
+      "topic": "Dye",
+      "question": "Are mats coloured?",
+      "answer": "Yes. Government craft documentation describes natural dyes and colours including black, brown, red and green; designs can combine plain and coloured strands.",
+      "source": "S2"
+    },
+    {
+      "topic": "Wedding use",
+      "question": "Why are Pattamadai mats culturally important in weddings?",
+      "answer": "Fine ceremonial mats can carry bride/groom names and are used as traditional gifts for weddings and special occasions.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Historical recognition",
+      "question": "Was the craft recognized historically outside Pattamadai?",
+      "answer": "A government GI compendium records that a superfine handwoven silk mat was sent to Queen Elizabeth II for her 1953 coronation. This is a documented historical claim in the Government of India compendium.",
+      "source": "S3"
+    },
+    {
+      "topic": "Modern science",
+      "question": "Has Pattamadai mat been scientifically studied?",
+      "answer": "Yes. The Department of Science & Technology reports research measuring acoustic properties of different mat densities, including 20, 50, 100 and 140 counts, and notes potential soundproofing applications.",
+      "source": "S6"
+    },
+    {
+      "topic": "Modern uses",
+      "question": "What can Pattamadai mats be used for today?",
+      "answer": "Traditional floor/seating and ceremonial uses continue; the DST research suggests acoustic/noise-control applications. Other modern products and formats are reported, but the GI craft itself is centered on mats.",
+      "source": "S6"
+    },
+    {
+      "topic": "Current GI recognition",
+      "question": "Is the craft still recognized by the Government of India?",
+      "answer": "Yes. The 2024 handicrafts award classification lists Pattamadai Pai (Pattamadai Mat) as a Tamil Nadu GI craft.",
+      "source": "S7"
+    },
+    {
+      "topic": "Current practitioner count",
+      "question": "How many Pattamadai weavers are active now?",
+      "answer": "No reliable current official total was found. An older ethnographic study found around 50 Labbai weavers regularly weaving at that time, but that is historical and must not be used as a 2026 count.",
+      "source": "S8"
+    },
+    {
+      "topic": "Women",
+      "question": "What role do women play?",
+      "answer": "Government DST documentation states that the process is carried out by women of Pattamadai and that the tradition largely involves women.",
+      "source": "S6"
+    },
+    {
+      "topic": "Knowledge transfer",
+      "question": "How is weaving learned?",
+      "answer": "Ethnographic research emphasizes embodied learning, situated practice and communication between learners and experienced weavers. It is not reducible to a written recipe.",
+      "source": "S9"
+    },
+    {
+      "topic": "Challenges",
+      "question": "What is the biggest documented knowledge gap?",
+      "answer": "Current official data on practitioner count, income, raw-material availability, apprenticeship numbers, exact loom configuration and current market economics are insufficient. Field interviews are needed.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is Pattamadai Pai eco-friendly?",
+      "answer": "It uses a natural grass fibre and hand weaving, but an environmental lifecycle assessment was not located. Avoid claiming zero-impact or fully sustainable without evidence.",
+      "source": "S2,S6"
+    }
+  ],
+  "research_limitations": [
+    "No reliable 2026 official practitioner count.",
+    "Current raw-material supply, income and production-volume statistics not found.",
+    "Exact Pattamadai loom component names and edge-finishing details require direct field verification; comparable NID kora-mat sources are explicitly labelled as comparable, not identical.",
+    "The Syed Khalifa Meeran origin narrative is a government craft-history account, not independently proven archival genealogy.",
+    "No lifecycle assessment was found to justify absolute sustainability claims."
+  ]
+}

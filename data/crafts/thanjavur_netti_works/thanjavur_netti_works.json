@@ -1,0 +1,380 @@
+{
+  "craft_number": 15,
+  "craft_name": "Thanjavur Netti Works",
+  "aliases": [
+    "Thanjavur Pith Work",
+    "Netti Work",
+    "Pith Work"
+  ],
+  "category": "Pith / Plant-fibre handicraft",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application": 423,
+    "status": "Registered",
+    "applicant": "Tamil Nadu Handicrafts Development Corporation (Poompuhar), Government of Tamil Nadu",
+    "filing_date": "2013-05-22",
+    "class": "20",
+    "goods": "Handicraft (Pith works)",
+    "certificate": 367,
+    "certificate_date": "2021-09-14",
+    "valid_upto": "2033-05-21",
+    "gi_area": "Tamil Nadu",
+    "renewal_documents": [
+      "2022-09-28 renewal letter",
+      "2023-09-13 renewal details"
+    ]
+  },
+  "geography": {
+    "core": "Thanjavur district",
+    "centres": [
+      "Thanjavur",
+      "Kumbakonam",
+      "Pudukkottai",
+      "Mannargudi and surrounding wetland/lake areas"
+    ]
+  },
+  "history": "GI documentation connects the craft to ritual/religious needs, pith garlands and Mattu Pongal, and cites Tanjore Gazetteer records and Maratha-period existence. It does not establish a single founder or exact origin year.",
+  "material": {
+    "name": "Netti/Sholapith",
+    "scientific_names_as_written_in_GI_Journal": [
+      "Aeschynomene aspera",
+      "Aeschynomene indica"
+    ],
+    "caution": "The GI Journal uses both names in different passages; preserve this discrepancy."
+  },
+  "materials": [
+    [
+      "Netti/Sholapith",
+      "Primary craft material; sliced, carved and assembled.",
+      "Core",
+      "GI Journal"
+    ],
+    [
+      "Homemade paste",
+      "Joins pith substructures; GI Journal describes boiled/ground reed tendrils mixed with flour.",
+      "Adhesive",
+      "GI Journal"
+    ],
+    [
+      "Water colours",
+      "Optional colourful/realistic finishing.",
+      "Optional",
+      "GI Journal"
+    ],
+    [
+      "Wood/Plywood",
+      "Base/support for finished works.",
+      "Support",
+      "GI Journal"
+    ],
+    [
+      "Glass",
+      "Protective cover against dust and moisture.",
+      "Conservation",
+      "GI Journal"
+    ]
+  ],
+  "tools": [
+    [
+      "Long knife (Kathi)",
+      "Basic carving and slicing.",
+      "Core",
+      "GI Journal"
+    ],
+    [
+      "Small knife",
+      "Minute/detail carving.",
+      "Core",
+      "GI Journal"
+    ],
+    [
+      "Carborundum/Sana Kal",
+      "Sharpens knives.",
+      "Maintenance",
+      "GI Journal"
+    ],
+    [
+      "Scissors",
+      "Precise detailing and combinations.",
+      "Detailing",
+      "GI Journal"
+    ],
+    [
+      "Geometry box",
+      "Measurement and precise details.",
+      "Layout",
+      "GI Journal"
+    ],
+    [
+      "Glass cutter",
+      "Cuts protective display glass.",
+      "Display",
+      "GI Journal"
+    ],
+    [
+      "Silicon carbide stone",
+      "Sharpens knives, chisels, blades and plane iron.",
+      "Maintenance",
+      "GI Journal"
+    ],
+    [
+      "Small weight",
+      "Presses structures while adhesive binds.",
+      "Assembly",
+      "GI Journal"
+    ]
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Collect and dry pith",
+      "explanation": "Collect reeds from wetland/lake environments; dry them and handle as lightweight raw material.",
+      "materials": "Netti reed",
+      "tools": "Collection tools",
+      "technique": "Raw-material collection",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 2,
+      "name": "Remove brown outer cover",
+      "explanation": "Slice away the brown outer skin to expose the usable white pith.",
+      "materials": "Netti",
+      "tools": "Long knife",
+      "technique": "Peeling",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 3,
+      "name": "Grade the pith",
+      "explanation": "Select ivory-white, soft material with minimal cracks; discard reddish, hard, highly nodal material.",
+      "materials": "Netti",
+      "tools": "Visual inspection",
+      "technique": "Quality grading",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 4,
+      "name": "Slice uniformly",
+      "explanation": "Cut pith into equal dimensions so repeated structural components assemble evenly.",
+      "materials": "Netti",
+      "tools": "Long/small knife",
+      "technique": "Precision slicing",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 5,
+      "name": "Prepare design components",
+      "explanation": "Use drawings/photos and measurements to cut substructures for the required model.",
+      "materials": "Netti; design reference",
+      "tools": "Pencil; geometry tools; knives",
+      "technique": "Layout/component forming",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 6,
+      "name": "Prepare homemade paste",
+      "explanation": "The GI Journal describes boiled, ground reed tendrils mixed with flour as the adhesive paste.",
+      "materials": "Reed tendrils; flour",
+      "tools": "Grinding/cooking vessels",
+      "technique": "Adhesive preparation",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 7,
+      "name": "Assemble substructures",
+      "explanation": "Glue individual pith components together; a small weight can press the structures while binding.",
+      "materials": "Pith components; paste",
+      "tools": "Small weight",
+      "technique": "Assembly",
+      "time": "Not specified",
+      "source": "S2"
+    },
+    {
+      "step": 8,
+      "name": "Build the model",
+      "explanation": "Construct the sculpture or miniature, including temple elements such as gopuram structures and kalasam.",
+      "materials": "Assembled pith",
+      "tools": "Knives; scissors",
+      "technique": "Sculptural construction",
+      "time": "Small figure ~1 day; detailed idol ~10–12 days; place/temple set ~1 month (GI Journal examples)",
+      "source": "S2"
+    },
+    {
+      "step": 9,
+      "name": "Fine-detail and finish",
+      "explanation": "Give final carving/detailing; the GI Journal also describes final sanding.",
+      "materials": "Pith model",
+      "tools": "Small knife; sandpaper",
+      "technique": "Fine carving",
+      "time": "Product-dependent",
+      "source": "S2"
+    },
+    {
+      "step": 10,
+      "name": "Optional colouring",
+      "explanation": "Some works are painted with bright water colours for colourful/realistic appearance.",
+      "materials": "Water colours",
+      "tools": "Brushes",
+      "technique": "Colour finishing",
+      "time": "Optional",
+      "source": "S2"
+    },
+    {
+      "step": 11,
+      "name": "Mount and protect",
+      "explanation": "Fix the finished work to a wooden/plywood base and cover with glass to protect against dust and moisture.",
+      "materials": "Wood/plywood; glass",
+      "tools": "Glass cutter; display hardware",
+      "technique": "Conservation/display",
+      "time": "Not specified",
+      "source": "S2"
+    }
+  ],
+  "signature_techniques": [
+    "Uniform pith slicing",
+    "Knife carving",
+    "Modular pith assembly",
+    "Temple architectural miniature construction",
+    "Protective glass display"
+  ],
+  "designs": [
+    "Brihadeeshwara/Thanjavur Big Temple miniatures",
+    "Hindu idols",
+    "Garlands",
+    "Door hangings",
+    "Gopuram",
+    "Kalasam",
+    "Nandi",
+    "Rural and urban place miniatures",
+    "Decorative showpieces"
+  ],
+  "uses": {
+    "traditional": [
+      "Mattu Pongal garlands",
+      "Ritual/religious objects",
+      "Temple-related decoration"
+    ],
+    "modern": [
+      "Temple miniatures",
+      "Idol sculptures",
+      "Door hangings",
+      "Decorative showpieces",
+      "Place/landscape miniatures",
+      "Lighted miniature displays",
+      "Gift/display objects"
+    ]
+  },
+  "artisan_knowledge": {
+    "transfer": "Hereditary/Guru-Shishya transmission is documented.",
+    "quality_control": "Master artisans traditionally guide practice; the GI Journal also describes an independent inspection body with government, Poompuhar, Development Commissioner, District Industries Officer, Fine Arts College and four artisan representatives.",
+    "current_census": "No reliable 2026 official artisan census established."
+  },
+  "rag_qna": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI status?",
+      "answer": "Application 423; Registered; Tamil Nadu Handicrafts Development Corporation (Poompuhar) as applicant; Class 20; Handicraft (Pith works); Certificate 367 dated 14-09-2021; validity displayed through 21-05-2033.",
+      "source": "S1"
+    },
+    {
+      "topic": "Material",
+      "question": "What is Netti?",
+      "answer": "A lightweight, milky-white, porous pith from a hydrophytic/wetland plant. The GI Journal uses both Aeschynomene aspera and Aeschynomene indica in different passages, so KalaSetu preserves the discrepancy.",
+      "source": "S2"
+    },
+    {
+      "topic": "Geography",
+      "question": "Where is it produced?",
+      "answer": "GI documentation identifies Thanjavur district as the core area, with Thanjavur and Kumbakonam important production centres and Pudukkottai/Mannargudi important raw-material/production contexts.",
+      "source": "S2"
+    },
+    {
+      "topic": "History",
+      "question": "How old is it?",
+      "answer": "The GI Journal links it to ritual/religious needs, Mattu Pongal garlands and records pith work during the Maratha period. No exact founder or single origin year is established.",
+      "source": "S2"
+    },
+    {
+      "topic": "Quality",
+      "question": "How is good pith selected?",
+      "answer": "Good pith is pure white, soft/smooth and free from cracks; reddish-core, hard-bark and highly nodal material is described as poor and discarded.",
+      "source": "S2"
+    },
+    {
+      "topic": "Process",
+      "question": "How is a miniature made?",
+      "answer": "Collect/dry reed → remove brown cover → grade white pith → slice uniformly → design components → prepare paste → assemble → carve/build → finish → optionally colour → mount and protect with glass.",
+      "source": "S2"
+    },
+    {
+      "topic": "Time",
+      "question": "How long does it take?",
+      "answer": "The GI Journal gives examples: about one day for small figures, 10–12 days for a detailed idol, and about one month for a set of place/temple art pieces.",
+      "source": "S2"
+    },
+    {
+      "topic": "Tools",
+      "question": "What tools are central?",
+      "answer": "Long knife, small knife, carborundum/sana kal, scissors, geometry box, glass cutter, silicon carbide sharpening stone, small assembly weight and homemade paste.",
+      "source": "S2"
+    },
+    {
+      "topic": "Uses",
+      "question": "What are the uses?",
+      "answer": "Mattu Pongal garlands and religious objects historically; documented products include temple miniatures, idols, garlands, door hangings, showpieces and place/urban miniatures.",
+      "source": "S2"
+    },
+    {
+      "topic": "Preservation",
+      "question": "Why is glass used?",
+      "answer": "Because pith is delicate and brittle; the GI Journal says finished works are generally mounted on wood/plywood and covered with glass to protect against dust and moisture.",
+      "source": "S2"
+    },
+    {
+      "topic": "Artisan knowledge",
+      "question": "How is knowledge transferred?",
+      "answer": "The GI Journal describes hereditary transfer and Guru-Shishya transmission, with master artisans providing internal inspection/guidance.",
+      "source": "S2"
+    }
+  ],
+  "current_status": "GI Application 423 is displayed as Registered with validity through 21-05-2033. Government handicrafts award documentation in 2025 also lists Thanjavur Netti Works as a GI craft.",
+  "limitations": [
+    "GI Journal uses both Aeschynomene aspera and Aeschynomene indica.",
+    "Authorized-user entries are not a current artisan census.",
+    "Production times are source-specific examples, not universal durations.",
+    "Exact adhesive formulation beyond the GI description was not established.",
+    "Modern commercial use of the word 'netti' can be broader than the GI-defined craft."
+  ],
+  "references": [
+    {
+      "id": "S1",
+      "quality": "A",
+      "title": "IP India GI Registry — Application 423",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/423"
+    },
+    {
+      "id": "S2",
+      "quality": "A",
+      "title": "GI Journal No. 129 — Thanjavur Netti Works",
+      "url": "https://www.origin-gi.com/wp-content/uploads/2022/02/compilation_india_423-thanjavurnettiworks_8-13.pdf"
+    },
+    {
+      "id": "S3",
+      "quality": "A",
+      "title": "State-wise Registered GI of India",
+      "url": "https://www.ipindia.gov.in/writereaddata/Portal/Images/pdf/State_wise_Registered_GI_of_India_26_07_2024.pdf"
+    },
+    {
+      "id": "S4",
+      "quality": "A",
+      "title": "Handicrafts Awards 2024 GI craft list",
+      "url": "https://handicrafts.gov.in/cmsupload/03262025102630Final%20Handicrafts%20Award%202024%20letter%20dated.pdf"
+    }
+  ]
+}

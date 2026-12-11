@@ -1,0 +1,51 @@
+.source-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.source-header {
+  margin-bottom: 0.5rem;
+}
+
+.source-type {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.source-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.5rem 0;
+}
+
+.source-reference {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .source-card {
+    background: #111827;
+    border-color: #374151;
+  }
+
+  .source-type {
+    color: #9ca3af;
+  }
+
+  .source-title {
+    color: #f9fafb;
+  }
+
+  .source-reference {
+    color: #9ca3af;
+  }
+}

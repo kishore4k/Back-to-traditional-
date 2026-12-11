@@ -1,0 +1,47 @@
+{
+  "documents": [
+    {
+      "document_id": "toda_embroidery_1",
+      "craft_id": "toda_embroidery",
+      "title": "Overview",
+      "content": "Toda embroidery is a needlework tradition of the Toda community in the Nilgiris district of Tamil Nadu, traditionally practised by Toda women. The craft is known for geometric red and black patterns on a white fabric ground.",
+      "source_type": "public_reference",
+      "source_name": "NIFT – Meet the Artisan",
+      "source_url": "https://nift.ac.in/chhaap2026/VinodhaSin.html",
+      "metadata": {
+        "topic": "Overview",
+        "craft_name": "Toda Embroidery"
+      }
+    },
+    {
+      "document_id": "toda_embroidery_2",
+      "craft_id": "toda_embroidery",
+      "title": "Materials and techniques",
+      "content": "White fabric, red and black threads and an embroidery needle are characteristic materials. The geometric needlework is used to decorate cloth, including traditional shawls.",
+      "source_type": "public_reference",
+      "source_name": "AIACA – Toda embroidery digitization",
+      "source_url": "https://www.aiacaonline.org/portfolio_page/toda-embroidery-digitization/",
+      "metadata": {
+        "topic": "Materials and techniques",
+        "craft_name": "Toda Embroidery"
+      }
+    },
+    {
+      "document_id": "toda_embroidery_3",
+      "craft_id": "toda_embroidery",
+      "title": "Geographical indication",
+      "content": "Toda Embroidery is listed in the Indian Geographical Indications registry under application 135. It is associated with the Nilgiris in Tamil Nadu.",
+      "source_type": "public_reference",
+      "source_name": "IP India – GI Registry",
+      "source_url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/135",
+      "metadata": {
+        "topic": "Geographical indication",
+        "craft_name": "Toda Embroidery"
+      }
+    }
+  ],
+  "metadata": {
+    "coverage": "introductory",
+    "total_documents": 3
+  }
+}

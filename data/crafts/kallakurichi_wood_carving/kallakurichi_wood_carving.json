@@ -1,0 +1,456 @@
+{
+  "craft_id": "kallakurichi_wood_carving",
+  "craft_number": 12,
+  "craft_name": "Kallakurichi Wood Carving",
+  "aliases": [
+    "Kallakurichi Wood Carving",
+    "Kallakurichi Wood Carvings"
+  ],
+  "category": "Wood Carving",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 431,
+    "status": "Registered",
+    "applicant": "Tamilnadu Handicrafts Development Corporation Ltd (Poompuhar), Government of Tamil Nadu",
+    "filing_date": "2013-07-05",
+    "class": "20",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 131,
+    "availability_date": "2020-03-11",
+    "certificate_number": 374,
+    "certificate_date": "2021-09-14",
+    "valid_upto": "2033-07-04",
+    "renewal_documents": [
+      "Renewal Letter — 28-09-2022",
+      "Renewal Details — 13-09-2023"
+    ]
+  },
+  "location": {
+    "city": "Kallakurichi",
+    "state": "Tamil Nadu",
+    "gi_area": "Tamil Nadu"
+  },
+  "history": "The Government of India craft page describes Kallakurichi as known for traditional wood carving and emphasizes preservation of traditional methods/designs through transfer of knowledge to the next generation. No detailed founder/date genealogy was established in the reviewed official source.",
+  "history_caution": "Do not invent a founding dynasty or exact century for Kallakurichi Wood Carving. The reviewed Government craft page provides a general heritage account rather than a detailed origin chronology.",
+  "materials": [
+    [
+      "Indian Coral tree / Pangara wood",
+      "Government craft page identifies this as the primary raw material because of strength and workability.",
+      "Core Kallakurichi material",
+      "S2"
+    ],
+    [
+      "Non-toxic paints",
+      "Used for colouring/finishing carved pieces in the Government craft description.",
+      "Documented finishing material",
+      "S2"
+    ],
+    [
+      "Wooden block/log",
+      "Selected according to required idol/product size.",
+      "Base material",
+      "S2"
+    ],
+    [
+      "Paper design/drawing",
+      "Government craft process says a paper drawing of the artifact is created before transfer to wood.",
+      "Design reference",
+      "S2"
+    ],
+    [
+      "Sandpaper",
+      "Used in comparable South Indian NID wood-carving processes to smooth the carved surface; Kallakurichi government page does not specify it explicitly.",
+      "Comparable process — not Kallakurichi-specific",
+      "S7,S8"
+    ]
+  ],
+  "tools": [
+    [
+      "Carving knives",
+      "Cut and shape wood by hand.",
+      "Primary carving tool",
+      "S2"
+    ],
+    [
+      "Chisels",
+      "Remove wood and create carved forms/details.",
+      "Primary carving tool",
+      "S2"
+    ],
+    [
+      "Gouges",
+      "Create concave cuts and detailed carved surfaces.",
+      "Primary carving tool",
+      "S2"
+    ],
+    [
+      "Brushes",
+      "Apply colour/paint and detail finishes.",
+      "Finishing",
+      "S2"
+    ],
+    [
+      "Hammer/mallet",
+      "Used in comparable NID South Indian wood-carving processes to drive chisels.",
+      "Comparable process — not Kallakurichi-specific",
+      "S7,S8"
+    ],
+    [
+      "Pencil/marking tools",
+      "Transfer/refine design outlines on wood in comparable NID process documentation.",
+      "Comparable process — not Kallakurichi-specific",
+      "S8"
+    ]
+  ],
+  "preparation": [
+    "Decide product/idol size.",
+    "Select suitable Pangara wood.",
+    "Clean and prepare the wood.",
+    "Create paper design drawing.",
+    "Transfer design to wood.",
+    "Rough carve.",
+    "Shape major forms.",
+    "Carve fine details.",
+    "Create ornamentation.",
+    "Smooth/finish surface.",
+    "Paint with non-toxic paints.",
+    "Inspect final piece."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Decide the product/idol size",
+      "detailed_explanation": "The Government of India craft page states that the first decision is the size of the idol to be carved. The same sizing principle can be applied to architectural/decorative products, but the official page specifically says idol. [VERIFIED]",
+      "materials": "Required design/product",
+      "tools": "Measuring tools",
+      "technique": "Size planning",
+      "approximate_time": "Not specified",
+      "important_conditions": "Final size determines the required wood block dimensions.",
+      "common_problems": "Selecting an unsuitable block leads to excessive waste or joins.",
+      "craftsperson_skill": "Visualizing the finished form from the required dimensions.",
+      "source": "S2"
+    },
+    {
+      "step": 2,
+      "name": "Select suitable Pangara wood",
+      "detailed_explanation": "The Government craft page identifies Indian Coral tree (Pangara) wood as the primary raw material, valued for strength and workability. [VERIFIED]",
+      "materials": "Pangara wood",
+      "tools": "Wood-selection tools",
+      "technique": "Material selection",
+      "approximate_time": "Not specified",
+      "important_conditions": "Wood should be suitable for carving and the intended scale.",
+      "common_problems": "Defects, cracks or unsuitable grain can affect carving.",
+      "craftsperson_skill": "Recognizing usable grain and wood condition.",
+      "source": "S2"
+    },
+    {
+      "step": 3,
+      "name": "Prepare and clean the wood",
+      "detailed_explanation": "The selected piece is prepared before carving. The official Kallakurichi page says the wood is cleaned before the crafting process begins. [VERIFIED]",
+      "materials": "Wood block",
+      "tools": "Hand tools",
+      "technique": "Wood preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Surface should be ready for accurate marking.",
+      "common_problems": "Dirt/rough surfaces interfere with marking and carving.",
+      "craftsperson_skill": "Surface preparation.",
+      "source": "S2"
+    },
+    {
+      "step": 4,
+      "name": "Create the paper drawing",
+      "detailed_explanation": "A paper drawing of the artifact to be carved is prepared before the design is transferred to the wood. [VERIFIED]",
+      "materials": "Paper; design reference",
+      "tools": "Drawing tools",
+      "technique": "Design planning",
+      "approximate_time": "Not specified",
+      "important_conditions": "The drawing must represent the required proportions.",
+      "common_problems": "Incorrect proportions are transferred into the carving.",
+      "craftsperson_skill": "Traditional design drawing and proportion control.",
+      "source": "S2"
+    },
+    {
+      "step": 5,
+      "name": "Transfer design to wood",
+      "detailed_explanation": "The drawing is transferred onto the wood surface. [VERIFIED]",
+      "materials": "Wood; paper drawing",
+      "tools": "Marking tools",
+      "technique": "Layout/transfer",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain the original proportions and orientation.",
+      "common_problems": "Misalignment can affect symmetry.",
+      "craftsperson_skill": "Accurate transfer of the design.",
+      "source": "S2"
+    },
+    {
+      "step": 6,
+      "name": "Rough carving",
+      "detailed_explanation": "Metal tools are used to remove unwanted wood and establish the broad form. The official page describes meticulous hand carving; NID's comparable South Indian documentation shows the general progression from larger to smaller chisels. [VERIFIED + COMPARABLE PROCESS]",
+      "materials": "Wood block",
+      "tools": "Chisels; carving knives; gouges; hammer/mallet",
+      "technique": "Rough carving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Remove material gradually; retain enough wood for later detailing.",
+      "common_problems": "Over-carving can permanently destroy required forms.",
+      "craftsperson_skill": "Tool control and spatial understanding.",
+      "source": "S2,S7,S8"
+    },
+    {
+      "step": 7,
+      "name": "Shape major forms",
+      "detailed_explanation": "The carved mass is refined into the main figure/architectural form before fine ornamentation. [PROCESS INFERENCE FROM DOCUMENTED CARVING SEQUENCE]",
+      "materials": "Partially carved wood",
+      "tools": "Chisels; gouges",
+      "technique": "Form shaping",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain symmetry and structural strength.",
+      "common_problems": "Uneven massing creates proportion problems.",
+      "craftsperson_skill": "Three-dimensional form judgement.",
+      "source": "S2,S7"
+    },
+    {
+      "step": 8,
+      "name": "Carve fine details",
+      "detailed_explanation": "Fine carving brings facial features, ornaments, clothing and other design elements to life. [VERIFIED GENERAL; specific motifs vary by product]",
+      "materials": "Wood",
+      "tools": "Fine chisels; gouges; knives",
+      "technique": "Detail carving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Work progressively with smaller tools and controlled cuts.",
+      "common_problems": "Broken edges or incorrect facial/ornamental proportions.",
+      "craftsperson_skill": "Fine hand-carving skill.",
+      "source": "S2,S7"
+    },
+    {
+      "step": 9,
+      "name": "Create ornamentation",
+      "detailed_explanation": "Traditional styles are used for ornamentation; government documentation emphasizes intricate patterns and figures. Common religious subjects include Lakshmi, Saraswati and Ganesha. [VERIFIED]",
+      "materials": "Wood",
+      "tools": "Chisels; gouges",
+      "technique": "Ornamental carving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Motifs should remain consistent with the chosen traditional design.",
+      "common_problems": "Uneven repetition or shallow/deep cuts reduce clarity.",
+      "craftsperson_skill": "Motif memory and precision.",
+      "source": "S2"
+    },
+    {
+      "step": 10,
+      "name": "Smooth carved surface",
+      "detailed_explanation": "The completed carving is smoothed/finished. NID documentation for comparable Tamil wood carving uses sandpaper before polishing/painting; this should not be encoded as a Kallakurichi-specific mandated tool. [COMPARABLE]",
+      "materials": "Carved wood",
+      "tools": "Sandpaper/files where appropriate",
+      "technique": "Surface finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid rounding away crisp details.",
+      "common_problems": "Over-sanding can soften carved edges.",
+      "craftsperson_skill": "Finishing judgement.",
+      "source": "S7,S8"
+    },
+    {
+      "step": 11,
+      "name": "Paint and colour",
+      "detailed_explanation": "The Government Kallakurichi craft page states that non-toxic paints are used for colouring, producing vibrant finishes. [VERIFIED]",
+      "materials": "Non-toxic paint",
+      "tools": "Brushes",
+      "technique": "Painting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Colour should follow the intended traditional/decorative scheme.",
+      "common_problems": "Uneven coating or paint overrun can obscure details.",
+      "craftsperson_skill": "Fine brush control and colour application.",
+      "source": "S2"
+    },
+    {
+      "step": 12,
+      "name": "Final inspection",
+      "detailed_explanation": "The finished object is visually inspected for carving clarity, symmetry, colour and overall finish. [INFERRED PROCESS QC]",
+      "materials": "Finished carving",
+      "tools": "Visual inspection",
+      "technique": "Quality control",
+      "approximate_time": "Not specified",
+      "important_conditions": "Inspection should happen under good light and from multiple angles.",
+      "common_problems": "Small carving/paint defects may be missed.",
+      "craftsperson_skill": "Experienced craft judgement.",
+      "source": "S2"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Hand carving",
+      "description": "The official craft description emphasizes meticulous hand carving with metal tools.",
+      "source": "S2"
+    },
+    {
+      "name": "Progressive carving",
+      "description": "Comparable NID South Indian processes move from larger tools/rough carving to smaller tools and fine details.",
+      "source": "S7,S8"
+    },
+    {
+      "name": "Religious/iconographic carving",
+      "description": "Government documentation identifies Indian deities such as Lakshmi, Saraswati and Ganesha as frequent subjects.",
+      "source": "S2"
+    },
+    {
+      "name": "Ornamental carving",
+      "description": "Traditional ornamentation and detailed decorative patterns are a core visual feature.",
+      "source": "S2"
+    },
+    {
+      "name": "Hand painting",
+      "description": "Non-toxic paints are used to add rich colour and decorative finish.",
+      "source": "S2"
+    }
+  ],
+  "design_characteristics": [
+    "Intricate hand-carved detail",
+    "Indian religious figures",
+    "Lakshmi, Saraswati and Ganesha/Vinayaka",
+    "Traditional ornamentation",
+    "Architectural and decorative motifs",
+    "Rich painted finishes"
+  ],
+  "traditional_uses": [
+    "Religious sculptures",
+    "Temple/decorative elements",
+    "Doors and panels",
+    "Architectural ornamentation"
+  ],
+  "modern_uses": [
+    "Furniture",
+    "Decorative panels",
+    "Home décor",
+    "Sculptures",
+    "Architectural elements"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Kallakurichi wood-carving artisans",
+      "status": "Craft-practitioner group",
+      "detail": "Government documentation emphasizes meticulous hand carving, detailed ornamentation and transfer of knowledge to the next generation.",
+      "source": "S2"
+    },
+    {
+      "name": "GI authorized users",
+      "status": "GI provenance category",
+      "detail": "The public authorized-user list contains multiple entries associated with Kallakurichi. These are not treated as a 2026 active-worker census.",
+      "source": "S6"
+    }
+  ],
+  "current_status": {
+    "gi": "Registered; validity displayed through 04-07-2033; renewal documents dated 2022 and 2023 are visible.",
+    "government_classification": "Government of India and Tamil Nadu sources recognize Kallakurichi Wood Carving as a GI handicraft.",
+    "current_practitioner_count": "No reliable 2026 official census found.",
+    "knowledge_preservation": "Government craft documentation explicitly emphasizes transferring traditional methods/designs to the next generation."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Kallakurichi Wood Carving craft page with example images and product imagery.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Wood/Wood_carving/Kallakurichi_Wood_Carving/KallakurichiWoodWebPage.html",
+        "license": "Check Government site/image terms before reuse."
+      },
+      {
+        "source": "Poompuhar / TNHDC",
+        "description": "Government GI crafts page identifying Kallakurichi Wood Carving among Tamil Nadu GI handicrafts.",
+        "url": "https://tnhdc.poompuhar.com/welcome/GI",
+        "license": "Check site terms before reuse."
+      }
+    ],
+    "videos": []
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI registration for Kallakurichi Wood Carving?",
+      "answer": "GI Application 431; Registered; applicant Tamilnadu Handicrafts Development Corporation Ltd (Poompuhar), Government of Tamil Nadu; filed 05-07-2013; Class 20; goods Handicraft; GI area Tamil Nadu; Certificate 374 dated 14-09-2021.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI validity",
+      "question": "Is the GI currently valid?",
+      "answer": "The current IP India page displays Registered and validity through 04-07-2033. The record also shows renewal documents dated 28-09-2022 and 13-09-2023.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI history",
+      "question": "When was the GI obtained?",
+      "answer": "Application filed in 2013; certificate issued 14-09-2021. Tamil Nadu Handicrafts Development Corporation states that the certificate was released in 2021 along with Kallakurichi Wood Carving and other newly GI-registered Tamil Nadu handicrafts.",
+      "source": "S1,S3,S4"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is the craft associated?",
+      "answer": "Kallakurichi, Tamil Nadu. The GI geographical area is Tamil Nadu; the government craft page identifies Kallakurichi as the traditional location.",
+      "source": "S1,S2"
+    },
+    {
+      "topic": "Wood",
+      "question": "What wood is used?",
+      "answer": "The Government of India craft page identifies Indian Coral tree (Pangara) as the primary raw material, valued for strength and workability.",
+      "source": "S2"
+    },
+    {
+      "topic": "Process",
+      "question": "What is the documented basic process?",
+      "answer": "Decide size → select and prepare wood → create paper drawing → transfer design to wood → hand carve with metal tools → create fine details → paint/finish.",
+      "source": "S2"
+    },
+    {
+      "topic": "Subjects",
+      "question": "What figures are commonly carved?",
+      "answer": "Government documentation identifies Indian deities including Goddess Lakshmi, Saraswati and Ganesha/Vinayaka. Product range also includes architectural and decorative carving.",
+      "source": "S2"
+    },
+    {
+      "topic": "Products",
+      "question": "What does the craft produce?",
+      "answer": "Architectural elements, doors, decorative panels, furniture and sculptures are documented by the Government of India.",
+      "source": "S2"
+    },
+    {
+      "topic": "Scale",
+      "question": "How large are typical religious carvings?",
+      "answer": "The Government craft page states that carvings typically measure between one and five feet in height and are primarily drawn from the Indian pantheon. This is a government craft-page description, not a universal size limit.",
+      "source": "S2"
+    },
+    {
+      "topic": "Artisan knowledge",
+      "question": "What makes the skill distinctive?",
+      "answer": "The government source emphasizes meticulous hand carving, fine detail, traditional ornamentation and transfer of knowledge to the next generation.",
+      "source": "S2"
+    },
+    {
+      "topic": "Authorized users",
+      "question": "Does the GI registry list authorized users?",
+      "answer": "Yes. The IP India authorized-user list includes multiple Kallakurichi addresses and applicants, including G. Kuppulashmi, Kolanji, Keerthana and others in the public list reviewed. These entries are not treated as a current workforce census.",
+      "source": "S6"
+    },
+    {
+      "topic": "Current workforce",
+      "question": "How many Kallakurichi wood carvers are active in 2026?",
+      "answer": "No reliable 2026 official workforce census was found in the reviewed sources.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "Does any carved wooden idol qualify as Kallakurichi Wood Carving GI?",
+      "answer": "No. Visual similarity alone does not establish GI provenance. KalaSetu should separate the documented GI craft, geographical provenance and authorized-user status from generic South Indian wood carving.",
+      "source": "S1,S2"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is Pangara automatically sustainable?",
+      "answer": "Do not make an absolute sustainability claim. The craft source identifies the wood but provides no lifecycle, forestry or harvesting assessment.",
+      "source": "Research limitation"
+    }
+  ],
+  "research_limitations": [
+    "No detailed founder/origin chronology was found in the reviewed official Kallakurichi craft page.",
+    "No reliable 2026 artisan/workforce census.",
+    "Sandpaper/hammer/mallet details from NID are comparable South Indian wood-carving process evidence, not Kallakurichi-specific specifications.",
+    "Exact wood seasoning duration, tool dimensions, carving times and paint recipes were not established.",
+    "No lifecycle/forestry assessment supports an absolute sustainability claim."
+  ]
+}

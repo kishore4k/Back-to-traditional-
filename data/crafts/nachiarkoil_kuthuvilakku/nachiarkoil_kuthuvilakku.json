@@ -1,0 +1,812 @@
+{
+  "craft_id": "nachiarkoil_kuthuvilakku",
+  "craft_name": "Nachiarkoil Kuthuvilakku",
+  "category": "Metal handicraft / traditional oil lamp",
+  "gi_status": "Official GI name “Nachiarkoil Lamps” popularly known as “Nachiarkoil Kuthuvilakku”; Application 196; registered; Class 6; Certificate 184; certificate date 04-03-2013; validity shown to 07-02-2030; proprietor Tamil Nadu Handicrafts Development Corporation (Poompuhar); GI area Tamil Nadu.",
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur district is identified in craft descriptions; verify current boundaries before making a finer legal claim.",
+    "taluk": "Kumbakonam area; exclusive taluk boundary for all authorized users not verified.",
+    "village_or_town": "Nachiar Koil / Nachiarkoil",
+    "craft_cluster": "Nachiar Koil and nearby Thirunaraiyur; TNHDC/Poompuhar production centre at Nachiarkoil."
+  },
+  "history": "Ministry of Textiles handicrafts portal dates the tradition to 1857; underlying primary archival record was not identified. Sources document a four-part lamp form and religious/ceremonial uses.",
+  "origin": "Associated with Nachiar Koil near Kumbakonam. Exact first maker/workshop/introduction event not verified from primary archival evidence.",
+  "evolution": "Brass and bell-metal variants; sand casting; four common parts: base, stem, oil cup and crown; standing, branching-tree and standing-woman forms; modern grinding/polishing tools alongside traditional foundry tools.",
+  "current_status": "GI registration and authorized users confirmed; TNHDC/Poompuhar production centre confirmed. Current total practitioner count, production volume, trainee count and quantitative demand series not found. Older reports do not establish the full 2026 situation.",
+  "materials": [
+    [
+      "Brass",
+      "Pithalai",
+      "Main metal used in current lamp production; alloy of copper and zinc.",
+      "Traditional + modern",
+      "S2,S4"
+    ],
+    [
+      "Bell metal",
+      "Vengalam / bell metal",
+      "Alternative metal documented historically; current share unknown.",
+      "Traditional",
+      "S3,S4,S7"
+    ],
+    [
+      "Copper",
+      "Sempu",
+      "Constituent of brass, not verified as universal separate lamp material.",
+      "Alloy constituent",
+      "S2"
+    ],
+    [
+      "Zinc",
+      "Thuthanagam",
+      "Constituent of brass.",
+      "Alloy constituent",
+      "S2"
+    ],
+    [
+      "Vandal/foundry sand",
+      "Vandal manal",
+      "Moulding material; highlighted by government craft profile.",
+      "Traditional",
+      "S2,S5"
+    ],
+    [
+      "Karuman sand",
+      "Karuman manal",
+      "Reported for some wax-moulding variants; current use needs artisan verification.",
+      "Variant, not universal",
+      "S11"
+    ],
+    [
+      "Savuttu sand",
+      "Savuttu manal",
+      "Reported for some wax-moulding variants; current use needs artisan verification.",
+      "Variant, not universal",
+      "S11"
+    ],
+    [
+      "Clay powder",
+      "Kaliman powder",
+      "Mould mixture additive in some processes.",
+      "Traditional variant",
+      "S11"
+    ],
+    [
+      "Parting/dusting powder",
+      "—",
+      "Helps prevent pattern sticking to moulding sand.",
+      "Traditional",
+      "S5"
+    ],
+    [
+      "Dammar resin",
+      "Dammar",
+      "Secondary source reports use as moulding additive; current use unverified.",
+      "Not fully verified",
+      "S11"
+    ],
+    [
+      "Castor oil",
+      "Aamanakku ennai",
+      "Secondary source reports moulding use; current use unverified.",
+      "Not fully verified",
+      "S11"
+    ],
+    [
+      "Cotton wick",
+      "Thiri",
+      "Holds flame in finished lamp.",
+      "Use material",
+      "S4,S7"
+    ],
+    [
+      "Lamp oil",
+      "Ennai",
+      "Fuel for finished lamp; type depends on use.",
+      "Use material",
+      "S4,S7"
+    ]
+  ],
+  "tools": [
+    [
+      "Master pattern",
+      "Local workshop term not verified",
+      "Creates intended lamp/component shape.",
+      "Traditional",
+      "S5"
+    ],
+    [
+      "Moulding flask: cope and drag",
+      "—",
+      "Upper/lower moulding box sections.",
+      "Traditional/adapted",
+      "S5"
+    ],
+    [
+      "Rammer",
+      "—",
+      "Compacts sand around pattern.",
+      "Traditional",
+      "S2,S5"
+    ],
+    [
+      "Crucible",
+      "Local term not verified",
+      "Holds metal during melting.",
+      "Traditional/modern",
+      "S2"
+    ],
+    [
+      "Furnace",
+      "Local term not verified",
+      "Heats metal to molten state.",
+      "Traditional/modern",
+      "S2"
+    ],
+    [
+      "Tongs/handling tools",
+      "—",
+      "Handle hot crucible/castings; exact inventory varies.",
+      "Safety tool",
+      "Process requirement"
+    ],
+    [
+      "Hammer",
+      "Suthiyal",
+      "Trimming and shaping.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Chisels",
+      "Uli",
+      "Trim/detail casting.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Grinding wheel",
+      "—",
+      "Refines surfaces and joints.",
+      "Modern/adapted",
+      "S2"
+    ],
+    [
+      "Brass brush",
+      "—",
+      "Surface cleaning/polishing.",
+      "Traditional/adapted",
+      "S2"
+    ],
+    [
+      "Polishing cloth",
+      "—",
+      "Final polish.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Swage/forming block",
+      "—",
+      "Supports shaping; listed by government portal.",
+      "Adapted",
+      "S2"
+    ],
+    [
+      "Ring sizer",
+      "—",
+      "Checks circular dimensions; listed by government portal.",
+      "Adapted",
+      "S2"
+    ],
+    [
+      "File",
+      "—",
+      "Removes irregularities and refines edges.",
+      "Traditional",
+      "S5"
+    ]
+  ],
+  "preparation": [
+    "Prepare design and master pattern.",
+    "Set moulding flask; cope and drag are upper/lower sections.",
+    "Prepare foundry sand, including Vandal sand where used.",
+    "Apply parting/dusting powder.",
+    "Select brass or bell metal per product specification.",
+    "Prepare furnace, crucible, handling equipment and safety controls.",
+    "Prepare finishing tools."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Design and pattern preparation",
+      "detailed_explanation": "Prepare a master pattern for the lamp or its components. Pattern material and exact design method vary; no universal specification was found.",
+      "materials_used": "Pattern/model; design reference",
+      "tools_used": "Pattern-making tools not verified",
+      "technique": "Pattern design",
+      "approximate_time": "Not verified",
+      "important_conditions": "Pattern must reflect intended shape and component fit.",
+      "common_problems": "Tolerances and pattern repair are undocumented.",
+      "craftsperson_skill": "Design judgement and component proportions.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 2,
+      "name": "Prepare moulding flask",
+      "detailed_explanation": "Set the pattern on a clean, flat surface and position the lower section (drag); the upper section is called the cope.",
+      "materials_used": "Pattern; moulding box",
+      "tools_used": "Flask/box; flat surface",
+      "technique": "Mould setup",
+      "approximate_time": "Not verified",
+      "important_conditions": "Pattern and flask alignment matter.",
+      "common_problems": "Exact tolerances not published.",
+      "craftsperson_skill": "Accurate mould setup.",
+      "source": "S5"
+    },
+    {
+      "step": 3,
+      "name": "Apply parting powder",
+      "detailed_explanation": "Dust the pattern/contact area to reduce sticking when the pattern is removed.",
+      "materials_used": "Parting powder",
+      "tools_used": "Hand application tool",
+      "technique": "Release preparation",
+      "approximate_time": "Not verified",
+      "important_conditions": "Apply evenly without obscuring detail.",
+      "common_problems": "Composition varies and is not fully verified.",
+      "craftsperson_skill": "Even application.",
+      "source": "S5"
+    },
+    {
+      "step": 4,
+      "name": "Pack moulding sand",
+      "detailed_explanation": "Pack foundry sand around the pattern and compact it. Government sources identify local Vandal sand as distinctive.",
+      "materials_used": "Vandal/foundry sand; clay mixture where applicable",
+      "tools_used": "Rammer; cope/drag",
+      "technique": "Sand moulding",
+      "approximate_time": "Not verified",
+      "important_conditions": "Sand must retain cavity detail; moisture/compaction values not verified.",
+      "common_problems": "Troubleshooting recipe not public.",
+      "craftsperson_skill": "Judging sand and compaction.",
+      "source": "S2,S5,S11"
+    },
+    {
+      "step": 5,
+      "name": "Remove pattern and form cavity",
+      "detailed_explanation": "Carefully remove the pattern to leave a negative cavity. Gating/vent design is not fully described in sources reviewed.",
+      "materials_used": "Prepared sand mould",
+      "tools_used": "Pattern handling tools",
+      "technique": "Cavity formation",
+      "approximate_time": "Not verified",
+      "important_conditions": "Cavity should preserve intended form/detail.",
+      "common_problems": "No standardized mould-repair procedure found.",
+      "craftsperson_skill": "Careful release and mould judgement.",
+      "source": "S5"
+    },
+    {
+      "step": 6,
+      "name": "Melt metal",
+      "detailed_explanation": "Brass or bell metal is melted in a crucible within a furnace. Exact alloy and temperature are process-specific; do not treat one published range as universal.",
+      "materials_used": "Brass or bell metal",
+      "tools_used": "Furnace, crucible, handling tools",
+      "technique": "Melting",
+      "approximate_time": "Not universal",
+      "important_conditions": "Temperature, alloy and safety must be controlled by trained workers.",
+      "common_problems": "Defect correction not verified.",
+      "craftsperson_skill": "Qualified foundry skill.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 7,
+      "name": "Pour metal into mould",
+      "detailed_explanation": "Trained foundry workers pour molten metal into the prepared cavity. Pouring rates/gates are not standardized in reviewed public sources.",
+      "materials_used": "Molten metal; sand mould",
+      "tools_used": "Crucible-handling/pouring tools",
+      "technique": "Casting",
+      "approximate_time": "Not verified",
+      "important_conditions": "High-temperature operation requiring suitable PPE and facility.",
+      "common_problems": "Specific corrective procedures not verified.",
+      "craftsperson_skill": "Controlled pouring and hazard management.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 8,
+      "name": "Cool and remove casting",
+      "detailed_explanation": "After cooling, open/break the mould and retrieve the casting. No universal cooling time is stated.",
+      "materials_used": "Casting; spent sand mould",
+      "tools_used": "Mould-opening/handling tools",
+      "technique": "Shakeout",
+      "approximate_time": "Not verified",
+      "important_conditions": "Do not handle until safely cooled.",
+      "common_problems": "No universal cooling duration or repair method.",
+      "craftsperson_skill": "Judging safe handling and integrity.",
+      "source": "S2,S5"
+    },
+    {
+      "step": 9,
+      "name": "Trim and refine",
+      "detailed_explanation": "Remove excess metal and rough edges using hammers, chisels, files and grinding tools.",
+      "materials_used": "Rough casting",
+      "tools_used": "Hammer, chisels, files, grinding wheel",
+      "technique": "Fettling/refining",
+      "approximate_time": "Not verified",
+      "important_conditions": "Preserve detail and component fit.",
+      "common_problems": "Repair methods vary; not standardized.",
+      "craftsperson_skill": "Metalworking/tool control.",
+      "source": "S2"
+    },
+    {
+      "step": 10,
+      "name": "Finish components",
+      "detailed_explanation": "Polish and refine individual components: base (keezh-bagam), stem (kandam), oil container (thanguli/thaguli), crown (prabhai).",
+      "materials_used": "Cast components",
+      "tools_used": "Grinding/polishing tools; brush; cloth",
+      "technique": "Finishing",
+      "approximate_time": "Not verified",
+      "important_conditions": "Fit and stable seating matter.",
+      "common_problems": "No public QC tolerances found.",
+      "craftsperson_skill": "Surface finish and fit judgement.",
+      "source": "S2,S3,S4"
+    },
+    {
+      "step": 11,
+      "name": "Assemble lamp",
+      "detailed_explanation": "Join components, commonly using screw-thread joints so the lamp can be disassembled for cleaning/transport. Variants may differ.",
+      "materials_used": "Base, stem, oil cup, crown; threaded joints where used",
+      "tools_used": "Assembly tools; ring sizer where needed",
+      "technique": "Assembly",
+      "approximate_time": "Not verified",
+      "important_conditions": "Alignment, fit and stability matter.",
+      "common_problems": "Thread specs/tolerances not verified.",
+      "craftsperson_skill": "Assembly and fit judgement.",
+      "source": "S3,S4,S7"
+    },
+    {
+      "step": 12,
+      "name": "Final inspection",
+      "detailed_explanation": "Check stability, joint fit, finish, wick-spout condition and visible casting flaws. These are practical checks; no formal public checklist was found.",
+      "materials_used": "Finished lamp",
+      "tools_used": "Visual inspection/dimensional tools",
+      "technique": "Quality check",
+      "approximate_time": "Not verified",
+      "important_conditions": "Inspect after cooling and safe handling.",
+      "common_problems": "No standardized public checklist.",
+      "craftsperson_skill": "Experienced visual/functional judgement.",
+      "source": "S2-S5"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Pattern making",
+      "description": "Master pattern represents intended lamp/component.",
+      "importance": "Determines shape and fit.",
+      "skill_level": "High",
+      "source": "S5"
+    },
+    {
+      "name": "Sand moulding",
+      "description": "Pack foundry sand around pattern to create cavity.",
+      "importance": "Creates casting form.",
+      "skill_level": "High",
+      "source": "S2,S5"
+    },
+    {
+      "name": "Parting preparation",
+      "description": "Dusting powder helps release pattern.",
+      "importance": "Preserves mould detail.",
+      "skill_level": "Medium",
+      "source": "S5"
+    },
+    {
+      "name": "Metal casting",
+      "description": "Trained workers melt and pour brass/bell metal into mould.",
+      "importance": "Core casting stage.",
+      "skill_level": "Very high",
+      "source": "S2,S5"
+    },
+    {
+      "name": "Fettling/polishing",
+      "description": "Trim and refine casting.",
+      "importance": "Surface quality and fit.",
+      "skill_level": "High",
+      "source": "S2"
+    },
+    {
+      "name": "Threaded assembly",
+      "description": "Join components with screw-thread connections in common four-part designs.",
+      "importance": "Allows assembly/disassembly.",
+      "skill_level": "High",
+      "source": "S3,S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "No standardized public defect/correction list verified.",
+      "why_it_happens": "Reviewed sources document process but not a complete troubleshooting manual.",
+      "how_experienced_craftsperson_avoids_it": "Requires direct artisan interview.",
+      "corrective_method": "Requires direct artisan interview.",
+      "source": "Research limitation"
+    }
+  ],
+  "cultural_significance": "Used in temples, homes and religious/ceremonial occasions. The prabhai is often described as hamsa/swan shaped; forms vary. Community and symbolic claims remain source-attributed.",
+  "traditional_uses": [
+    "Temple lighting",
+    "Home worship",
+    "Religious and ceremonial lighting",
+    "Multi-wick lamps",
+    "Branching-tree lamps",
+    "Decorative/display use"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "R. Murugesan",
+      "location": "No. 2/24, Kammazla Street, Nachiar Koil",
+      "verified_background": "Listed as a registered GI authorized user; experience/family history not verified.",
+      "knowledge": "Public GI record confirms authorized-user status but provides no detailed technical interview.",
+      "source": "S1",
+      "label": "VERIFIED ARTISAN RECORD"
+    },
+    {
+      "name": "R. Jegan / N.R. J Metal Works",
+      "location": "Ayyam Palayam Street, Thirunaraiyur, Nachiar Koil",
+      "verified_background": "GI record lists N.R. J Metal Works represented by R. Jegan as an authorized user.",
+      "knowledge": "No distinct technical interview located.",
+      "source": "S1",
+      "label": "VERIFIED WORKSHOP RECORD"
+    },
+    {
+      "name": "P. Ravi / Gandhi Lamp Manufacturers Nilayam",
+      "location": "Bharathi Nagar, Nachiar Koil",
+      "verified_background": "GI record lists Gandhi Lamp Manufacturers Nilayam represented by P. Ravi as an authorized user.",
+      "knowledge": "No distinct technical interview located.",
+      "source": "S1",
+      "label": "VERIFIED WORKSHOP RECORD"
+    },
+    {
+      "name": "N. Ramadoss / Sri Sakthi Devi Metal Works",
+      "location": "Mela Veethi, Nachiar Koil",
+      "verified_background": "GI record lists Sri Sakthi Devi Metal Works represented by N. Ramadoss as an authorized user.",
+      "knowledge": "No distinct technical interview located.",
+      "source": "S1",
+      "label": "VERIFIED WORKSHOP RECORD"
+    },
+    {
+      "name": "Arivanandan Kaliamoorthy",
+      "location": "West Street, Annalagraharam, Kumbakonam, Thanjavur district",
+      "verified_background": "GI Journal No. 204 advertised his 2025 authorized-user application. The journal proves the application was advertised, not necessarily final registration.",
+      "knowledge": "No technical interview located.",
+      "source": "S9",
+      "label": "VERIFIED GI APPLICATION RECORD"
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "description": "Nachiarkoil brass lamp detail",
+        "source": "Development Commissioner (Handicrafts)",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Other_Metal/Nachiarkoil_Kuthuvilakku%28_Nachiarkoil%20Lamp_%29/NachiarkoilWebPage.html",
+        "license": "Not verified"
+      },
+      {
+        "description": "Nachiarkoil lamp images",
+        "source": "Asia InCH",
+        "url": "https://asiainch.org/craft/nachiarkoil-kuthuvilakku-nachiarkoil-lamp-of-tamil-nadu/",
+        "license": "Not verified"
+      },
+      {
+        "description": "Process images",
+        "source": "D’SOURCE/NID",
+        "url": "https://www.dsource.in/resource/nachiarkoil-lamp-madurai/making-process",
+        "license": "Not independently verified"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Best Handicrafts of Thanjavur | Making of Nachiarkoil Kuthuvilakku",
+        "channel": "Tamil Nadu Tourism",
+        "url": "https://www.youtube.com/watch?v=uwZ3t5nL1C0",
+        "date": "2022-06-09",
+        "duration": "Not verified",
+        "what_it_demonstrates": "Parts, hollow-cast construction and assembly.",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Nachiarkoil Lamp — Making Process",
+        "channel": "D’SOURCE/NID",
+        "url": "https://www.dsource.in/resource/nachiarkoil-lamp-madurai/making-process",
+        "duration": "Not verified",
+        "what_it_demonstrates": "Sand-casting mould setup.",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Nachiarkoil Lamp — Design Resource PDF",
+        "channel": "D’SOURCE/NID",
+        "url": "https://www.dsource.in/sites/default/files/resource/nachiarkoil-lamp-madurai/downloads/file/64_62_nachiarkoil_lamp_madurai.pdf",
+        "duration": "N/A",
+        "what_it_demonstrates": "Illustrated process documentation.",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Nachiarkoil Kuthuvilakku — GI Tamil Nadu compilation",
+        "channel": "Secondary craft compilation",
+        "url": "https://geographicalindicationsoftamilnadu.wordpress.com/nachiarkoil-kuthuvilakku/",
+        "duration": "Not verified",
+        "what_it_demonstrates": "Moulding sand descriptions and embedded process video.",
+        "actual_craft_production": true
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "S1",
+      "quality": "A",
+      "title": "Nachiarkoil Lamps — GI Search Details",
+      "organization": "Intellectual Property India, Government of India",
+      "date": "Current record accessed 14-10-2026",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/196",
+      "use": "GI name/status, application, class, proprietor, certificate date/validity and authorized users."
+    },
+    {
+      "id": "S2",
+      "quality": "A",
+      "title": "Nachiarkoil Kuthuvilakku",
+      "organization": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "date": "Accessed 14-10-2026",
+      "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Other_Metal/Nachiarkoil_Kuthuvilakku%28_Nachiarkoil%20Lamp_%29/NachiarkoilWebPage.html",
+      "use": "History framing, materials, tools and sand-casting summary."
+    },
+    {
+      "id": "S3",
+      "quality": "A",
+      "title": "A Compendium of Indian Handicrafts & Handlooms covered under GI — Nachiarkoil Kuthuvilakku",
+      "organization": "Development Commissioner (Handicrafts), Ministry of Textiles",
+      "date": "2017; accessed 14-10-2026",
+      "url": "https://www.handicrafts.nic.in/CmsUpload/12222017102212GI%20BOOK%20FINAL%202-5-17_resized.pdf",
+      "use": "GI details, four components, uses and community/material constraints."
+    },
+    {
+      "id": "S4",
+      "quality": "A",
+      "title": "Best Handicrafts of Thanjavur | Making of Nachiarkoil Kuthuvilakku",
+      "organization": "Tamil Nadu Tourism, Government of Tamil Nadu",
+      "date": "09-06-2022",
+      "url": "https://www.youtube.com/watch?v=uwZ3t5nL1C0",
+      "use": "Visual process evidence, components, brass/bell-metal variants."
+    },
+    {
+      "id": "S5",
+      "quality": "B",
+      "title": "Nachiarkoil Lamp — Making Process",
+      "organization": "D’SOURCE, National Institute of Design, Bengaluru",
+      "date": "Accessed 14-10-2026",
+      "url": "https://www.dsource.in/resource/nachiarkoil-lamp-madurai/making-process",
+      "use": "Sand casting, cope/drag, pattern release and moulding process."
+    },
+    {
+      "id": "S6",
+      "quality": "B",
+      "title": "Nachiarkoil Lamp — Design Resource PDF",
+      "organization": "D’SOURCE / NID Bengaluru",
+      "date": "Accessed 14-10-2026",
+      "url": "https://www.dsource.in/sites/default/files/resource/nachiarkoil-lamp-madurai/downloads/file/64_62_nachiarkoil_lamp_madurai.pdf",
+      "use": "Illustrated process documentation."
+    },
+    {
+      "id": "S7",
+      "quality": "B",
+      "title": "Nachiarkoil Kuthuvilakku / Nachiarkoil Lamp of Tamil Nadu",
+      "organization": "Asia InCH — Encyclopedia of Intangible Cultural Heritage",
+      "date": "Accessed 14-10-2026",
+      "url": "https://asiainch.org/craft/nachiarkoil-kuthuvilakku-nachiarkoil-lamp-of-tamil-nadu/",
+      "use": "Component names, forms, uses and community/history claims."
+    },
+    {
+      "id": "S8",
+      "quality": "A",
+      "title": "Tamil Nadu Handicrafts Development Corporation — About",
+      "organization": "TNHDC / Poompuhar, Government of Tamil Nadu",
+      "date": "Accessed 14-10-2026",
+      "url": "https://tnhdc.poompuhar.com/welcome/about",
+      "use": "Confirms Nachiarkoil production centre and marketing support."
+    },
+    {
+      "id": "S9",
+      "quality": "A",
+      "title": "GI Journal No. 204 — Authorised User Application No. 43126",
+      "organization": "Intellectual Property India",
+      "date": "07-07-2025",
+      "url": "https://client2021.tajtrademark.com/Public/JournalGI/GI_204.pdf",
+      "use": "Recent authorized-user application record for Arivanandan Kaliamoorthy."
+    },
+    {
+      "id": "S10",
+      "quality": "C",
+      "title": "Nachiarkovil lamps losing its sheen",
+      "organization": "The Times of India",
+      "date": "2013; accessed 14-10-2026",
+      "url": "https://timesofindia.indiatimes.com/city/madurai/nachiarkovil-lamps-losing-its-sheen/articleshow/18159118.cms",
+      "use": "Historical report on power supply/industry conditions; not current statistics."
+    },
+    {
+      "id": "S11",
+      "quality": "C",
+      "title": "Nachiarkoil Kuthuvilakku — Geographical Indications of Tamil Nadu",
+      "organization": "Secondary craft compilation",
+      "date": "Accessed 14-10-2026",
+      "url": "https://geographicalindicationsoftamilnadu.wordpress.com/nachiarkoil-kuthuvilakku/",
+      "use": "Traditional moulding sands/additives; secondary source only."
+    },
+    {
+      "id": "S12",
+      "quality": "B",
+      "title": "Nachiarkoil Lamp of Tamil Nadu",
+      "organization": "Global InCH / International Journal of Living Heritage",
+      "date": "Accessed 14-10-2026",
+      "url": "https://globalinch.org/craft/nachiarkoil-kuthuvilakku-nachiarkoil-lamp-of-tamil-nadu/",
+      "use": "Component terminology, uses, reported material challenges."
+    }
+  ],
+  "rag_questions": [
+    {
+      "topic": "Location",
+      "question": "Where is Nachiarkoil Kuthuvilakku traditionally made?",
+      "answer": "The craft is associated with Nachiar Koil/Nachiarkoil near Kumbakonam in Tamil Nadu. The GI legal area is Tamil Nadu; authorized-user addresses include Nachiar Koil and nearby Thirunaraiyur.",
+      "source": "S1,S2"
+    },
+    {
+      "topic": "GI",
+      "question": "Does it have GI registration?",
+      "answer": "Yes. Official name “Nachiarkoil Lamps,” popularly known as “Nachiarkoil Kuthuvilakku,” Application 196, Class 6, certificate dated 04-03-2013; current record shows validity to 07-02-2030.",
+      "source": "S1"
+    },
+    {
+      "topic": "Applicant",
+      "question": "Who is the GI proprietor?",
+      "answer": "Tamil Nadu Handicrafts Development Corporation (Poompuhar), a Government of Tamil Nadu undertaking.",
+      "source": "S1"
+    },
+    {
+      "topic": "Parts",
+      "question": "What are the main lamp parts?",
+      "answer": "Commonly base (keezh-bagam), stem (kandam), oil container (thanguli/thaguli) and crown/apex (prabhai); variants may differ.",
+      "source": "S3,S4,S7"
+    },
+    {
+      "topic": "Crown",
+      "question": "What shape is often used for the prabhai?",
+      "answer": "Tamil Nadu Tourism describes it as generally shaped like a hamsa/swan; other designs can vary.",
+      "source": "S4"
+    },
+    {
+      "topic": "Oil cup",
+      "question": "What is the thanguli/thaguli?",
+      "answer": "The oil container; the documented design may have V-shaped spouts for wicks.",
+      "source": "S3,S7"
+    },
+    {
+      "topic": "Materials",
+      "question": "What metal is used?",
+      "answer": "Brass is widely documented; bell metal is also recorded. Brass is described as an alloy of copper and zinc.",
+      "source": "S2-S4"
+    },
+    {
+      "topic": "Casting",
+      "question": "What is the main manufacturing method?",
+      "answer": "Sand casting is described by D’SOURCE/NID and the government handicrafts portal.",
+      "source": "S2,S5"
+    },
+    {
+      "topic": "Sand",
+      "question": "Why is Vandal sand important?",
+      "answer": "The Government of India craft portal identifies locally sourced Vandal sand as a distinctive moulding material; this dossier does not independently claim superiority over all other sands.",
+      "source": "S2"
+    },
+    {
+      "topic": "Mould",
+      "question": "What are cope and drag?",
+      "answer": "In the D’SOURCE process description, they are the upper and lower sections of a multi-part moulding flask.",
+      "source": "S5"
+    },
+    {
+      "topic": "Pattern",
+      "question": "What does the master pattern do?",
+      "answer": "It represents the intended lamp/component and is used to create the casting cavity.",
+      "source": "S5"
+    },
+    {
+      "topic": "Preparation",
+      "question": "What happens before pouring?",
+      "answer": "Place the pattern in the flask, apply parting powder, pack/compact sand around it, then remove the pattern to leave a cavity.",
+      "source": "S5"
+    },
+    {
+      "topic": "Melting",
+      "question": "How is the metal melted?",
+      "answer": "Brass or bell metal is melted in a crucible in a furnace; alloy and temperature settings are process-specific and must not be generalized.",
+      "source": "S2"
+    },
+    {
+      "topic": "Finishing",
+      "question": "How is a casting finished?",
+      "answer": "Hammers, chisels, files, grinding wheels, brass brushes and cloth are documented for trimming, refining and polishing.",
+      "source": "S2"
+    },
+    {
+      "topic": "Assembly",
+      "question": "How are the parts joined?",
+      "answer": "Common four-part lamps use screw-thread joints, allowing disassembly for cleaning or handling.",
+      "source": "S3,S4,S7"
+    },
+    {
+      "topic": "Forms",
+      "question": "What other lamp forms exist?",
+      "answer": "Sources document branching-tree lamps and lamps shaped as a standing woman holding a shallow bowl, in addition to pedestal lamps.",
+      "source": "S3,S7"
+    },
+    {
+      "topic": "Uses",
+      "question": "Where are lamps used?",
+      "answer": "Temples, homes and religious/ceremonial occasions; exact use depends on lamp form and community practice.",
+      "source": "S3,S4,S7"
+    },
+    {
+      "topic": "History",
+      "question": "How old is the documented craft?",
+      "answer": "The Ministry of Textiles handicrafts profile dates the tradition to 1857. The underlying primary archival record was not identified in this research pass.",
+      "source": "S2"
+    },
+    {
+      "topic": "Community",
+      "question": "Which community is associated?",
+      "answer": "Asia InCH describes bell-metal ware as a traditional occupation of the Pather community. This is source-attributed and should not be generalized to every present artisan.",
+      "source": "S7,S12"
+    },
+    {
+      "topic": "Current status",
+      "question": "Is it still practiced?",
+      "answer": "Yes. The GI Registry lists authorized users and TNHDC/Poompuhar confirms a production centre at Nachiarkoil. A current total practitioner count was not found.",
+      "source": "S1,S8"
+    },
+    {
+      "topic": "Artisans",
+      "question": "Can public records identify makers?",
+      "answer": "Yes. The GI record lists R. Murugesan, N.R. J Metal Works represented by R. Jegan, Gandhi Lamp Manufacturers Nilayam represented by P. Ravi, and others.",
+      "source": "S1"
+    },
+    {
+      "topic": "Training",
+      "question": "Is there current training data?",
+      "answer": "A production centre is confirmed, but a current annual trainee count or confirmed ongoing craft-specific training cohort was not found.",
+      "source": "S8"
+    },
+    {
+      "topic": "Challenges",
+      "question": "What challenges have been reported?",
+      "answer": "A 2013 report described electricity problems affecting workshops at that time; Asia InCH notes raw-material cost/scarcity issues for bell-metal work. These do not establish the full 2026 situation.",
+      "source": "S10,S12"
+    },
+    {
+      "topic": "Youth",
+      "question": "Are young people continuing?",
+      "answer": "Reliable recent population-level evidence was not found; document through direct artisan interviews rather than assume decline or revival.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Mistakes",
+      "question": "What are common casting mistakes?",
+      "answer": "A reliable standardized list of defects, causes and corrections was not found; field interviews with foundry workers and finishers are needed.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Safety",
+      "question": "Can casting be attempted without training?",
+      "answer": "No. Molten-metal casting involves severe burn/fire hazards and should only be performed by trained foundry workers with appropriate safety controls.",
+      "source": "S2,S5"
+    },
+    {
+      "topic": "Fieldwork",
+      "question": "What should interviews capture?",
+      "answer": "Local names for alloys/sands, pattern methods, mould recipes, alloy composition, temperature-control practices, casting defects, finishing sequence, thread specs, training, prices and markets.",
+      "source": "Research limitation"
+    }
+  ]
+}

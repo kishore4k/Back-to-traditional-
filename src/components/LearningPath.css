@@ -1,0 +1,154 @@
+.learning-path {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.learning-path-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 1.5rem 0;
+}
+
+.learning-path-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.learning-step {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.learning-step:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  transform: translateX(4px);
+}
+
+.learning-step.completed {
+  background: #ecfdf5;
+  border-color: #86efac;
+}
+
+.learning-step.completed:hover {
+  background: #d1fae5;
+}
+
+.learning-step-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6b7280;
+  min-width: 3rem;
+  text-align: center;
+}
+
+.learning-step.completed .learning-step-number {
+  color: #059669;
+}
+
+.learning-step-content {
+  flex: 1;
+}
+
+.learning-step-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.25rem 0;
+}
+
+.learning-step-description {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.learning-step-icon {
+  font-size: 1.5rem;
+  color: #d1d5db;
+}
+
+.learning-step.completed .learning-step-icon {
+  color: #059669;
+}
+
+@media (max-width: 768px) {
+  .learning-path {
+    padding: 1.5rem;
+  }
+
+  .learning-step {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .learning-step-number {
+    min-width: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .learning-path {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .learning-path-title {
+    color: #f9fafb;
+  }
+
+  .learning-step {
+    background: #111827;
+    border-color: #374151;
+  }
+
+  .learning-step:hover {
+    background: #1f2937;
+    border-color: #4b5563;
+  }
+
+  .learning-step.completed {
+    background: #064e3b;
+    border-color: #059669;
+  }
+
+  .learning-step.completed:hover {
+    background: #065f46;
+  }
+
+  .learning-step-title {
+    color: #f9fafb;
+  }
+
+  .learning-step-description {
+    color: #9ca3af;
+  }
+
+  .learning-step-number {
+    color: #9ca3af;
+  }
+
+  .learning-step.completed .learning-step-number {
+    color: #10b981;
+  }
+
+  .learning-step-icon {
+    color: #4b5563;
+  }
+
+  .learning-step.completed .learning-step-icon {
+    color: #10b981;
+  }
+}

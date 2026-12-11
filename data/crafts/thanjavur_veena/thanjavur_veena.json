@@ -1,0 +1,723 @@
+{
+  "craft_id": "thanjavur_veena",
+  "craft_name": "Thanjavur Veenai",
+  "aliases": [
+    "Thanjavur Veena",
+    "Tanjore Veena",
+    "Saraswati Veena",
+    "Raghunathamelam"
+  ],
+  "category": "Musical Instrument",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 209,
+    "name": "Thanjavur Veenai",
+    "status": "Registered",
+    "applicant": "The Thanjavur Musical Instruments Workers Co-operative Cottage Industrial Society Limited",
+    "applicant_registration": "T1270, established 1952",
+    "filing_date": "2010-07-23",
+    "class": "15",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 48,
+    "availability_date": "2012-11-29",
+    "certificate_number": 188,
+    "certificate_date": "2013-03-30",
+    "registration_valid_upto": "2030-07-22",
+    "authorized_user_entries_visible": 21
+  },
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "traditional_center": "Thanjavur town",
+    "production_cluster": "Thanjavur and surrounding area"
+  },
+  "history": "The Government of Tamil Nadu credits Raghunathanayakar with developing the Thanjavur form by extending the tail/fingerboard and increasing the fret arrangement to 24, producing Raghunathamelam, now widely known as Thanjavur Veena. Government of India documentation identifies the instrument as the first musical instrument in India to receive GI registration.",
+  "history_caution": "The Raghunathanayakar account is the current Thanjavur District Government heritage narrative. Broader Veena history is much older than the Thanjavur form, so the RAG should distinguish the general Veena tradition from the specific Thanjavur construction.",
+  "materials": [
+    [
+      "Jackfruit wood (Pala maram)",
+      "Primary structural material; selected mature wood is seasoned/matured before carving.",
+      "Traditional / defining",
+      "S2,S5,S6,S9"
+    ],
+    [
+      "Beeswax",
+      "Base/binder for fixing the 24 frets; also used for fitting pegs/knobs in NID documentation.",
+      "Traditional",
+      "S2,S5,S8"
+    ],
+    [
+      "Charcoal powder",
+      "Mixed with wax for the fret-setting compound.",
+      "Traditional",
+      "S2,S5,S8"
+    ],
+    [
+      "Brass",
+      "24 frets; part of the string/fixture hardware.",
+      "Traditional",
+      "S3,S8"
+    ],
+    [
+      "Brass strings",
+      "Two of the four principal playing strings in NID documentation.",
+      "Traditional",
+      "S8"
+    ],
+    [
+      "Steel strings",
+      "Two principal playing strings plus documented string variants.",
+      "Traditional",
+      "S7,S8"
+    ],
+    [
+      "Rosewood",
+      "Pegs and knobs (Birugai/Kauji) in NID documentation.",
+      "Traditional/current",
+      "S5,S7,S8"
+    ],
+    [
+      "Tamarind-seed paste / local adhesive",
+      "Documented in NID material for joining instrument parts in the broader Thanjavur musical-instrument craft context.",
+      "Traditional",
+      "S5"
+    ],
+    [
+      "Wood husk / sawdust",
+      "Mixed with adhesive/powder to fill cracks or gaps.",
+      "Repair/finishing",
+      "S6,S7"
+    ],
+    [
+      "Yellow colour powder + adhesive",
+      "Used in NID crack-filling/covering mixture.",
+      "Finishing",
+      "S6,S7"
+    ],
+    [
+      "Lac colours / gum benzoin mixture",
+      "Decorative inlay and coloured embellishment.",
+      "Traditional/current",
+      "S5,S7"
+    ],
+    [
+      "Varnish",
+      "Final surface finish in NID string-attachment documentation.",
+      "Finishing",
+      "S8"
+    ]
+  ],
+  "tools": [
+    [
+      "Kolavu uli (round chisel)",
+      "Cuts the pot-like resonator shape.",
+      "Carving",
+      "S5"
+    ],
+    [
+      "Chisels",
+      "Rough and detailed carving, motifs and yāli/head decoration.",
+      "Carving",
+      "S5,S6,S7"
+    ],
+    [
+      "Hammers",
+      "Used with chisels during carving.",
+      "Carving",
+      "S2,S7"
+    ],
+    [
+      "L-shaped scale",
+      "Marks dimensions and motifs.",
+      "Measurement",
+      "S7"
+    ],
+    [
+      "Stencil/template",
+      "Transfers the measured Veena outline/design.",
+      "Layout",
+      "S6"
+    ],
+    [
+      "Scraper",
+      "Smooths carved wood before sanding.",
+      "Surface finishing",
+      "S6"
+    ],
+    [
+      "Sandpaper",
+      "Smooths wood and filled crack areas.",
+      "Surface finishing",
+      "S6,S7"
+    ],
+    [
+      "Files",
+      "Fine surface shaping/smoothing.",
+      "Surface finishing",
+      "S7"
+    ],
+    [
+      "Buffing machine",
+      "Smoothens the wooden surface.",
+      "Modern workshop tool",
+      "S7"
+    ],
+    [
+      "Manual drilling tool",
+      "Creates required holes/openings.",
+      "Assembly",
+      "S7"
+    ],
+    [
+      "Scissors/cloth",
+      "Gold-leaf tools are not applicable; for Veena NID documentation, cloth is used in surface handling/finishing where required.",
+      "Finishing",
+      "S7"
+    ],
+    [
+      "String rings/metal clasps",
+      "Secure strings at the resonator end.",
+      "Stringing",
+      "S5,S8"
+    ]
+  ],
+  "preparation": [
+    "Select mature jackfruit wood.",
+    "Season/mature the wood.",
+    "Mark dimensions and outline.",
+    "Rough-carve body, resonator, neck and peg box.",
+    "Hollow the resonator and fit cover.",
+    "Carve yāli and motifs.",
+    "Repair/fill cracks if needed.",
+    "Prepare bridge and fret bed.",
+    "Set 24 frets.",
+    "Fit pegs/knobs.",
+    "Attach seven strings.",
+    "Finish, tune and test."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and season the wood",
+      "detailed_explanation": "Jackfruit wood is the defining structural material. NID documents market-procured Pala Maram being seasoned/matured before carving. Moist wood is easier to carve; very dry wood becomes harder to work. [VERIFIED]",
+      "materials": "Mature jackfruit wood",
+      "tools": "Woodworking tools",
+      "technique": "Material selection and seasoning",
+      "approximate_time": "Seasoning duration not specified in the reviewed sources",
+      "important_conditions": "Wood must be suitable for carving and acoustic construction.",
+      "common_problems": "Defects, cracks or unsuitable grain can compromise the instrument.",
+      "craftsperson_skill": "Experienced wood selection and grain reading.",
+      "source": "S6,S9"
+    },
+    {
+      "step": 2,
+      "name": "Mark the Veena outline",
+      "detailed_explanation": "The basic Veena shape is marked using measurements and a stencil/template before carving. [VERIFIED]",
+      "materials": "Seasoned jackfruit wood",
+      "tools": "L-shaped scale; stencil",
+      "technique": "Layout and measurement",
+      "approximate_time": "Not specified",
+      "important_conditions": "Dimensions must be consistent with the intended instrument form.",
+      "common_problems": "Incorrect layout changes geometry and can affect playability.",
+      "craftsperson_skill": "Precision measurement.",
+      "source": "S6,S7"
+    },
+    {
+      "step": 3,
+      "name": "Rough-carve the body",
+      "detailed_explanation": "The traditional instrument is carved from a single block of wood in the Ekantham/single-piece construction described by government and NID sources. NID notes that if wood breaks, parts may instead be carved separately and joined. [VERIFIED WITH VARIANT]",
+      "materials": "Jackfruit wood",
+      "tools": "Chisels; hammer",
+      "technique": "Rough carving",
+      "approximate_time": "Several days; NID gives 3–4 days for a complete carving-focused process, while another D'Source page gives 20 days for the broader instrument-making process",
+      "important_conditions": "Leave sufficient wood around critical structural areas until geometry is secure.",
+      "common_problems": "Over-carving or following faulty grain can cause cracks/breakage.",
+      "craftsperson_skill": "Three-dimensional carving judgement.",
+      "source": "S2,S5,S6"
+    },
+    {
+      "step": 4,
+      "name": "Carve the kudam/resonator",
+      "detailed_explanation": "The large round body is shaped and hollowed to form the main resonator. NID documents use of a round chisel/kolavu uli and scooping of the interior. [VERIFIED]",
+      "materials": "Jackfruit wood",
+      "tools": "Kolavu uli; chisels; hammer",
+      "technique": "Resonator carving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Wall thickness and shape must remain structurally sound and acoustically functional.",
+      "common_problems": "Too-thin walls can weaken the body; uneven hollowing can affect response.",
+      "craftsperson_skill": "Acoustic/structural carving skill.",
+      "source": "S5,S6"
+    },
+    {
+      "step": 5,
+      "name": "Form the dandi and peg box",
+      "detailed_explanation": "The long tapering neck/fingerboard area and peg box are carved as part of the instrument body; the head terminates in a decorative yāli/dragon form. [VERIFIED]",
+      "materials": "Jackfruit wood",
+      "tools": "Chisels; files",
+      "technique": "Neck and head carving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Neck geometry must remain straight and stable.",
+      "common_problems": "Warp or asymmetry can affect string alignment.",
+      "craftsperson_skill": "Fine carving and alignment.",
+      "source": "S2,S6"
+    },
+    {
+      "step": 6,
+      "name": "Create and close the resonator opening",
+      "detailed_explanation": "After hollowing, the resonator is covered by a circular wooden plate/sheet. [VERIFIED]",
+      "materials": "Wooden cover/plate",
+      "tools": "Hand tools; adhesive",
+      "technique": "Resonator closure",
+      "approximate_time": "Not specified",
+      "important_conditions": "Cover must fit securely and preserve the intended resonating cavity.",
+      "common_problems": "Poor fit or gaps can affect structural integrity and sound.",
+      "craftsperson_skill": "Fitting and sealing skill.",
+      "source": "S5,S6"
+    },
+    {
+      "step": 7,
+      "name": "Carve decorative motifs",
+      "detailed_explanation": "Goddesses, flowers, birds and yāli forms are carved on the body/head or cover plate. Historical sources also mention ivory/deer-horn inlay, while modern NID documentation notes acrylic sheet/lac-colour inlay. [VERIFIED WITH HISTORICAL CHANGE]",
+      "materials": "Jackfruit wood; modern acrylic/inlay material",
+      "tools": "Chisels; carving tools",
+      "technique": "Decorative carving/inlay",
+      "approximate_time": "Not specified",
+      "important_conditions": "Decoration must not compromise structural areas.",
+      "common_problems": "Over-deep carving can weaken thin sections.",
+      "craftsperson_skill": "Motif carving skill.",
+      "source": "S6,S7"
+    },
+    {
+      "step": 8,
+      "name": "Repair cracks/gaps if necessary",
+      "detailed_explanation": "NID documents a mixture of wood husk, POP powder, yellow colour powder and adhesive to fill cracks, followed by sanding and a thin covering coat. [VERIFIED AS DOCUMENTED WORKSHOP PRACTICE]",
+      "materials": "Wood husk/sawdust; POP; yellow powder; adhesive",
+      "tools": "Scraper; sandpaper",
+      "technique": "Filling and surface correction",
+      "approximate_time": "Drying time not specified",
+      "important_conditions": "Filler must dry before sanding.",
+      "common_problems": "Visible patches or loose filler remain if poorly bonded.",
+      "craftsperson_skill": "Surface correction judgement.",
+      "source": "S6,S7"
+    },
+    {
+      "step": 9,
+      "name": "Prepare the bridge",
+      "detailed_explanation": "The bridge (mettu) is a functional component carrying strings over the body. The reviewed sources identify it as part of the instrument but the exact workshop dimensions were not available in the public process text. [PARTLY VERIFIED]",
+      "materials": "Wood / bridge material",
+      "tools": "Fine woodworking tools",
+      "technique": "Bridge making",
+      "approximate_time": "Not specified",
+      "important_conditions": "Bridge geometry and contact surface are critical to string height and tone.",
+      "common_problems": "Incorrect bridge height can affect playability.",
+      "craftsperson_skill": "Instrument setup expertise.",
+      "source": "S3,S6"
+    },
+    {
+      "step": 10,
+      "name": "Prepare fret-setting compound",
+      "detailed_explanation": "A wax compound is made from beeswax and charcoal powder; NID gives a more detailed variant including candle wax and benzoin resin. It is rolled into a strip and placed on the fingerboard. [VERIFIED WITH RECIPE VARIATION]",
+      "materials": "Beeswax; charcoal; sometimes candle wax and benzoin resin",
+      "tools": "Heating/mixing tools",
+      "technique": "Fret-bed preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Compound must be firm enough to hold frets but workable during fitting.",
+      "common_problems": "Wrong consistency causes loose or difficult-to-adjust frets.",
+      "craftsperson_skill": "Material consistency judgement.",
+      "source": "S2,S8"
+    },
+    {
+      "step": 11,
+      "name": "Set 24 brass frets",
+      "detailed_explanation": "The Thanjavur Veena has 24 fixed brass frets embedded into the wax/charcoal bed. [VERIFIED]",
+      "materials": "Brass frets; wax/charcoal compound",
+      "tools": "Fine hand tools",
+      "technique": "Fret setting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Fret placement must follow the intended pitch layout.",
+      "common_problems": "Misplacement changes intonation.",
+      "craftsperson_skill": "Instrument-specific fret placement skill.",
+      "source": "S3,S8"
+    },
+    {
+      "step": 12,
+      "name": "Fit pegs and knobs",
+      "detailed_explanation": "Four main-string pegs and three side knobs are fitted; NID identifies these as Birugai and Kauji. Rosewood is documented for these parts and beeswax for fitting. [VERIFIED]",
+      "materials": "Rosewood; beeswax",
+      "tools": "Drilling/fitting tools",
+      "technique": "Tuning hardware",
+      "approximate_time": "Not specified",
+      "important_conditions": "Pegs must rotate smoothly while holding tension.",
+      "common_problems": "Loose pegs slip; overly tight pegs become difficult to tune.",
+      "craftsperson_skill": "Fine fitting skill.",
+      "source": "S7,S8"
+    },
+    {
+      "step": 13,
+      "name": "Attach strings",
+      "detailed_explanation": "Seven metal strings are attached: four playing strings and three drone/thalam strings. NID documents two brass and two steel among the four main strings, with three additional strings alongside the neck. [VERIFIED]",
+      "materials": "Brass and steel strings; metal rings/clasp",
+      "tools": "Stringing tools",
+      "technique": "String attachment",
+      "approximate_time": "Not specified",
+      "important_conditions": "Correct tension and alignment are essential.",
+      "common_problems": "Incorrect tension or seating causes tuning instability.",
+      "craftsperson_skill": "Instrument-stringing skill.",
+      "source": "S3,S8"
+    },
+    {
+      "step": 14,
+      "name": "Finish and decorate",
+      "detailed_explanation": "Lac colours/inlays and other surface embellishment are applied; varnish is documented as a final finish in NID material. [VERIFIED]",
+      "materials": "Lac colours; acrylic/inlay; varnish",
+      "tools": "Brushes; finishing tools",
+      "technique": "Decorative finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Finish should protect without compromising acoustic components.",
+      "common_problems": "Excess finish or uneven coating affects appearance and maintenance.",
+      "craftsperson_skill": "Decorative finishing skill.",
+      "source": "S5,S6,S8"
+    },
+    {
+      "step": 15,
+      "name": "Acoustic testing and final setup",
+      "detailed_explanation": "Completed Veenas are tested by musicians/artisans before sale; tuning and performance are checked. [VERIFIED]",
+      "materials": "Finished instrument",
+      "tools": "Tuning/performance setup",
+      "technique": "Testing/QC",
+      "approximate_time": "Testing duration not specified",
+      "important_conditions": "Instrument must hold tuning and produce the intended tonal response.",
+      "common_problems": "Buzzing, poor intonation, weak response or unstable tuning require correction.",
+      "craftsperson_skill": "Musician + maker collaboration.",
+      "source": "S5,S8"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Ekantham / single-block carving",
+      "description": "Traditional Thanjavur construction carves the instrument from one block of jackfruit wood.",
+      "source": "S2,S5,S6"
+    },
+    {
+      "name": "Hollow resonator carving",
+      "description": "The kudam/tumba is scooped from the wood to create the principal resonating cavity.",
+      "source": "S5,S6"
+    },
+    {
+      "name": "24-fret wax bedding",
+      "description": "Brass frets are fixed in a beeswax/charcoal compound on the fingerboard.",
+      "source": "S3,S8"
+    },
+    {
+      "name": "Yāli/dragon carving",
+      "description": "The head terminates in a carved yāli/dragon motif characteristic of the Thanjavur form.",
+      "source": "S2,S6"
+    },
+    {
+      "name": "Lac/inlay decoration",
+      "description": "Lac colours and inlay are used for decorative accents; modern acrylic can replace older ivory/deer-horn practices.",
+      "source": "S6,S7"
+    },
+    {
+      "name": "Craft-musician testing",
+      "description": "Finished instruments are tested by musicians/artisans before sale rather than relying solely on visual inspection.",
+      "source": "S5,S8"
+    }
+  ],
+  "construction_features": [
+    "Approximately four feet long",
+    "Large round main resonator/kudam/tumba",
+    "Long tapering neck/dandi",
+    "Peg box with four main-string pegs",
+    "Decorative yāli/dragon head",
+    "Smaller secondary/non-functional resonator",
+    "24 fixed brass frets",
+    "Seven metal strings: four playing + three drone/thalam",
+    "No sympathetic strings documented in GI compendium"
+  ],
+  "cultural_significance": "Thanjavur Veena is deeply associated with Carnatic music, Thanjavur's court and temple culture, and the Saraswati tradition. The craft combines instrument-making, carving, acoustic woodworking, metal fitting and musician-led testing.",
+  "uses": [
+    "Carnatic classical performance",
+    "Temple and auspicious cultural performance",
+    "Music education",
+    "Heritage/display instruments",
+    "Professional and enthusiast instruments"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "G. Thangarasu",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "S. Dhamotaran",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "R. Vengatesan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "K. Reguraman",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "P. Rajasekaran",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "K. Swaminathan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "T. Saminathan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "G. Selvaraj",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "T. Rajendran",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "V. Chinnappa",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "N. Theivasigamani",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "M. Narayanan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "R. Krishanmoorthy",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "N. Sankar",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "P. Sinivasan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "N. Tamilmani",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "N. Kannan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "S. Dhanapal",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "M. Chandrasekaran",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "S. Swaminathan",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    },
+    {
+      "name": "Tamil Nadu Handicraft Development Corporation (Poompuhar)",
+      "status": "GI authorized user, registered",
+      "source": "S1"
+    }
+  ],
+  "current_status": {
+    "gi": "Registered, valid through 22 July 2030 according to IP India.",
+    "authorized_users": "21 visible registered authorized-user entries.",
+    "practitioner_count": "No reliable 2026 workforce census found.",
+    "craft_status": "Government handicrafts page continues to document the craft as a Tamil Nadu GI musical instrument."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Thanjavur Veenai craft page/gallery",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Music_Instruments/Thanjavur_Veenai/ThanjavurVeenaiWebPage.html",
+        "license": "Verify reuse conditions."
+      },
+      {
+        "source": "D'Source/NID",
+        "description": "Veena Making process and carving photographs",
+        "url": "https://www.dsource.in/resource/saraswathi-veena-making/making-process/veena-carving",
+        "license": "Verify educational image reuse terms."
+      },
+      {
+        "source": "Wikimedia Commons",
+        "description": "Search for Thanjavur Veena images; verify each file license.",
+        "url": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Thanjavur%20Veena",
+        "license": "Per-file license required."
+      }
+    ],
+    "videos": [
+      {
+        "source": "D'Source/NID",
+        "description": "Veena Making resource includes videos and process documentation.",
+        "url": "https://www.dsource.in/resource/veena-making/making-process"
+      },
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Thanjavur Veenai craft page and media gallery.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Music_Instruments/Thanjavur_Veenai/ThanjavurVeenaiWebPage.html"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI status of Thanjavur Veenai?",
+      "answer": "Registered GI Application 209, Class 15, Certificate 188 dated 30-03-2013, valid through 22-07-2030.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI applicant",
+      "question": "Who is the GI applicant?",
+      "answer": "The Thanjavur Musical Instruments Workers Co-operative Cottage Industrial Society Limited, Reg. No. T1270, established 1952.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI filing",
+      "question": "When was the application filed?",
+      "answer": "23-07-2010.",
+      "source": "S1"
+    },
+    {
+      "topic": "Geography",
+      "question": "What geographical area is in the GI record?",
+      "answer": "Tamil Nadu. Production is mainly by artisans domiciled in and around Thanjavur town.",
+      "source": "S1,S3"
+    },
+    {
+      "topic": "First musical instrument",
+      "question": "Was it India's first musical instrument with a GI?",
+      "answer": "Government handicrafts and Thanjavur tourism sources describe Thanjavur Veenai as the first Indian musical instrument to receive GI registration.",
+      "source": "S2,S12"
+    },
+    {
+      "topic": "History",
+      "question": "Who is associated with the modern Thanjavur Veena form?",
+      "answer": "Tamil Nadu district history credits Raghunathanayakar with extending the tail/fingerboard and increasing the fret arrangement to 24, producing the form now widely called Thanjavur Veena/Raghunathamelam.",
+      "source": "S4"
+    },
+    {
+      "topic": "Other name",
+      "question": "What is another historical name?",
+      "answer": "Raghunathamelam is associated with the upgraded form described by the Thanjavur District Government.",
+      "source": "S4"
+    },
+    {
+      "topic": "Main wood",
+      "question": "What wood is used?",
+      "answer": "Jackfruit wood (Pala Maram), particularly mature wood selected for carving and acoustic construction.",
+      "source": "S2,S5,S6,S9"
+    },
+    {
+      "topic": "Construction",
+      "question": "Is it always one piece?",
+      "answer": "The traditional Ekantham form is carved from a single block. NID notes that if the wood breaks during carving, parts may be carved separately and joined; other Veena forms may also be assembled. Do not encode 'every Thanjavur Veena is always one block' as an absolute rule.",
+      "source": "S5,S6"
+    },
+    {
+      "topic": "Dimensions",
+      "question": "How long is the instrument?",
+      "answer": "Government GI documentation describes approximately four feet in length.",
+      "source": "S3,S11"
+    },
+    {
+      "topic": "Strings",
+      "question": "How many strings?",
+      "answer": "Seven: four playing strings and three drone/thalam strings; no sympathetic strings are documented in the GI compendium.",
+      "source": "S3,S11"
+    },
+    {
+      "topic": "Frets",
+      "question": "How many frets?",
+      "answer": "24 fixed brass frets, embedded in a beeswax/charcoal compound.",
+      "source": "S2,S3,S8"
+    },
+    {
+      "topic": "Resonators",
+      "question": "What resonators are present?",
+      "answer": "A large main resonator/kudam or tumba and a smaller non-functional secondary resonator under/near the neck are described in NID documentation.",
+      "source": "S6"
+    },
+    {
+      "topic": "Tuning",
+      "question": "How are strings tuned?",
+      "answer": "Four main strings attach to four pegs in the peg box; three drone strings attach to side knobs. Metal rings/clasps assist string attachment.",
+      "source": "S8"
+    },
+    {
+      "topic": "Testing",
+      "question": "How is quality checked?",
+      "answer": "Finished instruments are tested/performed by musicians/artisans before sale, including tuning and performance response.",
+      "source": "S5,S8"
+    },
+    {
+      "topic": "Production time",
+      "question": "How long does making take?",
+      "answer": "Sources vary: one D'Source page says a minimum of 20 days for the full product, while a detailed carving page gives 3–4 days for the carving-focused sequence. These are not contradictory if treated as different scopes/stages; do not use either as a universal total.",
+      "source": "S5,S6"
+    },
+    {
+      "topic": "Current status",
+      "question": "Is the GI currently valid?",
+      "answer": "Yes. IP India shows Registered and valid through 22-07-2030, with renewal documents visible from 2019 and 2022.",
+      "source": "S1"
+    },
+    {
+      "topic": "Authorized users",
+      "question": "How many authorized users are listed?",
+      "answer": "21 entries are visible in the current IP India record, including 20 individual users and Tamil Nadu Handicraft Development Corporation (Poompuhar).",
+      "source": "S1"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is it fully eco-friendly?",
+      "answer": "Do not make an absolute claim. The instrument uses natural wood but also metals, synthetic adhesives/finishes and sometimes modern acrylic inlay.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Knowledge transfer",
+      "question": "What knowledge is most important to preserve?",
+      "answer": "Wood selection/seasoning, grain-aware carving, resonator thickness and geometry, fret placement, bridge setup, wax-compound preparation, string tension, decorative carving and final musician-led acoustic testing.",
+      "source": "S5,S6,S8"
+    }
+  ],
+  "research_limitations": [
+    "No reliable 2026 artisan/workforce census.",
+    "Public process sources do not provide full bridge dimensions or acoustic measurement tolerances.",
+    "Single-block construction is traditional, but NID documents separate-part repair/assembly when wood breaks; not every instrument should be forced into a single-piece claim.",
+    "Production-time figures vary by source scope: 3–4 days for carving-focused work versus 20 days for the broader product process.",
+    "No lifecycle assessment supports absolute sustainability claims."
+  ]
+}

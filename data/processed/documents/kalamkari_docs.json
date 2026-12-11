@@ -1,0 +1,163 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_KK_001",
+      "craft_id": "kalamkari",
+      "title": "What is Kalamkari - Overview",
+      "content": "Kalamkari is an ancient Indian art form of hand-painting or block-printing on textiles using natural dyes. The name derives from 'kalam' (pen) and 'kari' (work or craftsmanship), referring to the pen-like bamboo tool traditionally used for drawing. This craft has been practiced in India for over 3000 years and represents a significant cultural heritage of Andhra Pradesh. Kalamkari was traditionally used for temple decorations, depicting stories from Hindu epics like Ramayana and Mahabharata.",
+      "source_type": "public_reference",
+      "source_name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK001"
+      }
+    },
+    {
+      "document_id": "DOC_KK_002",
+      "craft_id": "kalamkari",
+      "title": "Srikalahasti Kalamkari Style",
+      "content": "Srikalahasti Kalamkari is one of the two main styles of Kalamkari art, originating from Srikalahasti in Chittoor District, Andhra Pradesh. This style is characterized by free-hand drawing using the kalam (pen). Artists create intricate designs without using blocks, relying entirely on their skill to draw complex patterns and figures. The themes primarily depict Hindu mythology, temple motifs, and religious narratives from epics like Ramayana and Mahabharata. This style has strong connections to temple art and religious storytelling traditions.",
+      "source_type": "public_reference",
+      "source_name": "Indian Textiles and Crafts Repository",
+      "source_url": null,
+      "metadata": {
+        "topic": "styles",
+        "style": "Srikalahasti",
+        "region": "Srikalahasti, Chittoor District, Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK002"
+      }
+    },
+    {
+      "document_id": "DOC_KK_003",
+      "craft_id": "kalamkari",
+      "title": "Machilipatnam Kalamkari Style",
+      "content": "Machilipatnam Kalamkari, also known as Pedana Kalamkari, originates from Machilipatnam in Krishna District, Andhra Pradesh. Unlike Srikalahasti style, this technique uses carved wooden blocks for printing patterns on fabric, with hand-painted details added afterward. The designs often feature geometric patterns, floral motifs, and show Persian and Islamic influences due to historical trade connections. This style was historically used for export textiles and secular decorative purposes. This style reflects the historical trade connections and Persian influence in the coastal regions of Andhra Pradesh.",
+      "source_type": "public_reference",
+      "source_name": "Indian Textiles and Crafts Repository",
+      "source_url": null,
+      "metadata": {
+        "topic": "styles",
+        "style": "Machilipatnam",
+        "region": "Machilipatnam, Krishna District, Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK003"
+      }
+    },
+    {
+      "document_id": "DOC_KK_004",
+      "craft_id": "kalamkari",
+      "title": "Materials Used in Kalamkari",
+      "content": "Kalamkari uses natural materials exclusively. The primary fabric is cotton, though silk is also used for finer works. Natural mordants are essential for dye fixation: harda (myrobalan fruit) is used for treating the fabric, and alum helps fix colors. Natural dyes include indigo for blue, madder root for red, pomegranate rind for yellow, and ferrous sulphate for black. Cow milk and buffalo milk are used in the preparation process. Jaggery is used in certain dye preparations. The use of entirely natural materials reflects ancient sustainable practices and deep knowledge of plant-based chemistry.",
+      "source_type": "public_reference",
+      "source_name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK004"
+      }
+    },
+    {
+      "document_id": "DOC_KK_005",
+      "craft_id": "kalamkari",
+      "title": "Tools for Kalamkari",
+      "content": "The primary tool for Srikalahasti Kalamkari is the kalam, a pen-like implement made from bamboo or date palm stick with a pointed end. A piece of felt or wool is attached near the tip to hold the dye, acting as a reservoir. For Machilipatnam Kalamkari, carved wooden blocks are used for printing patterns. Large vessels are needed for preparing and holding dyes. Wooden planks or tables are used for spreading and working on the fabric during the drawing and dyeing process. The kalam tool is specific to this craft and requires skill to use effectively, with the felt tip controlling dye flow.",
+      "source_type": "public_reference",
+      "source_name": "Indian Textiles and Crafts Repository",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK005"
+      }
+    },
+    {
+      "document_id": "DOC_KK_006",
+      "craft_id": "kalamkari",
+      "title": "Natural Dyes in Kalamkari",
+      "content": "Kalamkari is renowned for its use of natural dyes derived from plants and minerals. Indigo (Indigofera tinctoria) produces blue shades through a fermentation process. Madder root (Rubia cordifolia) yields red colors. Pomegranate rind creates yellow tones. Turmeric can also be used for yellow. Black color is obtained from a mixture of iron filings and jaggery or ferrous sulphate. Each dye requires specific mordants and processes to fix properly to the fabric. The knowledge of preparing these dyes and achieving color fastness represents generations of accumulated expertise. The natural dye knowledge represents ancient understanding of plant chemistry and sustainable practices.",
+      "source_type": "public_reference",
+      "source_name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "source_url": null,
+      "metadata": {
+        "topic": "natural_dyes",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK006"
+      }
+    },
+    {
+      "document_id": "DOC_KK_007",
+      "craft_id": "kalamkari",
+      "title": "Kalamkari Process",
+      "content": "The traditional Kalamkari process involves 17 to 23 steps, though the exact number varies by style and complexity. The main stages include: fabric preparation and washing, treating with myrobalan (harda) and milk, sketching the design, applying mordants, dyeing in stages (each color requires separate processing), washing between stages, and final finishing. The process can take several weeks for complex pieces. Each washing and dyeing stage must be carefully timed and controlled to achieve the desired colors and prevent bleeding. The multi-step process reflects the complexity and time investment required for authentic Kalamkari work.",
+      "source_type": "public_reference",
+      "source_name": "Indian Textiles and Crafts Repository",
+      "source_url": null,
+      "metadata": {
+        "topic": "process",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK007"
+      }
+    },
+    {
+      "document_id": "DOC_KK_008",
+      "craft_id": "kalamkari",
+      "title": "Fabric Preparation in Kalamkari",
+      "content": "Proper fabric preparation is crucial for successful Kalamkari work. The cotton fabric must first be thoroughly washed to remove any sizing or impurities. It is then treated with a mixture of harda (myrobalan fruit) and water, which acts as a mordant base. After drying, the fabric is treated with a mixture of cow milk or buffalo milk and myrobalan, which helps the dyes penetrate and fix to the fibers. This preparation process can take several days and must be done carefully to ensure even color absorption throughout the fabric. Insufficient washing or uneven mordant application can lead to patchy color absorption. The fabric preparation stage is as important as the painting itself - proper preparation ensures vibrant, lasting colors.",
+      "source_type": "public_reference",
+      "source_name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "source_url": null,
+      "metadata": {
+        "topic": "preparation",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK008"
+      }
+    },
+    {
+      "document_id": "DOC_KK_009",
+      "craft_id": "kalamkari",
+      "title": "Cultural Significance of Kalamkari",
+      "content": "Kalamkari holds deep cultural significance in India, particularly in Andhra Pradesh. Historically, Kalamkari textiles were used as temple hangings (pattas) depicting scenes from Hindu epics. The craft was patronized by temples and royal courts. Kalamkari artists were traditionally called 'Chitrakars' and the profession was passed down through families. During the Mughal period and through trade with Persia, the craft evolved to include new motifs and patterns. Kalamkari textiles were also exported to Southeast Asia, particularly to Thailand and Indonesia, where they influenced local textile traditions. Kalamkari represents the intersection of art, religion, trade, and cultural identity in South Indian history. It was a means of visual storytelling before widespread literacy.",
+      "source_type": "public_reference",
+      "source_name": "Indian Textiles and Crafts Repository",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK009"
+      }
+    },
+    {
+      "document_id": "DOC_KK_010",
+      "craft_id": "kalamkari",
+      "title": "Kalamkari Geographical Indication",
+      "content": "Kalamkari from Srikalahasti and Machilipatnam regions has been granted Geographical Indication (GI) status, recognizing the unique characteristics and traditional knowledge associated with these specific regions. This protection helps preserve authentic Kalamkari practices and prevents unauthorized commercial use of the name. The GI status acknowledges the distinctive qualities that result from the natural factors, traditional knowledge, and human skills specific to these geographical areas. GI status provides legal protection and helps preserve traditional craft knowledge while supporting artisan livelihoods.",
+      "source_type": "public_reference",
+      "source_name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "source_url": null,
+      "metadata": {
+        "topic": "reference",
+        "region": "Andhra Pradesh",
+        "language": "English",
+        "knowledge_id": "KK010"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 10,
+    "craft": "kalamkari",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-05",
+    "notes": "These documents are formatted for chunking, embedding, and vector retrieval"
+  }
+}

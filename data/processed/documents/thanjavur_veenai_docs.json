@@ -1,0 +1,968 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_001",
+      "craft_id": "thanjavur_veenai",
+      "title": "Thanjavur Veenai — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft 8 in the KalaSetu sequence**  \n**Category:** Musical Instrument  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_002",
+      "craft_id": "thanjavur_veenai",
+      "title": "Evidence labels",
+      "content": "- **[A] Official/primary:** GI Registry, Government of India/Tamil Nadu, official institutional records.\n- **[B] Institutional research:** NID/D'Source/Asia InCH.\n- **[LIMITATION]** Evidence insufficient for a hard claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_003",
+      "craft_id": "thanjavur_veenai",
+      "title": "1. GI Identity",
+      "content": "- GI: **Thanjavur Veenai**\n- Application: **209**\n- Status: **Registered**\n- Applicant: **The Thanjavur Musical Instruments Workers Co-operative Cottage Industrial Society Limited**\n- Applicant registration: **T1270, established 1952**\n- Filing: **23-07-2010**\n- Class: **15**\n- Goods: **Handicraft**\n- Geographical area: **Tamil Nadu**\n- Certificate: **188**\n- Certificate date: **30-03-2013**\n- Valid through: **22-07-2030** [S1]\n\nThe current IP India record displays **21 registered authorized-user entries**, including 20 individual users and Tamil Nadu Handicraft Development Corporation (Poompuhar). [S1]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_004",
+      "craft_id": "thanjavur_veenai",
+      "title": "2. Location",
+      "content": "The craft is centred on **Thanjavur town and surrounding areas** in Tamil Nadu. Government GI documentation says production is mainly carried out by local artisans domiciled in and around Thanjavur. [S1,S3]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_005",
+      "craft_id": "thanjavur_veenai",
+      "title": "3. Historical Development",
+      "content": "The Government of Tamil Nadu states that **Raghunathanayakar** developed the Thanjavur form by extending the tail/fingerboard and increasing the fret arrangement to 24. The resulting form was called **Raghunathamelam** and is now widely called Thanjavur Veena. [S4]\n\n**Historical distinction:** The general Veena tradition is much older. Raghunathanayakar should be associated with the specific Thanjavur form, not the invention of the Veena as a whole.\n\nGovernment sources also describe Thanjavur Veenai as the **first musical instrument in India to receive a GI tag**. [S2,S12]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_006",
+      "craft_id": "thanjavur_veenai",
+      "title": "4. Core Construction",
+      "content": "Government GI documentation describes a roughly **four-foot-long** instrument with:\n- large round body/resonator,\n- thick wide neck,\n- decorative yāli/dragon head,\n- smaller resonator,\n- **24 fixed brass frets**,\n- **7 strings**,\n- 4 playing strings,\n- 3 drone/thalam strings,\n- no sympathetic strings in the GI description. [S3,S11]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_007",
+      "craft_id": "thanjavur_veenai",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Jackfruit wood (Pala maram) | Primary structural material; selected mature wood is seasoned/matured before carving. | Traditional / defining | S2,S5,S6,S9 |\n| Beeswax | Base/binder for fixing the 24 frets; also used for fitting pegs/knobs in NID documentation. | Traditional | S2,S5,S8 |\n| Charcoal powder | Mixed with wax for the fret-setting compound. | Traditional | S2,S5,S8 |\n| Brass | 24 frets; part of the string/fixture hardware. | Traditional | S3,S8 |\n| Brass strings | Two of the four principal playing strings in NID documentation. | Traditional | S8 |\n| Steel strings | Two principal playing strings plus documented string variants. | Traditional | S7,S8 |\n| Rosewood | Pegs and knobs (Birugai/Kauji) in NID documentation. | Traditional/current | S5,S7,S8 |\n| Tamarind-seed paste / local adhesive | Documented in NID material for joining instrument parts in the broader Thanjavur musical-instrument craft context. | Traditional | S5 |\n| Wood husk / sawdust | Mixed with adhesive/powder to fill cracks or gaps. | Repair/finishing | S6,S7 |\n| Yellow colour powder + adhesive | Used in NID crack-filling/covering mixture. | Finishing | S6,S7 |\n| Lac colours / gum benzoin mixture | Decorative inlay and coloured embellishment. | Traditional/current | S5,S7 |\n| Varnish | Final surface finish in NID string-attachment documentation. | Finishing | S8 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_008",
+      "craft_id": "thanjavur_veenai",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Kolavu uli (round chisel) | Cuts the pot-like resonator shape. | Carving | S5 |\n| Chisels | Rough and detailed carving, motifs and yāli/head decoration. | Carving | S5,S6,S7 |\n| Hammers | Used with chisels during carving. | Carving | S2,S7 |\n| L-shaped scale | Marks dimensions and motifs. | Measurement | S7 |\n| Stencil/template | Transfers the measured Veena outline/design. | Layout | S6 |\n| Scraper | Smooths carved wood before sanding. | Surface finishing | S6 |\n| Sandpaper | Smooths wood and filled crack areas. | Surface finishing | S6,S7 |\n| Files | Fine surface shaping/smoothing. | Surface finishing | S7 |\n| Buffing machine | Smoothens the wooden surface. | Modern workshop tool | S7 |\n| Manual drilling tool | Creates required holes/openings. | Assembly | S7 |\n| Scissors/cloth | Gold-leaf tools are not applicable; for Veena NID documentation, cloth is used in surface handling/finishing where required. | Finishing | S7 |\n| String rings/metal clasps | Secure strings at the resonator end. | Stringing | S5,S8 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_009",
+      "craft_id": "thanjavur_veenai",
+      "title": "7. Preparation",
+      "content": "1. Select mature jackfruit wood.\n2. Season/mature the wood.\n3. Mark the Veena outline and measurements.\n4. Rough-carve body, resonator, neck and peg box.\n5. Hollow the resonator and fit its cover.\n6. Carve yāli and decorative motifs.\n7. Repair/fill cracks if needed.\n8. Prepare bridge and fret bed.\n9. Set 24 brass frets.\n10. Fit pegs and knobs.\n11. Attach seven strings.\n12. Finish, tune and test.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_010",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - ### Step 1: Select and season the wood",
+      "content": "**Explanation:** Jackfruit wood is the defining structural material. NID documents market-procured Pala Maram being seasoned/matured before carving. Moist wood is easier to carve; very dry wood becomes harder to work. [VERIFIED]  \n**Materials:** Mature jackfruit wood  \n**Tools:** Woodworking tools  \n**Technique:** Material selection and seasoning  \n**Approximate time:** Seasoning duration not specified in the reviewed sources  \n**Important conditions:** Wood must be suitable for carving and acoustic construction.  \n**Common problems:** Defects, cracks or unsuitable grain can compromise the instrument.  \n**Craftsperson skill:** Experienced wood selection and grain reading.  \n**Source:** S6,S9",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_011",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 2: Mark the Veena outline",
+      "content": "**Explanation:** The basic Veena shape is marked using measurements and a stencil/template before carving. [VERIFIED]  \n**Materials:** Seasoned jackfruit wood  \n**Tools:** L-shaped scale; stencil  \n**Technique:** Layout and measurement  \n**Approximate time:** Not specified  \n**Important conditions:** Dimensions must be consistent with the intended instrument form.  \n**Common problems:** Incorrect layout changes geometry and can affect playability.  \n**Craftsperson skill:** Precision measurement.  \n**Source:** S6,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_012",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 3: Rough-carve the body",
+      "content": "**Explanation:** The traditional instrument is carved from a single block of wood in the Ekantham/single-piece construction described by government and NID sources. NID notes that if wood breaks, parts may instead be carved separately and joined. [VERIFIED WITH VARIANT]  \n**Materials:** Jackfruit wood  \n**Tools:** Chisels; hammer  \n**Technique:** Rough carving  \n**Approximate time:** Several days; NID gives 3–4 days for a complete carving-focused process, while another D'Source page gives 20 days for the broader instrument-making process  \n**Important conditions:** Leave sufficient wood around critical structural areas until geometry is secure.  \n**Common problems:** Over-carving or following faulty grain can cause cracks/breakage.  \n**Craftsperson skill:** Three-dimensional carving judgement.  \n**Source:** S2,S5,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_013",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 4: Carve the kudam/resonator",
+      "content": "**Explanation:** The large round body is shaped and hollowed to form the main resonator. NID documents use of a round chisel/kolavu uli and scooping of the interior. [VERIFIED]  \n**Materials:** Jackfruit wood  \n**Tools:** Kolavu uli; chisels; hammer  \n**Technique:** Resonator carving  \n**Approximate time:** Not specified  \n**Important conditions:** Wall thickness and shape must remain structurally sound and acoustically functional.  \n**Common problems:** Too-thin walls can weaken the body; uneven hollowing can affect response.  \n**Craftsperson skill:** Acoustic/structural carving skill.  \n**Source:** S5,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_014",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 5: Form the dandi and peg box",
+      "content": "**Explanation:** The long tapering neck/fingerboard area and peg box are carved as part of the instrument body; the head terminates in a decorative yāli/dragon form. [VERIFIED]  \n**Materials:** Jackfruit wood  \n**Tools:** Chisels; files  \n**Technique:** Neck and head carving  \n**Approximate time:** Not specified  \n**Important conditions:** Neck geometry must remain straight and stable.  \n**Common problems:** Warp or asymmetry can affect string alignment.  \n**Craftsperson skill:** Fine carving and alignment.  \n**Source:** S2,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_015",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 6: Create and close the resonator opening",
+      "content": "**Explanation:** After hollowing, the resonator is covered by a circular wooden plate/sheet. [VERIFIED]  \n**Materials:** Wooden cover/plate  \n**Tools:** Hand tools; adhesive  \n**Technique:** Resonator closure  \n**Approximate time:** Not specified  \n**Important conditions:** Cover must fit securely and preserve the intended resonating cavity.  \n**Common problems:** Poor fit or gaps can affect structural integrity and sound.  \n**Craftsperson skill:** Fitting and sealing skill.  \n**Source:** S5,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_016",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 7: Carve decorative motifs",
+      "content": "**Explanation:** Goddesses, flowers, birds and yāli forms are carved on the body/head or cover plate. Historical sources also mention ivory/deer-horn inlay, while modern NID documentation notes acrylic sheet/lac-colour inlay. [VERIFIED WITH HISTORICAL CHANGE]  \n**Materials:** Jackfruit wood; modern acrylic/inlay material  \n**Tools:** Chisels; carving tools  \n**Technique:** Decorative carving/inlay  \n**Approximate time:** Not specified  \n**Important conditions:** Decoration must not compromise structural areas.  \n**Common problems:** Over-deep carving can weaken thin sections.  \n**Craftsperson skill:** Motif carving skill.  \n**Source:** S6,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_017",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 8: Repair cracks/gaps if necessary",
+      "content": "**Explanation:** NID documents a mixture of wood husk, POP powder, yellow colour powder and adhesive to fill cracks, followed by sanding and a thin covering coat. [VERIFIED AS DOCUMENTED WORKSHOP PRACTICE]  \n**Materials:** Wood husk/sawdust; POP; yellow powder; adhesive  \n**Tools:** Scraper; sandpaper  \n**Technique:** Filling and surface correction  \n**Approximate time:** Drying time not specified  \n**Important conditions:** Filler must dry before sanding.  \n**Common problems:** Visible patches or loose filler remain if poorly bonded.  \n**Craftsperson skill:** Surface correction judgement.  \n**Source:** S6,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_018",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 9: Prepare the bridge",
+      "content": "**Explanation:** The bridge (mettu) is a functional component carrying strings over the body. The reviewed sources identify it as part of the instrument but the exact workshop dimensions were not available in the public process text. [PARTLY VERIFIED]  \n**Materials:** Wood / bridge material  \n**Tools:** Fine woodworking tools  \n**Technique:** Bridge making  \n**Approximate time:** Not specified  \n**Important conditions:** Bridge geometry and contact surface are critical to string height and tone.  \n**Common problems:** Incorrect bridge height can affect playability.  \n**Craftsperson skill:** Instrument setup expertise.  \n**Source:** S3,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_019",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 10: Prepare fret-setting compound",
+      "content": "**Explanation:** A wax compound is made from beeswax and charcoal powder; NID gives a more detailed variant including candle wax and benzoin resin. It is rolled into a strip and placed on the fingerboard. [VERIFIED WITH RECIPE VARIATION]  \n**Materials:** Beeswax; charcoal; sometimes candle wax and benzoin resin  \n**Tools:** Heating/mixing tools  \n**Technique:** Fret-bed preparation  \n**Approximate time:** Not specified  \n**Important conditions:** Compound must be firm enough to hold frets but workable during fitting.  \n**Common problems:** Wrong consistency causes loose or difficult-to-adjust frets.  \n**Craftsperson skill:** Material consistency judgement.  \n**Source:** S2,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_020",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 11: Set 24 brass frets",
+      "content": "**Explanation:** The Thanjavur Veena has 24 fixed brass frets embedded into the wax/charcoal bed. [VERIFIED]  \n**Materials:** Brass frets; wax/charcoal compound  \n**Tools:** Fine hand tools  \n**Technique:** Fret setting  \n**Approximate time:** Not specified  \n**Important conditions:** Fret placement must follow the intended pitch layout.  \n**Common problems:** Misplacement changes intonation.  \n**Craftsperson skill:** Instrument-specific fret placement skill.  \n**Source:** S3,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_021",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 12: Fit pegs and knobs",
+      "content": "**Explanation:** Four main-string pegs and three side knobs are fitted; NID identifies these as Birugai and Kauji. Rosewood is documented for these parts and beeswax for fitting. [VERIFIED]  \n**Materials:** Rosewood; beeswax  \n**Tools:** Drilling/fitting tools  \n**Technique:** Tuning hardware  \n**Approximate time:** Not specified  \n**Important conditions:** Pegs must rotate smoothly while holding tension.  \n**Common problems:** Loose pegs slip; overly tight pegs become difficult to tune.  \n**Craftsperson skill:** Fine fitting skill.  \n**Source:** S7,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_022",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 13: Attach strings",
+      "content": "**Explanation:** Seven metal strings are attached: four playing strings and three drone/thalam strings. NID documents two brass and two steel among the four main strings, with three additional strings alongside the neck. [VERIFIED]  \n**Materials:** Brass and steel strings; metal rings/clasp  \n**Tools:** Stringing tools  \n**Technique:** String attachment  \n**Approximate time:** Not specified  \n**Important conditions:** Correct tension and alignment are essential.  \n**Common problems:** Incorrect tension or seating causes tuning instability.  \n**Craftsperson skill:** Instrument-stringing skill.  \n**Source:** S3,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_023",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 14: Finish and decorate",
+      "content": "**Explanation:** Lac colours/inlays and other surface embellishment are applied; varnish is documented as a final finish in NID material. [VERIFIED]  \n**Materials:** Lac colours; acrylic/inlay; varnish  \n**Tools:** Brushes; finishing tools  \n**Technique:** Decorative finishing  \n**Approximate time:** Not specified  \n**Important conditions:** Finish should protect without compromising acoustic components.  \n**Common problems:** Excess finish or uneven coating affects appearance and maintenance.  \n**Craftsperson skill:** Decorative finishing skill.  \n**Source:** S5,S6,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_024",
+      "craft_id": "thanjavur_veenai",
+      "title": "8. StepbyStep Manufacturing - Step 15: Acoustic testing and final setup",
+      "content": "**Explanation:** Completed Veenas are tested by musicians/artisans before sale; tuning and performance are checked. [VERIFIED]  \n**Materials:** Finished instrument  \n**Tools:** Tuning/performance setup  \n**Technique:** Testing/QC  \n**Approximate time:** Testing duration not specified  \n**Important conditions:** Instrument must hold tuning and produce the intended tonal response.  \n**Common problems:** Buzzing, poor intonation, weak response or unstable tuning require correction.  \n**Craftsperson skill:** Musician + maker collaboration.  \n**Source:** S5,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_025",
+      "craft_id": "thanjavur_veenai",
+      "title": "9. Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Ekantham / single-block carving | Traditional Thanjavur construction carves the instrument from one block of jackfruit wood. | S2,S5,S6 |\n| Hollow resonator carving | The kudam/tumba is scooped from the wood to create the principal resonating cavity. | S5,S6 |\n| 24-fret wax bedding | Brass frets are fixed in a beeswax/charcoal compound on the fingerboard. | S3,S8 |\n| Yāli/dragon carving | The head terminates in a carved yāli/dragon motif characteristic of the Thanjavur form. | S2,S6 |\n| Lac/inlay decoration | Lac colours and inlay are used for decorative accents; modern acrylic can replace older ivory/deer-horn practices. | S6,S7 |\n| Craft-musician testing | Finished instruments are tested by musicians/artisans before sale rather than relying solely on visual inspection. | S5,S8 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_026",
+      "craft_id": "thanjavur_veenai",
+      "title": "10. Construction Variants",
+      "content": "The **Ekantham/single-block** construction is a defining traditional method. However, NID documentation explicitly notes that when the wood breaks during carving, parts may be carved separately and joined. This should not be treated as evidence that every Thanjavur Veena is always one uninterrupted piece of wood. [S6]\n\nOther Veena construction traditions can also involve separate components. The RAG system should therefore store **“single-block traditional construction”** rather than an absolute “always single block” rule.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_027",
+      "craft_id": "thanjavur_veenai",
+      "title": "11. Common Mistakes",
+      "content": "No official standardized defect catalogue was located. Evidence-supported production risks include:\n- Poor wood selection or seasoning → cracking/warping.\n- Over-carving → structural failure.\n- Uneven resonator hollowing → altered structural/acoustic behaviour.\n- Incorrect neck/string alignment → playability problems.\n- Incorrect bridge geometry → poor string height/tone.\n- Incorrect fret placement → intonation errors.\n- Poor peg fitting → tuning instability.\n- Excessive/poor surface filling → visible patches.\n- Incorrect string tension → unstable tuning or damage.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_028",
+      "craft_id": "thanjavur_veenai",
+      "title": "12. Cultural Significance",
+      "content": "Thanjavur Veena is associated with Carnatic music, Thanjavur's historical court/temple culture and the Saraswati tradition. The craft combines:\n- acoustic woodworking,\n- sculpture/carving,\n- metalwork,\n- decorative inlay,\n- instrument setup,\n- musician-led quality testing.\n\nThe finished instrument is therefore not simply a wooden sculpture; its **sound production and playability are part of the craft knowledge**.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_029",
+      "craft_id": "thanjavur_veenai",
+      "title": "13. Traditional & Modern Uses",
+      "content": "- Carnatic classical performance\n- Music education\n- Temple and auspicious cultural contexts\n- Professional musician instruments\n- Heritage/display instruments\n- Collector/enthusiast instruments",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_030",
+      "craft_id": "thanjavur_veenai",
+      "title": "14. Artisan Knowledge",
+      "content": "The current IP India record lists these authorized users among 21 registered entries:\n- G. Thangarasu\n- S. Dhamotaran\n- R. Vengatesan\n- K. Reguraman\n- P. Rajasekaran\n- K. Swaminathan\n- T. Saminathan\n- G. Selvaraj\n- T. Rajendran\n- V. Chinnappa\n- N. Theivasigamani\n- M. Narayanan\n- R. Krishanmoorthy\n- N. Sankar\n- P. Sinivasan\n- N. Tamilmani\n- N. Kannan\n- S. Dhanapal\n- M. Chandrasekaran\n- S. Swaminathan\n- Tamil Nadu Handicraft Development Corporation (Poompuhar). [S1]\n\n**Important:** This is a GI authorized-user list, not a current 2026 artisan census.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_031",
+      "craft_id": "thanjavur_veenai",
+      "title": "15. Current Status",
+      "content": "- GI registered through **22 July 2030**. [S1]\n- 21 authorized-user entries visible in the public GI record. [S1]\n- Government craft page continues to document the craft. [S2]\n- No reliable official 2026 workforce count found.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_032",
+      "craft_id": "thanjavur_veenai",
+      "title": "16. Media Research",
+      "content": "### Official/institutional\n- Development Commissioner (Handicrafts) — Thanjavur Veenai.\n- D'Source/NID — Veena Making.\n- D'Source/NID — Saraswathi Veena Making, including carving and string attachment.\n- Wikimedia Commons — verify individual image licenses.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_033",
+      "craft_id": "thanjavur_veenai",
+      "title": "17. References",
+      "content": "- **[S1] Quality A — GI Registry — Thanjavur Veenai, Application 209** — Intellectual Property India, Government of India — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/209\n- **[S2] Quality A — Thanjavur Veenai** — Development Commissioner (Handicrafts), Ministry of Textiles, Government of India — https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Music_Instruments/Thanjavur_Veenai/ThanjavurVeenaiWebPage.html\n- **[S3] Quality A — GI Compendium — Thanjavur Veenai** — Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/cmsUpload/20170506115215GI_BOOK_FINAL_ilovepdf_compressed.PDF\n- **[S4] Quality A — Thanjavur District Heritage — Thanjavur Veena** — Government of Tamil Nadu — https://thanjavur.nic.in/heritage/\n- **[S5] Quality A — Thanjavur Veena Making — Making Process** — D'Source / National Institute of Design — https://www.dsource.in/resource/veena-making/making-process\n- **[S6] Quality A — Saraswathi Veena Making — Veena Carving** — D'Source / National Institute of Design — https://www.dsource.in/resource/saraswathi-veena-making/making-process/veena-carving\n- **[S7] Quality A — Saraswathi Veena Making — Tools and Raw Materials** — D'Source / National Institute of Design — https://www.dsource.in/resource/saraswathi-veena-making/tools-and-raw-materials\n- **[S8] Quality A — Saraswathi Veena Making — String Attachment** — D'Source / National Institute of Design — https://www.dsource.in/resource/saraswathi-veena-making/making-process/string-attachment\n- **[S9] Quality A — Thanjavur Veena GI application / uniqueness** — Press Information Bureau, Government of India — https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=92288\n- **[S10] Quality A — Art & Craft — Thanjavur** — Th",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_034",
+      "craft_id": "thanjavur_veenai",
+      "title": "17. References (Part 2)",
+      "content": "anjavur City Corporation — https://thanjavurcorporation.org/tourism/art-craft/\n- **[S11] Quality A — Thanjavur Veenai / Tanjor Veena of Tamil Nadu** — Asia InCH — Encyclopedia of Intangible Cultural Heritage — https://asiainch.org/craft/veena-string-instrument-of-thanjavur-tamil-nadu/\n- **[S12] Quality A — Thanjavur Veena Making — Heritage Walk** — Thanjavur Tourism Promotion Council — https://thanjavurtourism.org/heritage-walk/",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_035",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - ### GI identity: What is the GI status of Thanjavur Veenai?",
+      "content": "**Answer:** Registered GI Application 209, Class 15, Certificate 188 dated 30-03-2013, valid through 22-07-2030.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_036",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - GI applicant: Who is the GI applicant?",
+      "content": "**Answer:** The Thanjavur Musical Instruments Workers Co-operative Cottage Industrial Society Limited, Reg. No. T1270, established 1952.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_037",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Geography: What geographical area is in the GI record?",
+      "content": "**Answer:** Tamil Nadu. Production is mainly by artisans domiciled in and around Thanjavur town.\n**Source:** S1,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_038",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - First musical instrument: Was it India's first musical instrument with a GI?",
+      "content": "**Answer:** Government handicrafts and Thanjavur tourism sources describe Thanjavur Veenai as the first Indian musical instrument to receive GI registration.\n**Source:** S2,S12",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_039",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - History: Who is associated with the modern Thanjavur Veena form?",
+      "content": "**Answer:** Tamil Nadu district history credits Raghunathanayakar with extending the tail/fingerboard and increasing the fret arrangement to 24, producing the form now widely called Thanjavur Veena/Raghunathamelam.\n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_040",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Other name: What is another historical name?",
+      "content": "**Answer:** Raghunathamelam is associated with the upgraded form described by the Thanjavur District Government.\n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_041",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Main wood: What wood is used?",
+      "content": "**Answer:** Jackfruit wood (Pala Maram), particularly mature wood selected for carving and acoustic construction.\n**Source:** S2,S5,S6,S9",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_042",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Construction: Is it always one piece?",
+      "content": "**Answer:** The traditional Ekantham form is carved from a single block. NID notes that if the wood breaks during carving, parts may be carved separately and joined; other Veena forms may also be assembled. Do not encode 'every Thanjavur Veena is always one block' as an absolute rule.\n**Source:** S5,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_043",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Dimensions: How long is the instrument?",
+      "content": "**Answer:** Government GI documentation describes approximately four feet in length.\n**Source:** S3,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_044",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Strings: How many strings?",
+      "content": "**Answer:** Seven: four playing strings and three drone/thalam strings; no sympathetic strings are documented in the GI compendium.\n**Source:** S3,S11",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_045",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Resonators: What resonators are present?",
+      "content": "**Answer:** A large main resonator/kudam or tumba and a smaller non-functional secondary resonator under/near the neck are described in NID documentation.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 45
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_046",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Tuning: How are strings tuned?",
+      "content": "**Answer:** Four main strings attach to four pegs in the peg box; three drone strings attach to side knobs. Metal rings/clasps assist string attachment.\n**Source:** S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 46
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_047",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Testing: How is quality checked?",
+      "content": "**Answer:** Finished instruments are tested/performed by musicians/artisans before sale, including tuning and performance response.\n**Source:** S5,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 47
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_048",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Production time: How long does making take?",
+      "content": "**Answer:** Sources vary: one D'Source page says a minimum of 20 days for the full product, while a detailed carving page gives 3–4 days for the carving-focused sequence. These are not contradictory if treated as different scopes/stages; do not use either as a universal total.\n**Source:** S5,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 48
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_049",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Current status: Is the GI currently valid?",
+      "content": "**Answer:** Yes. IP India shows Registered and valid through 22-07-2030, with renewal documents visible from 2019 and 2022.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 49
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_050",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Authorized users: How many authorized users are listed?",
+      "content": "**Answer:** 21 entries are visible in the current IP India record, including 20 individual users and Tamil Nadu Handicraft Development Corporation (Poompuhar).\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 50
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_051",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Sustainability: Is it fully eco-friendly?",
+      "content": "**Answer:** Do not make an absolute claim. The instrument uses natural wood but also metals, synthetic adhesives/finishes and sometimes modern acrylic inlay.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 51
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_052",
+      "craft_id": "thanjavur_veenai",
+      "title": "18. RAG Knowledge Summary - Knowledge transfer: What knowledge is most important to preserve?",
+      "content": "**Answer:** Wood selection/seasoning, grain-aware carving, resonator thickness and geometry, fret placement, bridge setup, wax-compound preparation, string tension, decorative carving and final musician-led acoustic testing.\n**Source:** S5,S6,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 52
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_VEENAI_053",
+      "craft_id": "thanjavur_veenai",
+      "title": "19. Research Limitations",
+      "content": "1. No reliable 2026 artisan/workforce census.\n2. Public process sources do not provide complete bridge dimensions or acoustic tolerances.\n3. Single-block construction is traditional, but NID documents separate-part repair/assembly when wood breaks.\n4. Production-time figures differ because sources describe different scopes: carving-focused work versus the full product process.\n5. No lifecycle assessment supports absolute sustainability claims.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Veena Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Veena",
+        "category": "Musical Instrument",
+        "language": "English",
+        "section_index": 53
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 53,
+    "craft": "thanjavur_veenai",
+    "craft_name": "Thanjavur Veena",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "thanjavur_veena.md",
+    "source_json": "thanjavur_veena.json",
+    "notes": "Generated from real craft research files"
+  }
+}

@@ -1,0 +1,5 @@
+-r requirements.txt
+# Offline vector-store smoke test (no learned model download).
+langchain-core>=0.3.72,<1
+langchain-community>=0.3.27,<0.4
+faiss-cpu>=1.8,<2

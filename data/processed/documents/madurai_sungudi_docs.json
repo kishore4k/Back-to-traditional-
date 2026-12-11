@@ -1,0 +1,860 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_001",
+      "craft_id": "madurai_sungudi",
+      "title": "Madurai Sungudi — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft 10 in the KalaSetu sequence**  \n**Category:** Textile / Tie-and-Dye  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_002",
+      "craft_id": "madurai_sungudi",
+      "title": "Evidence labels",
+      "content": "- **[A] Official/primary:** GI Registry and Government of India handicrafts sources.\n- **[B] Institutional research:** NID/D'Source.\n- **[LIMITATION]** Evidence insufficient for a hard claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_003",
+      "craft_id": "madurai_sungudi",
+      "title": "1. GI Identity",
+      "content": "- GI: **Madurai Sungudi**\n- Application: **21**\n- IP India displayed status: **Registered**\n- Applicant: **Department of Handlooms and Textiles**\n- Filing: **24-01-2005**\n- Classes: **24 & 25**\n- Goods: **Handicraft**\n- Geographical area: **Tamil Nadu**\n- Certificate: **16**\n- Certificate date: **12-12-2005**\n- Public IP India page displays validity through **23-01-2025**\n- A **renewal notice dated 26-11-2024** is visible in the public record. [S1]\n\n### Current-status warning\nThe research date is **05-10-2026**. The public page still displays “Registered,” but its displayed validity date has passed. The visible renewal notice shows that renewal activity exists in the record, but the reviewed public page does not establish the current effective renewal period.\n\nTherefore the RAG answer must be:\n\n> **“The GI record displays Registered, but its public validity date ended 23-01-2025; current renewal/legal status requires direct verification.”**\n\nDo not silently convert this into “active GI.”",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_004",
+      "craft_id": "madurai_sungudi",
+      "title": "2. Geography",
+      "content": "Madurai Sungudi is associated with **Madurai, Tamil Nadu**; the GI geographical area is recorded as **Tamil Nadu**. [S1,S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_005",
+      "craft_id": "madurai_sungudi",
+      "title": "3. History",
+      "content": "Government handicraft documentation says the craft was introduced by the **Saurashtrian community**, skilled weavers and dyers who migrated from Gujarat to southern India. NID describes migration of weavers from Gujarat during the 16th century and says the migrants came to be known as **Patnulkarans**. [S2,S6]\n\nThese should be stored as institutional historical accounts rather than a complete archival genealogy.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_006",
+      "craft_id": "madurai_sungudi",
+      "title": "4. Core Identity",
+      "content": "Madurai Sungudi is a cotton textile characterized by **tie-and-dye resist work producing repeated small circular dots**, often combined with contrasting woven borders. [S2,S3,S4]\n\nNID explains that the name “Sungudi” is associated with a Sanskrit word meaning “round,” referring to the circular dotted pattern. [S6]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_007",
+      "craft_id": "madurai_sungudi",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Unbleached cotton fabric | Base textile for the documented tie-and-dye process. | Core | S2,S4,S5 |\n| Cotton yarn | GI compendium records 80s yarn for warp and 100s yarn for weft. | Documented GI-compendium specification | S3 |\n| Cotton tying thread | Tightly binds selected points so dye cannot reach the protected area. | Core | S4,S5 |\n| Natural dyes | Traditional/natural dyeing is documented; Government page gives indigo and madder as examples. | Traditional/verified source claim | S2,S5 |\n| Azo-free chemical dyes | Government craft page records modern dyeing adaptation using azo-free chemical dyes. | Modern documented option | S2 |\n| Soap / soap-nut powder | Prepares and washes fabric during dyeing; soap-nut powder is explicitly documented by NID. | Process material | S2,S4,S5 |\n| Water | Soaking, washing, dye bath and cooling. | Essential process material | S4 |\n| Colour-retaining agent | NID process states 200 ml is added after dye bath reaches 70–80°C, but does not identify its chemical composition. | Process-specific; composition unknown | S4 |\n\n\n### Important dye caveat\nTraditional/natural dyeing is documented, including **indigo and madder**, but the current Government craft page also documents **azo-free chemical dyes**. Therefore KalaSetu must not answer “Sungudi always uses natural dyes.” [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_008",
+      "craft_id": "madurai_sungudi",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Scale / measuring tape | Measures fabric and locates design points. | Layout | S5 |\n| Marker | Marks the points to be tied. | Layout | S5 |\n| Thread | Forms resist knots around selected points. | Resist formation | S5 |\n| Dyeing vat/tub | Holds dye bath. | Dyeing | S2,S5 |\n| Stove | Heats dye bath. | Dyeing | S5 |\n| Thermometer | Measures dye-bath temperature. | Process control | S5 |\n| Rubber gloves | Protect hands from heat and dye. | Safety | S5 |\n| Hands/fingernails | Craftsperson pinches/holds a point before winding thread tightly around it. | Manual tie technique | S4 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_009",
+      "craft_id": "madurai_sungudi",
+      "title": "7. Preparation",
+      "content": "1. Prepare cotton sari/fabric.\n2. Measure and mark design points.\n3. Pinch selected points.\n4. Tie tightly with thread.\n5. Inspect knots.\n6. Pre-soak.\n7. Wash/prepare.\n8. Prepare dye bath.\n9. Dye and heat.\n10. Cool and wash.\n11. Dry in shade.\n12. Untie knots.\n13. Inspect finished textile.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_010",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - ### Step 1: Prepare woven sari/fabric",
+      "content": "**Explanation:** The documented process begins with woven sari fabric being brought in for tie-and-dye. Government GI material identifies Madurai Sungudi as a cotton textile and records 80s/100s yarn for warp/weft. [VERIFIED]  \n**Materials:** Cotton sari/fabric  \n**Tools:** Scale; measuring tape  \n**Technique:** Fabric preparation  \n**Approximate time:** Not specified  \n**Important conditions:** The base must be suitable for even dye penetration.  \n**Common problems:** Uneven or damaged fabric can affect the final pattern.  \n**Craftsperson skill:** Selecting suitable fabric and judging fabric condition.  \n**Source:** S3,S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_011",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 2: Mark the design",
+      "content": "**Explanation:** The desired pattern is measured and marked on the sari. Points that will become resist dots are identified. [VERIFIED]  \n**Materials:** Fabric  \n**Tools:** Scale; measuring tape; marker  \n**Technique:** Design layout  \n**Approximate time:** Not specified  \n**Important conditions:** Spacing and placement determine the visual rhythm of the dot pattern.  \n**Common problems:** Irregular spacing or misplaced points produce uneven motifs.  \n**Craftsperson skill:** Accurate measurement and visual planning.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_012",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 3: Pinch selected points",
+      "content": "**Explanation:** The artisan holds each marked point using the fingernails/fingers before tying. [VERIFIED]  \n**Materials:** Fabric  \n**Tools:** Hands/fingernails  \n**Technique:** Point selection  \n**Approximate time:** Not specified  \n**Important conditions:** The amount of fabric gathered affects dot size and shape.  \n**Common problems:** Inconsistent pinching creates inconsistent dots.  \n**Craftsperson skill:** Fine tactile control.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_013",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 4: Tie tightly",
+      "content": "**Explanation:** Thread is wound around the gathered point tightly enough to prevent dye from entering. NID estimates the tying stage at about 8–10 days for one sari. [VERIFIED DOCUMENTED TIME]  \n**Materials:** Cotton tying thread  \n**Tools:** Hands  \n**Technique:** Tie-resist formation  \n**Approximate time:** ~8–10 days per sari (NID documentation)  \n**Important conditions:** The knot must resist dye penetration without damaging the fabric.  \n**Common problems:** Loose ties allow colour bleeding; overly aggressive tying can distort fabric.  \n**Craftsperson skill:** Consistent knot tension.  \n**Source:** S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_014",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 5: Inspect tied sari",
+      "content": "**Explanation:** The completed knots are checked for damage before dyeing. [VERIFIED]  \n**Materials:** Tied sari  \n**Tools:** Visual inspection  \n**Technique:** Quality control  \n**Approximate time:** Not specified  \n**Important conditions:** Every resist point must remain secure.  \n**Common problems:** Damaged/loose knots can produce unintended coloured spots.  \n**Craftsperson skill:** Pattern and knot inspection.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_015",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 6: Pre-soak",
+      "content": "**Explanation:** The tied sari is soaked in water for about 10 minutes so dye can spread evenly. [VERIFIED]  \n**Materials:** Water; tied sari  \n**Tools:** Tub/vessel  \n**Technique:** Pre-wetting  \n**Approximate time:** ~10 minutes  \n**Important conditions:** Fabric must become evenly wet before dyeing.  \n**Common problems:** Dry patches can lead to uneven colour uptake.  \n**Craftsperson skill:** Judging wetness and fabric handling.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_016",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 7: Wash/prepare",
+      "content": "**Explanation:** NID describes washing with soap-nut powder to remove stains; warm water may be used when additional absorption is needed. [VERIFIED]  \n**Materials:** Soap-nut powder; water  \n**Tools:** Washing vessel  \n**Technique:** Cleaning/preparation  \n**Approximate time:** Not fixed  \n**Important conditions:** Avoid damaging tied points.  \n**Common problems:** Residual dirt can cause patchy dyeing.  \n**Craftsperson skill:** Preparation and cleaning.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_017",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 8: Prepare dye bath",
+      "content": "**Explanation:** The required quantity of colour is measured according to the number of saris and added to the dyeing tub. Government sources identify natural dyes such as indigo/madder and also modern azo-free chemical dyes. [VERIFIED]  \n**Materials:** Natural or documented modern dye; water  \n**Tools:** Dye vat; measuring tools  \n**Technique:** Dye preparation  \n**Approximate time:** Not fixed  \n**Important conditions:** The dye choice changes the colour outcome; do not assume all Sungudi uses natural dyes today.  \n**Common problems:** Incorrect concentration can change shade uniformity.  \n**Craftsperson skill:** Colour judgement and recipe control.  \n**Source:** S2,S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_018",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 9: First dyeing/rinsing",
+      "content": "**Explanation:** The sari is rinsed by hand several times and placed in the dye bath. [VERIFIED]  \n**Materials:** Dye bath; sari  \n**Tools:** Hands; dyeing vessel  \n**Technique:** Immersion dyeing  \n**Approximate time:** Not specified  \n**Important conditions:** Fabric should contact dye evenly.  \n**Common problems:** Uneven movement can produce shade variations.  \n**Craftsperson skill:** Controlled handling.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_019",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 10: Heat dye bath",
+      "content": "**Explanation:** NID documents heating the coloured water for about 30 minutes; when it reaches about 70–80°C, 200 ml of a colour-retaining agent is added and heating continues for another 15 minutes. [VERIFIED DOCUMENTED PROCESS]  \n**Materials:** Dye bath; colour-retaining agent  \n**Tools:** Stove; thermometer  \n**Technique:** Heated dyeing/fixation  \n**Approximate time:** ~30 min + ~15 min after agent addition  \n**Important conditions:** The 70–80°C figure belongs to the NID-documented process; it should not be treated as a universal recipe for every modern workshop.  \n**Common problems:** Over/under-heating can alter colour uptake.  \n**Craftsperson skill:** Temperature and timing judgement.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_020",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 11: Cool and wash",
+      "content": "**Explanation:** After cooling, the sari is washed with soap-nut water, then in cold water. [VERIFIED]  \n**Materials:** Water; soap-nut water  \n**Tools:** Washing vessel  \n**Technique:** Rinsing  \n**Approximate time:** Not specified  \n**Important conditions:** Remove loose dye without disturbing resist knots.  \n**Common problems:** Aggressive handling may loosen knots or affect the pattern.  \n**Craftsperson skill:** Gentle washing.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_021",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 12: Shade dry",
+      "content": "**Explanation:** The sari is dried in shade. [VERIFIED]  \n**Materials:** Washed sari  \n**Tools:** Drying area  \n**Technique:** Drying  \n**Approximate time:** Not specified  \n**Important conditions:** Avoid uncontrolled drying conditions when the documented method calls for shade drying.  \n**Common problems:** Incomplete drying delays knot removal and finishing.  \n**Craftsperson skill:** Assessing dryness.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_022",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 13: Untie knots",
+      "content": "**Explanation:** Once fully dry, the knots are removed to reveal the undyed/resist dots and the final Sungudi pattern. [VERIFIED]  \n**Materials:** Dry dyed sari  \n**Tools:** Hands  \n**Technique:** Resist removal  \n**Approximate time:** Not specified  \n**Important conditions:** Untie without tearing or stretching the cloth.  \n**Common problems:** Rough removal can damage fabric or blur the dots.  \n**Craftsperson skill:** Manual knot removal.  \n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_023",
+      "craft_id": "madurai_sungudi",
+      "title": "8. StepbyStep Manufacturing - Step 14: Final inspection and finishing",
+      "content": "**Explanation:** The finished textile is inspected for dot clarity, colour uniformity, border/design quality and general fabric condition. [INFERRED FROM PROCESS QC; no formal standard located]  \n**Materials:** Finished Sungudi textile  \n**Tools:** Visual inspection  \n**Technique:** Finishing/QC  \n**Approximate time:** Not specified  \n**Important conditions:** Do not encode a universal quality standard without evidence.  \n**Common problems:** Uneven dots, bleeding, shade variation or damaged fabric.  \n**Craftsperson skill:** Experienced visual quality assessment.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_024",
+      "craft_id": "madurai_sungudi",
+      "title": "9. Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Tie-and-dye resist | Selected fabric points are gathered and tightly tied so they resist dye, creating characteristic dots. | S2,S4 |\n| Manual point tying | The artisan identifies individual points and winds thread around them by hand. | S4 |\n| Repeated dotted layout | Small dots cover the body, with border and colour contrasts producing the recognizable visual identity. | S2,S3 |\n| Natural dyeing | Government sources document natural dyes such as indigo and madder as part of the craft tradition. | S2 |\n| Modern azo-free dyeing | Government craft documentation also records azo-free chemical dyes, showing that contemporary practice is not exclusively natural-dye based. | S2 |\n| Hot-bath dyeing | The NID process documents a heated dye bath reaching approximately 70–80°C, followed by colour-retaining-agent addition. | S4 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_025",
+      "craft_id": "madurai_sungudi",
+      "title": "10. Design Characteristics",
+      "content": "- Dense small circular tie-dye dots.\n- Contrasting body and border colours.\n- Woven borders, often with zari.\n- Bright colour combinations.\n- Repeated geometric/dotted arrangements. [S2,S3]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_026",
+      "craft_id": "madurai_sungudi",
+      "title": "11. Common Mistakes",
+      "content": "No authoritative standardized defect catalogue was found. Process-derived risks include:\n- Incorrect marking → uneven pattern spacing.\n- Loose knots → dye bleeding into resist areas.\n- Excessive knot tension → fabric distortion.\n- Incomplete wetting → uneven dye uptake.\n- Incorrect dye concentration → shade inconsistency.\n- Incorrect temperature/timing → altered colour uptake.\n- Aggressive washing → disturbed knots or fabric damage.\n- Rough knot removal → tears or distorted dots.\n\nThese are process risks, not an official defect standard.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_027",
+      "craft_id": "madurai_sungudi",
+      "title": "12. Cultural Significance",
+      "content": "Madurai Sungudi represents a regional textile tradition combining cotton weaving with highly labor-intensive manual tie-and-dye work. Its recognizable identity comes from the repeated dotted resist pattern and contrasting colour/border design. [S2,S6]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_028",
+      "craft_id": "madurai_sungudi",
+      "title": "13. Traditional & Modern Uses",
+      "content": "### Traditional\n- Sarees\n- Clothing and traditional textile use\n\n### Modern / documented products\nGovernment documentation lists:\n- salwars,\n- shirts,\n- shawls,\n- handbags,\n- bed sheets,\n- pillowcases.\n\nContemporary adaptations may use unconventional fabrics and blended techniques. [S2,S3]\n\n**Important:** A generic dotted tie-and-dye textile is not automatically GI Madurai Sungudi.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_029",
+      "craft_id": "madurai_sungudi",
+      "title": "14. Artisan Knowledge",
+      "content": "NID identifies **A. K. Ramesh of Saagambari Crafts, Madurai** as a senior craftsperson and states that he learned the traditional method from his father. NID also describes his family's efforts to adapt Sungudi technology to modern trends. [S6,S7]\n\nThe GI Registry lists **16 authorized-user entries**, including A. K. Ramesh and several businesses/co-operatives. Their presence in the registry is not treated as a 2026 activity census. [S1]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_030",
+      "craft_id": "madurai_sungudi",
+      "title": "15. Current Status",
+      "content": "- IP India public page: **Registered**, but displayed validity ended **23-01-2025**. [S1]\n- Renewal notice dated **26-11-2024** is visible. [S1]\n- Government handicraft sources continue to classify Madurai Sungudi as a GI textile craft. [S2,S8]\n- No reliable official 2026 artisan/workforce census was found.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_031",
+      "craft_id": "madurai_sungudi",
+      "title": "16. Media Research",
+      "content": "### Recommended resources\n- D'Source/NID — Making Process.\n- D'Source/NID — Tools and Raw Materials.\n- Government Handicrafts — Madurai Sungudi.\n- D'Source/NID — video/resource.\n\nThe NID material is especially valuable for KalaSetu because it documents the **individual tying operation, dye-bath preparation, heating, washing, drying and knot removal**. [S4,S5]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_032",
+      "craft_id": "madurai_sungudi",
+      "title": "17. References",
+      "content": "- **[S1] Quality A — GI Registry — Madurai Sungudi, Application 21** — Intellectual Property India, Government of India — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/21\n- **[S2] Quality A — Madurai Sungudi** — Office of the Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Textile/Other_Textiles_Based/Madurai_Sungudi/MaduraiSungudiWebPage.html\n- **[S3] Quality A — Compendium of Indian Handicrafts & Handlooms covered under GI — Madurai Sungudi** — Office of the Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/cmsUpload/20170506115215GI_BOOK_FINAL_ilovepdf_compressed.PDF\n- **[S4] Quality B — Making of Sungudi Sari — Making Process** — D'Source / National Institute of Design — https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/making-process\n- **[S5] Quality B — Making of Sungudi Sari — Tools and Raw Materials** — D'Source / National Institute of Design — https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/tools-and-raw-materials\n- **[S6] Quality B — Making of Sungudi Sari — Introduction** — D'Source / National Institute of Design — https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/introduction\n- **[S7] Quality B — Making of Sungudi Sari — Contact / Senior Craftsperson** — D'Source / National Institute of Design — https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/contact-details\n- **[S8] Quality A — Registered GI handicrafts list** — Office of the Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/pdf/LIST_OF_CRAFT_REGISTRED_UNDER_GEOGRAPHICAL_INDICATION_HANDICRAFTSNew.pdf",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_033",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - ### GI identity: What is the GI registration for Madurai Sungudi?",
+      "content": "**Answer:** GI Application 21; Registered status displayed; applicant Department of Handlooms and Textiles; filed 24-01-2005; Classes 24 & 25; Certificate 16 dated 12-12-2005; geographical area Tamil Nadu.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_034",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - GI status: Is the GI currently valid?",
+      "content": "**Answer:** The public IP India page displays Registered but shows validity only through 23-01-2025. It also shows a renewal notice dated 26-11-2024. As of the October 2026 research date, the currently effective renewal should be verified directly; do not encode the craft as unambiguously active based only on this page.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_035",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - History: Who brought the technique to Madurai?",
+      "content": "**Answer:** Government craft documentation attributes its introduction to the Saurashtrian community, skilled weavers and dyers who migrated from Gujarat to southern India. NID similarly describes 16th-century migration from Gujarat and the Patnulkaran identity. This is a documented historical account, not a complete archival migration history.\n**Source:** S2,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_036",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Meaning: What does Sungudi mean?",
+      "content": "**Answer:** NID states that 'sungudi' is associated with a Sanskrit term meaning 'round', referring to the circular dots characteristic of the textile.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_037",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Core technique: What makes Sungudi distinctive?",
+      "content": "**Answer:** Tie-and-dye resist work creates repeated small dots across cotton fabric, commonly combined with contrasting woven borders.\n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_038",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Materials: What is the main fabric?",
+      "content": "**Answer:** Cotton fabric; the GI compendium records 80s yarn for warp and 100s yarn for weft.\n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_039",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Dyes: Are Sungudi dyes always natural?",
+      "content": "**Answer:** No. Government documentation records natural dyes such as indigo and madder, but also azo-free chemical dyes in contemporary practice.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_040",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Tying: How long does tying take?",
+      "content": "**Answer:** NID documents approximately 8–10 days for the tying stage for one sari. This is a documentation figure, not a universal production time.\n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_041",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Dyeing: What temperature is documented?",
+      "content": "**Answer:** NID documents heating the dye bath to about 70–80°C before adding 200 ml of an unspecified colour-retaining agent, followed by another 15 minutes of heating.\n**Source:** S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_042",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Products: What products are made?",
+      "content": "**Answer:** Saris are primary; government documentation also lists salwars, shirts, shawls, handbags, pillowcases and bed sheets.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_043",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Artisan: Who is a named documented practitioner?",
+      "content": "**Answer:** NID identifies A. K. Ramesh of Madurai/Saagambari Crafts as a senior craftsperson in its documentation and says he learned the traditional method from his father.\n**Source:** S6,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_044",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Authorized users: Does the GI record list authorized users?",
+      "content": "**Answer:** Yes. The public GI record lists 16 authorized-user entries, including A. K. Ramesh, A. K. Balakrishnan, Ranee Sarees, R. B. P. Ramkumar, P. S. Premkumar, R. B. R. Ravichandran, Raghuraja Sarees, T. S. Madhavan, P. P. Mukesh Chand, P. P. Shyam Sundar, P. P. Sudhakaran, P. K. Nandhlal, P. K. Madhanlal, Madurai Thiruvalluvar Weavers Co-operative Society, Sri Devi Mahalir Weavers Co-operative Society and Co-optex.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_045",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Current workforce: How many active Sungudi artisans are there in 2026?",
+      "content": "**Answer:** No reliable 2026 official workforce census was located in the reviewed sources.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 45
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_046",
+      "craft_id": "madurai_sungudi",
+      "title": "18. RAG Knowledge Summary - Authenticity: Does every dotted tie-dye sari qualify as GI Madurai Sungudi?",
+      "content": "**Answer:** No. The visual technique alone does not establish GI provenance. KalaSetu should separate generic tie-and-dye products from documented Madurai Sungudi GI provenance.\n**Source:** S1,S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 46
+      }
+    },
+    {
+      "document_id": "DOC_MADURAI_SUNGUDI_047",
+      "craft_id": "madurai_sungudi",
+      "title": "19. Research Limitations",
+      "content": "1. Current legal GI renewal status requires direct verification.\n2. No reliable 2026 artisan/workforce census.\n3. The 8–10 day tying duration and 70–80°C dye-bath details are from a specific NID documented process, not universal recipes.\n4. The chemical composition of the documented 200 ml colour-retaining agent was not identified.\n5. Natural and chemical dyes both appear in government documentation.\n6. Generic tie-and-dye textiles are not automatically GI Madurai Sungudi.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Madurai Sungudi Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "craft_name": "Madurai Sungudi",
+        "category": "Textile",
+        "language": "English",
+        "section_index": 47
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 47,
+    "craft": "madurai_sungudi",
+    "craft_name": "Madurai Sungudi",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "madurai_sungudi.md",
+    "source_json": "madurai_sungudi.json",
+    "notes": "Generated from real craft research files"
+  }
+}

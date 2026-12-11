@@ -1,0 +1,445 @@
+{
+  "craft_id": "temple_jewellery_nagercoil",
+  "craft_number": 14,
+  "craft_name": "Temple Jewellery of Nagercoil",
+  "aliases": [
+    "Temple Jewellery of Nagercoil",
+    "Nagercoil Temple Jewellery",
+    "Vadasery Temple Jewellery"
+  ],
+  "category": "Jewellery / Metal Craft",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 65,
+    "status": "Registered",
+    "applicant": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+    "filing_date": "2006-07-26",
+    "class": "14",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 16,
+    "availability_date": "2007-04-09",
+    "certificate_number": 39,
+    "certificate_date": "2007-07-13",
+    "valid_upto": "2026-07-25",
+    "current_status_caution": "Public IP India record reviewed in October 2026 still displays Registered but its displayed validity ends 25-07-2026. No later renewal validity was visible on the reviewed page; current legal status requires verification."
+  },
+  "logo_gi": {
+    "application_number": 515,
+    "name": "Temple Jewellery of Nagercoil (Logo)",
+    "status": "Registered",
+    "filing_date": "2015-01-08",
+    "certificate_number": 247,
+    "certificate_date": "2016-03-31",
+    "valid_upto": "2025-01-07",
+    "caution": "Logo application is separate from the main GI Application 65 and should not be used to infer current validity of the main GI."
+  },
+  "location": {
+    "traditional_centre": "Vadassery/Vadasery, Nagercoil",
+    "district": "Kanniyakumari",
+    "state": "Tamil Nadu"
+  },
+  "history": "The GI compendium states that the craft originates from Vadassery, an old hamlet now part of Nagercoil. It says the exact origin is not recorded because the technique passed from father to son. According to craftsmen, the tradition may go back to the early 17th century or earlier and is associated with temple offerings and royal/chettinad patrons.",
+  "history_caution": "The early-17th-century-or-earlier account is a craftsperson-attributed traditional history preserved in the GI compendium, not a definitive archival date.",
+  "materials": [
+    [
+      "Gold",
+      "Traditional precious-metal base; GI compendium describes stone/jewel-studded temple jewellery.",
+      "Core traditional material",
+      "S2,S3"
+    ],
+    [
+      "Silver",
+      "Government craft page identifies silver alongside gold as a base metal for temple jewellery.",
+      "Documented material",
+      "S2"
+    ],
+    [
+      "Kuchu Kal",
+      "Distinctive red-and-green stone used in the craft; government source identifies it as a characteristic stone.",
+      "Signature stone",
+      "S2"
+    ],
+    [
+      "Precious stones",
+      "Used as stone/jewel settings in traditional pieces.",
+      "Core decorative material",
+      "S2,S3"
+    ],
+    [
+      "Alloy / soldering material",
+      "Required for joining components in the documented metal-working process; exact composition is not specified in the government craft page.",
+      "Process material — composition unspecified",
+      "S2"
+    ]
+  ],
+  "tools": [
+    [
+      "Moulds",
+      "Used to form components/ornamental elements.",
+      "Core",
+      "S2"
+    ],
+    [
+      "Rollers",
+      "Reduce/shape metal billets into sheet or required thickness.",
+      "Metal forming",
+      "S2"
+    ],
+    [
+      "Hammers",
+      "Beat/shape metal components and foils.",
+      "Metal forming",
+      "S2"
+    ],
+    [
+      "Soldering equipment",
+      "Joins metal components into finished jewellery.",
+      "Assembly",
+      "S2"
+    ],
+    [
+      "Polishing materials",
+      "Final surface finishing and shine.",
+      "Finishing",
+      "S2"
+    ],
+    [
+      "Metalworking hand tools",
+      "Fine shaping and detailing; exact tool set varies by workshop.",
+      "General craft tool category",
+      "S2,S3"
+    ]
+  ],
+  "preparation": [
+    "Select gold/silver and stones.",
+    "Prepare motif designs and moulds.",
+    "Roll metal billets.",
+    "Cut and shape components.",
+    "Form components using moulds/beaten metal/foil as appropriate.",
+    "Set Kuchu Kal and other stones.",
+    "Solder components.",
+    "Assemble the jewellery form.",
+    "Polish.",
+    "Inspect."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and prepare precious metal",
+      "detailed_explanation": "The Government craft page identifies gold and silver as base metals and describes temple jewellery as stone/jewel-studded. Exact purity/alloy specifications are not stated in the public craft page. [VERIFIED]",
+      "materials": "Gold/silver; documented stones",
+      "tools": "Metalworking tools",
+      "technique": "Material preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Use metal appropriate to the intended component and traditional practice.",
+      "common_problems": "Wrong thickness or unsuitable alloy affects forming and joining.",
+      "craftsperson_skill": "Metal selection judgement.",
+      "source": "S2"
+    },
+    {
+      "step": 2,
+      "name": "Prepare design and motifs",
+      "detailed_explanation": "The craft uses motifs inspired by temple architecture and divine imagery. Common motifs include Goddess Lakshmi, trees, coins, paisley/manga, parrots and bells. [VERIFIED]",
+      "materials": "Design reference; metal",
+      "tools": "Moulds; marking tools",
+      "technique": "Design/layout",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain symmetry and motif proportions.",
+      "common_problems": "Poor layout affects the entire piece.",
+      "craftsperson_skill": "Traditional motif knowledge.",
+      "source": "S2"
+    },
+    {
+      "step": 3,
+      "name": "Make or use moulds",
+      "detailed_explanation": "The Government process begins with creating dies/moulds featuring motifs such as temple tops and deities. [VERIFIED]",
+      "materials": "Mould material; design",
+      "tools": "Mould-making tools",
+      "technique": "Mould preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "Mould must reproduce the required relief/form.",
+      "common_problems": "Poor mould detail gives weak ornament.",
+      "craftsperson_skill": "Mould/detail judgement.",
+      "source": "S2"
+    },
+    {
+      "step": 4,
+      "name": "Roll metal billets",
+      "detailed_explanation": "Gold or silver billets are rolled to produce workable metal sheet/stock. [VERIFIED]",
+      "materials": "Gold/silver billet",
+      "tools": "Rollers",
+      "technique": "Rolling",
+      "approximate_time": "Not specified",
+      "important_conditions": "Control thickness and avoid unnecessary distortion.",
+      "common_problems": "Uneven thickness causes inconsistent forming.",
+      "craftsperson_skill": "Metal thickness judgement.",
+      "source": "S2"
+    },
+    {
+      "step": 5,
+      "name": "Cut and shape components",
+      "detailed_explanation": "Rolled metal is cut and shaped into individual jewellery elements or forms. [VERIFIED]",
+      "materials": "Rolled metal",
+      "tools": "Cutting/shaping tools",
+      "technique": "Component forming",
+      "approximate_time": "Not specified",
+      "important_conditions": "Keep dimensions consistent for paired/symmetrical pieces.",
+      "common_problems": "Asymmetric components can spoil finished geometry.",
+      "craftsperson_skill": "Precision forming.",
+      "source": "S2"
+    },
+    {
+      "step": 6,
+      "name": "Form or fill the mould",
+      "detailed_explanation": "The Government craft page says molten gold, beaten metal or foils can fill the moulds. This represents documented process variants, not one universal method. [VERIFIED VARIANTS]",
+      "materials": "Molten metal; beaten sheet; foil",
+      "tools": "Moulds; hammers",
+      "technique": "Forming/casting/embossing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Process depends on the component and workshop.",
+      "common_problems": "Incomplete fill or deformation creates defects.",
+      "craftsperson_skill": "Judging metal flow/form.",
+      "source": "S2"
+    },
+    {
+      "step": 7,
+      "name": "Set Kuchu Kal and other stones",
+      "detailed_explanation": "The craft's distinctive red-and-green Kuchu Kal is used with other precious stones in decorative settings. [VERIFIED]",
+      "materials": "Kuchu Kal; precious stones",
+      "tools": "Setting tools",
+      "technique": "Stone setting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Stone placement must be secure and visually aligned.",
+      "common_problems": "Loose or misaligned stones affect durability and symmetry.",
+      "craftsperson_skill": "Stone-setting skill.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 8,
+      "name": "Solder components",
+      "detailed_explanation": "Separate metal components are joined by soldering to form the complete ornament. [VERIFIED]",
+      "materials": "Metal components; soldering material",
+      "tools": "Soldering equipment",
+      "technique": "Assembly",
+      "approximate_time": "Not specified",
+      "important_conditions": "Heat must be controlled to avoid damaging stones or thin metal.",
+      "common_problems": "Overheating can distort components or affect settings.",
+      "craftsperson_skill": "Heat-control skill.",
+      "source": "S2"
+    },
+    {
+      "step": 9,
+      "name": "Assemble necklace/ornament structure",
+      "detailed_explanation": "Components are combined into necklaces, bangles, earrings, rings, chokers, ottiyanam and vangi according to the product. [VERIFIED]",
+      "materials": "Finished components",
+      "tools": "Hand assembly tools",
+      "technique": "Jewellery assembly",
+      "approximate_time": "Product-dependent",
+      "important_conditions": "Maintain balance and wearability.",
+      "common_problems": "Incorrect assembly affects fit and movement.",
+      "craftsperson_skill": "Structural judgement.",
+      "source": "S2"
+    },
+    {
+      "step": 10,
+      "name": "Polish and finish",
+      "detailed_explanation": "The documented final stage is polishing to provide durability and shine. [VERIFIED]",
+      "materials": "Assembled jewellery",
+      "tools": "Polishing materials",
+      "technique": "Finishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid rounding or scratching fine details.",
+      "common_problems": "Over-polishing can soften relief.",
+      "craftsperson_skill": "Finishing judgement.",
+      "source": "S2"
+    },
+    {
+      "step": 11,
+      "name": "Final inspection",
+      "detailed_explanation": "Final inspection should check stone security, solder joints, symmetry, surface finish and overall motif clarity. [PROCESS QC INFERENCE]",
+      "materials": "Finished jewellery",
+      "tools": "Visual inspection tools",
+      "technique": "Quality control",
+      "approximate_time": "Not specified",
+      "important_conditions": "Inspect under adequate light and from multiple angles.",
+      "common_problems": "Small loose stones or weak joins may be missed.",
+      "craftsperson_skill": "Experienced quality judgement.",
+      "source": "S2"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Relief/ornamental forming",
+      "description": "Motifs are formed using moulds, rolled metal, beaten metal or foil according to documented process variants.",
+      "source": "S2"
+    },
+    {
+      "name": "Kuchu Kal setting",
+      "description": "Distinctive red-and-green stone contributes strongly to the visual identity.",
+      "source": "S2"
+    },
+    {
+      "name": "Soldered assembly",
+      "description": "Individual metal components are joined to create larger jewellery forms.",
+      "source": "S2"
+    },
+    {
+      "name": "Temple iconography",
+      "description": "Lakshmi, temple tops, trees, coins, paisley/manga, parrots and bells are documented motifs.",
+      "source": "S2"
+    },
+    {
+      "name": "Polished metal finish",
+      "description": "Final polishing gives the jewellery shine and completed appearance.",
+      "source": "S2"
+    }
+  ],
+  "design_characteristics": [
+    "Temple architecture motifs",
+    "Deity motifs",
+    "Goddess Lakshmi",
+    "Trees",
+    "Coins",
+    "Paisley/manga",
+    "Parrots",
+    "Bells",
+    "Red-and-green Kuchu Kal stones",
+    "Stone-studded relief ornament"
+  ],
+  "traditional_uses": [
+    "Temple deity ornaments",
+    "Royal/ceremonial jewellery",
+    "Temple dancer jewellery",
+    "Devotional offerings",
+    "Wedding/ceremonial jewellery"
+  ],
+  "modern_uses": [
+    "Necklaces",
+    "Bangles",
+    "Earrings",
+    "Rings",
+    "Chokers",
+    "Ottiyanam/kamarbandh",
+    "Vangi/armlets",
+    "Thali and wedding jewellery"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Nagercoil/Vadasery temple-jewellery artisans",
+      "status": "GI authorized-user ecosystem",
+      "detail": "The IP India registry lists a large number of authorized users associated with Vadasery, Nagercoil and surrounding localities. The registry is evidence of authorized-user applications, not a 2026 active-worker census.",
+      "source": "S1,S4"
+    }
+  ],
+  "current_status": {
+    "gi": "Main GI Application 65 is displayed as Registered, but public validity shown is through 25-07-2026; current post-July-2026 renewal/legal status requires verification.",
+    "logo": "Separate Logo Application 515 is displayed as Registered with validity through 07-01-2025; it does not establish current status of the main GI.",
+    "authorized_users": "Large registered-user list is visible in IP India documentation.",
+    "workforce": "No reliable 2026 official workforce census found."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "Development Commissioner (Handicrafts)",
+        "description": "Official Temple Jewellery of Nagercoil craft page with product imagery and craft description.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Jewellery/Temple_Jewellery_of_Nagercoil/TempleJewelleryofNagercoilWebPage.html",
+        "license": "Check Government image terms before reuse."
+      }
+    ],
+    "videos": []
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI registration for Temple Jewellery of Nagercoil?",
+      "answer": "GI Application 65; Registered; applicant Development Commissioner (Handicrafts), Ministry of Textiles, Government of India; filed 26-07-2006; Class 14; goods Handicraft; GI area Tamil Nadu; Certificate 39 dated 13-07-2007.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI current status",
+      "question": "Is the GI currently valid?",
+      "answer": "The current IP India record displays Status: Registered but shows registration validity only through 25-07-2026. Because the research date is October 2026 and the public record reviewed does not display a later renewal validity, KalaSetu should mark the current effective legal validity as requiring verification rather than claiming an active post-July-2026 term.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI renewal evidence",
+      "question": "Is there evidence of renewal activity?",
+      "answer": "The record contains renewal notices from 2016 and a reply to renewal notice dated 21-07-2016. The reviewed public page does not show a later renewal certificate extending validity beyond 25-07-2026.",
+      "source": "S1"
+    },
+    {
+      "topic": "Geography",
+      "question": "Where does the craft originate?",
+      "answer": "The GI compendium identifies Vadassery, an old hamlet now part of Nagercoil in Kanniyakumari district, as the place of origin and geographical identification.",
+      "source": "S3"
+    },
+    {
+      "topic": "History",
+      "question": "What is known about the origin?",
+      "answer": "The GI compendium says the exact origin is not recorded because the technique passed from father to son. According to craftsmen, it may date to the early 17th century or earlier, associated with royal/chettinad temple offerings. This is a source-attributed oral/traditional account, not a definitive archival date.",
+      "source": "S3"
+    },
+    {
+      "topic": "Product",
+      "question": "What is Temple Jewellery of Nagercoil?",
+      "answer": "Stone/jewel-studded temple jewellery including headgear, coronets and special ornaments for temple deities. The Government craft page also lists necklaces, bangles, earrings, rings, chokers, ottiyanam and vangi.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Materials",
+      "question": "What materials are used?",
+      "answer": "Gold, silver and precious stones form the base; Kuchu Kal, a distinctive red-and-green stone, is specifically identified by the Government source.",
+      "source": "S2"
+    },
+    {
+      "topic": "Process",
+      "question": "What is the documented making process?",
+      "answer": "Create motif dies/moulds → roll gold/silver billets → cut and shape metal → fill/form moulds using molten metal, beaten metal or foils → set stones → solder → assemble → polish.",
+      "source": "S2"
+    },
+    {
+      "topic": "Motifs",
+      "question": "What motifs are characteristic?",
+      "answer": "Temple tops, deities, Goddess Lakshmi, trees, coins, paisley/manga, parrots and bells are documented.",
+      "source": "S2"
+    },
+    {
+      "topic": "Cultural role",
+      "question": "What is its cultural significance?",
+      "answer": "The jewellery was historically made for deities and royalty, later associated with temple dancers and devotees, and has become part of South Indian ceremonial and wedding traditions.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Authorized users",
+      "question": "How many authorized-user entries are listed?",
+      "answer": "The IP India authorized-user document contains a large set of entries for Application 65, including artisans and the Temple Jewellery Urpathiyallar Sangam. The reviewed public GI page itself lists many authorized users. This is a registry list, not a current 2026 workforce census.",
+      "source": "S4,S1"
+    },
+    {
+      "topic": "Current artisan count",
+      "question": "How many artisans currently make it?",
+      "answer": "No reliable 2026 official workforce census was established. The authorized-user list demonstrates a substantial registered-user ecosystem but cannot be equated with active current practitioners.",
+      "source": "S1,S4"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "Does any Nagercoil-style jewellery qualify as the GI?",
+      "answer": "No. Visual resemblance alone cannot establish GI provenance. KalaSetu should distinguish the Nagercoil/Vadasery craft tradition, geographical provenance, GI registration and authorized-user status.",
+      "source": "S1,S3"
+    },
+    {
+      "topic": "Modern use",
+      "question": "Where is the jewellery used today?",
+      "answer": "The Government craft page describes temple, devotional and ceremonial significance and identifies the thali as a Tamil wedding necklace; the product range also includes contemporary jewellery categories such as rings and chokers.",
+      "source": "S2"
+    }
+  ],
+  "research_limitations": [
+    "Current legal validity after 25-07-2026 requires verification from IP India because the public record reviewed shows that date but no later renewal term.",
+    "Exact metal purity, alloy/solder composition, stone-setting dimensions and workshop-specific timings were not established in the public Government craft page.",
+    "Early-17th-century-or-earlier origin is a craftsperson-attributed GI-compendium account, not definitive archival chronology.",
+    "Authorized-user records are not equivalent to an active 2026 artisan census.",
+    "The separate Logo GI application must not be conflated with the main GI Application 65."
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "craft_id": "mahabalipuram_stone_sculpture",
+  "craft_name": "Mahabalipuram Stone Sculpture",
+  "category": "Stone handicraft / stone carving",
+  "gi_status": "Registered GI Application 426, Class 19, Certificate 302, certificate date 15-11-2017, registration valid to 30-05-2033.",
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Chengalpattu",
+    "taluk": "Thirukalukundram",
+    "village_or_town": "Mamallapuram / Mahabalipuram",
+    "craft_cluster": "Mamallapuram town and government-recognized Mahabalipuram Craft Village; sculpture workshop area."
+  },
+  "history": "Mahabalipuram was a Pallava port and major centre of rock-cut and structural art. UNESCO dates the major monumental group to the 7th and 8th centuries and identifies cave temples, monolithic rathas, bas-reliefs, structural temples and excavated remains. Contemporary handicraft documentation presents the living stone-carving tradition as rooted in this regional legacy, but does not establish a continuous named workshop lineage from Pallava artisans to every modern maker.",
+  "origin": "Historical origin evidence is the Pallava-period stone-carving tradition of Mamallapuram. The precise origin of the modern GI craft industry as a continuous lineage is not independently verified.",
+  "evolution": "Granite remains primary; hand hammer-and-chisel carving continues alongside cutting machines and electric drills for some larger work. Traditional religious/mythological subjects continue alongside decorative, architectural and modern commissions. Institutional training at the Government College of Architecture and Sculpture supports skill transmission.",
+  "current_status": "GI protected through 2033; Mahabalipuram Craft Village is government-recognized for stone carving; GI authorized users include M. Devaraj's Sri Raja Stone Carring Center, K. Murali and S. Sathish Kumar. Current official practitioner total not found. A 2026 secondary report alleges stone shortage and more than 500 workshops, but these figures require field verification.",
+  "materials": [
+    [
+      "Granite",
+      "—",
+      "Primary stone for sculpture; Government of India lists black, red and white granite.",
+      "Traditional/current",
+      "S2,S11,S12"
+    ],
+    [
+      "Soapstone",
+      "—",
+      "Softer stone used for selected small/decorative work; carving method differs from granite.",
+      "Traditional/current",
+      "S12,S13"
+    ],
+    [
+      "Red oxide solution",
+      "—",
+      "Marks the design/stencil on stone before carving.",
+      "Traditional/current",
+      "S2,S11,S12"
+    ],
+    [
+      "Water",
+      "—",
+      "Sprinkled during carving to reduce heat generation; also used in finishing treatment.",
+      "Traditional/current",
+      "S11,S12"
+    ],
+    [
+      "Sandpaper",
+      "—",
+      "Surface smoothing/polishing.",
+      "Current workshop material",
+      "S11,S12"
+    ],
+    [
+      "Oil",
+      "—",
+      "Applied to selected finished pieces to obtain a dark appearance and smoother surface.",
+      "Traditional/current",
+      "S11,S12"
+    ],
+    [
+      "Chemical treatment",
+      "—",
+      "Government/NID documentation says water and chemical treatment can smoothen/whiten granite surface; exact chemical not specified.",
+      "Current/unspecified",
+      "S11"
+    ]
+  ],
+  "tools": [
+    [
+      "Palamunai uli",
+      "பாலமுனை உளி",
+      "Levels the stone surface before marking/carving.",
+      "Traditional",
+      "S2,S11"
+    ],
+    [
+      "Wide-edged chisel",
+      "Uli / உளி",
+      "Removes larger areas and levels/shapes stone.",
+      "Traditional",
+      "S12"
+    ],
+    [
+      "Pointed/sharp chisel",
+      "Uli / உளி",
+      "Detailed carving, ornamentation and fine features.",
+      "Traditional",
+      "S11,S12"
+    ],
+    [
+      "Hammer",
+      "—",
+      "Drives chisels during rough and major carving.",
+      "Traditional",
+      "S2,S11"
+    ],
+    [
+      "Mallet",
+      "—",
+      "Traditional impact tool; exact current use in Mahabalipuram not separately documented.",
+      "Traditional",
+      "S2"
+    ],
+    [
+      "Measuring scale/instruments",
+      "—",
+      "Marks dimensions and checks proportions.",
+      "Traditional/current",
+      "S2,S12"
+    ],
+    [
+      "Cutting machine",
+      "—",
+      "Cuts large stone blocks to required size.",
+      "Modern",
+      "S12"
+    ],
+    [
+      "Electric drill",
+      "—",
+      "Sometimes used on larger sculptures to speed work.",
+      "Modern/adapted",
+      "S2,S12"
+    ],
+    [
+      "Sandpaper",
+      "—",
+      "Smooths finished surface.",
+      "Current",
+      "S11,S12"
+    ],
+    [
+      "Scraping/finishing tools",
+      "—",
+      "Removes surface irregularities and refines details.",
+      "Traditional/current",
+      "S11"
+    ]
+  ],
+  "preparation": [
+    "Select suitable stone block.",
+    "Cut to rough size.",
+    "Level surface using Palamunai uli.",
+    "Mark dimensions/design with red oxide solution.",
+    "Prepare chisels, hammers and measuring tools.",
+    "Keep water ready for cooling during carving."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Stone selection",
+      "detailed_explanation": "A suitable granite block is selected. Government documentation identifies locally available black, red and white granite and notes that technique varies with stone texture.",
+      "materials_used": "Granite",
+      "tools_used": "Selection/measurement tools",
+      "technique": "Material selection",
+      "approximate_time": "Not verified",
+      "important_conditions": "Stone must be suitable for intended size/detail.",
+      "common_problems": "Exact quarry/source-selection criteria are not publicly standardized.",
+      "craftsperson_skill": "Experienced judgement of stone quality and grain.",
+      "source": "S2,S12"
+    },
+    {
+      "step": 2,
+      "name": "Block cutting and sizing",
+      "detailed_explanation": "The rough block is cut to an appropriate size before detailed carving. Larger blocks may be cut with automated cutting machines.",
+      "materials_used": "Granite",
+      "tools_used": "Cutting machine; measuring tools",
+      "technique": "Rough sizing",
+      "approximate_time": "Not verified",
+      "important_conditions": "Leave enough material for the intended figure and later refinement.",
+      "common_problems": "Over-cutting cannot be reversed.",
+      "craftsperson_skill": "Planning the sculpture within the stone volume.",
+      "source": "S11,S12"
+    },
+    {
+      "step": 3,
+      "name": "Surface levelling",
+      "detailed_explanation": "The stone is levelled using the locally named Palamunai uli.",
+      "materials_used": "Granite",
+      "tools_used": "Palamunai uli; hammer",
+      "technique": "Levelling",
+      "approximate_time": "Not verified",
+      "important_conditions": "Create a workable surface for layout.",
+      "common_problems": "Uneven surface can distort marking.",
+      "craftsperson_skill": "Controlled chisel use.",
+      "source": "S2,S11"
+    },
+    {
+      "step": 4,
+      "name": "Design marking",
+      "detailed_explanation": "Dimensions and the intended figure are marked on the stone using red oxide solution. D'Source describes stencilling/marking before carving.",
+      "materials_used": "Red oxide solution; stone",
+      "tools_used": "Scale; marking tools",
+      "technique": "Layout/stencilling",
+      "approximate_time": "Not verified",
+      "important_conditions": "Proportions must correspond to the intended figure/design.",
+      "common_problems": "Incorrect layout propagates into later carving.",
+      "craftsperson_skill": "Proportion, iconographic and geometric judgement.",
+      "source": "S2,S11,S12"
+    },
+    {
+      "step": 5,
+      "name": "Removing unwanted stone",
+      "detailed_explanation": "Unwanted edges and excess material are removed with chisels and hammer.",
+      "materials_used": "Granite",
+      "tools_used": "Chisel; hammer",
+      "technique": "Rough removal",
+      "approximate_time": "Not verified",
+      "important_conditions": "Remove mass gradually rather than damaging the intended form.",
+      "common_problems": "Excess removal can destroy the design; exact correction methods are not documented.",
+      "craftsperson_skill": "Force control and spatial judgement.",
+      "source": "S11"
+    },
+    {
+      "step": 6,
+      "name": "Rough carving",
+      "detailed_explanation": "Major carving follows the rough sketch to reveal the basic figure and major masses.",
+      "materials_used": "Granite",
+      "tools_used": "Heavy chisels; hammer",
+      "technique": "Rough carving",
+      "approximate_time": "Not verified",
+      "important_conditions": "Preserve enough stone for detailed features.",
+      "common_problems": "Cracking or accidental removal can compromise the piece.",
+      "craftsperson_skill": "Three-dimensional visualization.",
+      "source": "S2,S11,S12"
+    },
+    {
+      "step": 7,
+      "name": "Cooling during carving",
+      "detailed_explanation": "Water is sprinkled frequently during carving to reduce heat generation.",
+      "materials_used": "Water",
+      "tools_used": "Container/application method",
+      "technique": "Wet cooling",
+      "approximate_time": "Not verified",
+      "important_conditions": "Water application is part of the documented process.",
+      "common_problems": "Exact quantity/frequency is not specified.",
+      "craftsperson_skill": "Judging work temperature and surface condition.",
+      "source": "S11,S12"
+    },
+    {
+      "step": 8,
+      "name": "Detailed carving",
+      "detailed_explanation": "Sharp and pointed chisels refine facial features, ornaments, anatomy and other minor forms.",
+      "materials_used": "Granite",
+      "tools_used": "Pointed/sharp chisels; hammer",
+      "technique": "Detail carving",
+      "approximate_time": "Not verified",
+      "important_conditions": "Small material removal requires controlled impacts.",
+      "common_problems": "Over-striking can damage details.",
+      "craftsperson_skill": "Fine hand control and design knowledge.",
+      "source": "S11"
+    },
+    {
+      "step": 9,
+      "name": "Ornamentation",
+      "detailed_explanation": "Decorative patterns are produced by scraping/carving with pointed chisels.",
+      "materials_used": "Granite",
+      "tools_used": "Pointed chisels",
+      "technique": "Ornamental carving",
+      "approximate_time": "Not verified",
+      "important_conditions": "Consistent depth and line quality matter.",
+      "common_problems": "Uneven motifs can affect visual quality.",
+      "craftsperson_skill": "Precision and repetition.",
+      "source": "S11"
+    },
+    {
+      "step": 10,
+      "name": "Smoothing/polishing",
+      "detailed_explanation": "The finished surface is rubbed with sandpaper to smooth it.",
+      "materials_used": "Granite",
+      "tools_used": "Sandpaper",
+      "technique": "Surface finishing",
+      "approximate_time": "Not verified",
+      "important_conditions": "Major carving defects should be resolved before final smoothing.",
+      "common_problems": "Over-polishing can alter intended surface character.",
+      "craftsperson_skill": "Finishing judgement.",
+      "source": "S11,S12"
+    },
+    {
+      "step": 11,
+      "name": "Surface treatment",
+      "detailed_explanation": "D'Source records treatment with water and an unspecified chemical to smoothen/whiten the stone; oil may be applied to selected pieces for a dark colour.",
+      "materials_used": "Finished stone; water; unspecified chemical; oil",
+      "tools_used": "Finishing materials",
+      "technique": "Surface treatment",
+      "approximate_time": "Not verified",
+      "important_conditions": "Treatment varies by required appearance.",
+      "common_problems": "Exact chemical and recipe are not verified.",
+      "craftsperson_skill": "Recognizing desired finish.",
+      "source": "S11,S12"
+    },
+    {
+      "step": 12,
+      "name": "Final inspection",
+      "detailed_explanation": "The completed sculpture is checked for form, detail and finish before delivery/display/sale.",
+      "materials_used": "Finished sculpture",
+      "tools_used": "Inspection/measurement tools",
+      "technique": "Quality inspection",
+      "approximate_time": "Not verified",
+      "important_conditions": "Exact formal QC checklist not found.",
+      "common_problems": "Public sources do not document a universal defect tolerance.",
+      "craftsperson_skill": "Master-craftsperson visual judgement.",
+      "source": "S2,S11"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Shilpa Shastra-based design",
+      "description": "The Government/academic sources state that Mahabalipuram carving follows Shilpa Shastra rules; exact text/manuscript and workshop-specific rule set must be field-documented.",
+      "source": "S8,S13"
+    },
+    {
+      "name": "Hammer-and-chisel carving",
+      "description": "Hand hammer and chisel remain central to the documented craft; PIB specifically praised this technique.",
+      "source": "S8,S11"
+    },
+    {
+      "name": "Rough-to-fine carving",
+      "description": "Large mass is removed first, followed by detailed and ornamental carving.",
+      "source": "S2,S11"
+    },
+    {
+      "name": "Red-oxide layout",
+      "description": "Design/dimensions are marked on the stone before carving.",
+      "source": "S2,S11,S12"
+    },
+    {
+      "name": "Wet cooling",
+      "description": "Water is sprinkled during carving to reduce heat generation.",
+      "source": "S11,S12"
+    },
+    {
+      "name": "Stone-specific carving",
+      "description": "Technique changes according to stone texture; granite is treated differently from softer stones such as soapstone.",
+      "source": "S12"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Over-removal of stone",
+      "why_it_happens": "Excessive or uncontrolled removal during rough carving.",
+      "how_experienced_craftsperson_avoids_it": "Progressive removal while preserving the intended form; exact workshop method requires field interview.",
+      "corrective_method": "No reliable universal correction method found.",
+      "source": "S11"
+    },
+    {
+      "mistake": "Heat generation during carving",
+      "why_it_happens": "Impact and friction during carving.",
+      "how_experienced_craftsperson_avoids_it": "Sprinkle water frequently as documented by NID.",
+      "corrective_method": "Continue cooling; exact practice is workshop-specific.",
+      "source": "S11"
+    },
+    {
+      "mistake": "Layout/proportion error",
+      "why_it_happens": "Incorrect initial dimensional/design marking.",
+      "how_experienced_craftsperson_avoids_it": "Use measured red-oxide layout before major carving.",
+      "corrective_method": "Re-layout only while enough stone remains; exact correction method not verified.",
+      "source": "S2,S11"
+    }
+  ],
+  "cultural_significance": "Mahabalipuram stone sculpture expresses Pallava art and architecture. UNESCO recognizes the site as testimony to Pallava civilization and identifies the Descent of the Ganges relief as a unique artistic achievement. Living craft production continues religious, architectural and decorative traditions.",
+  "traditional_uses": [
+    "Temple sculpture",
+    "Religious icons",
+    "Architectural elements",
+    "Relief panels",
+    "Monumental sculpture",
+    "Decorative sculpture",
+    "Functional stone objects"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "M. Devaraj / Devaraj Sirpi",
+      "location": "Mamallapuram",
+      "status": "Officially identified by Tamil Nadu Handicrafts Development Corporation as a Mamallapuram stone-carving artisan and National Award winner; GI record lists M/s Sri Raja Stone Carring Center represented by Mr. M. Devaraj as a registered authorized user.",
+      "experience": "Not verified from the sources reviewed.",
+      "specific_knowledge": "Public institutional page establishes his artisan identity/award and GI authorized-user connection, but no authenticated detailed interview transcript was located.",
+      "source": "S1,S9,S10"
+    },
+    {
+      "name": "K. Murali",
+      "location": "Othavadai Street, Mamallapuram",
+      "status": "Registered GI Authorized User for Mahabalipuram Stone Sculpture.",
+      "experience": "Not verified.",
+      "specific_knowledge": "Official GI registration confirms authorized-user status; direct technical interview not located.",
+      "source": "S1"
+    },
+    {
+      "name": "S. Sathish Kumar",
+      "location": "Othavadai Street, Mamallapuram",
+      "status": "Registered GI Authorized User.",
+      "experience": "Not verified.",
+      "specific_knowledge": "Official GI registration confirms authorized-user status; direct technical interview not located.",
+      "source": "S1"
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "description": "UNESCO Group of Monuments at Mahabalipuram imagery",
+        "source": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/249/",
+        "license": "See UNESCO site terms; do not assume unrestricted reuse."
+      },
+      {
+        "description": "Mamallapuram government gallery",
+        "source": "Chengalpattu District Government",
+        "url": "https://chengalpattu.nic.in/gallery/mamallapuram/",
+        "license": "Government source; verify reuse conditions."
+      },
+      {
+        "description": "Mahabalipuram Wikimedia Commons category",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/Category:Mahabalipuram",
+        "license": "Per-file licenses vary; verify each file."
+      }
+    ],
+    "videos": [
+      {
+        "title": "Group of Monuments at Mahabalipuram",
+        "organization": "UNESCO/NHK",
+        "url": "https://whc.unesco.org/en/list/249/video/",
+        "purpose": "Heritage/history context",
+        "actual_craft_production": false
+      },
+      {
+        "title": "Stone Carving - Mahabalipuram",
+        "organization": "D'Source / NID",
+        "url": "https://www.dsource.in/resource/stone-carving-mahabalipuram/",
+        "purpose": "Living craft process and tool documentation",
+        "actual_craft_production": true
+      },
+      {
+        "title": "Devaraj Sirpi artisan story",
+        "organization": "Tamil Nadu Handicrafts Development Corporation / Poompuhar",
+        "url": "https://tnartisan.tn.gov.in/",
+        "purpose": "Named contemporary artisan and award context",
+        "actual_craft_production": true
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "S1",
+      "quality": "A",
+      "title": "Mahabalipuram Stone Sculpture — GI Application 426",
+      "org": "Intellectual Property India, Government of India",
+      "date": "Current record accessed 05-10-2026",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/426",
+      "use": "GI status, certificate, geographical area, authorized users."
+    },
+    {
+      "id": "S2",
+      "quality": "A",
+      "title": "Mahabalipuram Stone Sculpture",
+      "org": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "date": "Current page accessed 05-10-2026",
+      "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Stone/Stone%28Others%29/Mahabalipuram_Stone_Sculpture/MahabalipuramStoneWebPage.html",
+      "use": "History, stone types, tools, process, designs and products."
+    },
+    {
+      "id": "S3",
+      "quality": "A",
+      "title": "Group of Monuments at Mahabalipuram",
+      "org": "UNESCO World Heritage Centre",
+      "date": "Current page accessed 05-10-2026",
+      "url": "https://whc.unesco.org/en/list/249/",
+      "use": "Pallava history, 7th–8th century monuments, sculpture categories, cultural significance."
+    },
+    {
+      "id": "S4",
+      "quality": "A",
+      "title": "Revenue Administration",
+      "org": "Chengalpattu District, Government of Tamil Nadu",
+      "date": "Current page accessed 05-10-2026",
+      "url": "https://chengalpattu.nic.in/administrative-setup/revenue-administration/",
+      "use": "Current district, taluk and Mamallapuram firka."
+    },
+    {
+      "id": "S5",
+      "quality": "A",
+      "title": "Mamallapuram",
+      "org": "Chengalpattu District, Government of Tamil Nadu",
+      "date": "Current page accessed 05-10-2026",
+      "url": "https://chengalpattu.nic.in/tourist-place/mamallapuram/",
+      "use": "Current location, history, monuments and local cultural setting."
+    },
+    {
+      "id": "S6",
+      "quality": "A",
+      "title": "Mahabalipuram Craft Village, Chengalpattu",
+      "org": "Development Commissioner (Handicrafts), Government of India",
+      "date": "Current craft-village record",
+      "url": "https://handicrafts.nic.in/CmsUpload/29262023122617Craft%20village%20and%20Phechan.pdf",
+      "use": "Government-recognized craft village; stone carving craft."
+    },
+    {
+      "id": "S7",
+      "quality": "A",
+      "title": "Final Handicrafts Award 2024 — GI craft list",
+      "org": "Development Commissioner (Handicrafts), Government of India",
+      "date": "2025 publication",
+      "url": "https://handicrafts.gov.in/cmsUpload/20250403102543Final%20Handicrafts%20Award%202024%20letter%20dated.pdf",
+      "use": "Current government GI craft classification."
+    },
+    {
+      "id": "S8",
+      "quality": "A",
+      "title": "Vice President asks architects to keep conservation and sustainability at the core",
+      "org": "Press Information Bureau, Government of India",
+      "date": "2020",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1604647&lang=2&reg=48",
+      "use": "Hammer-and-chisel technique, Shilpa Shastra reference, government recognition of artisan skills."
+    },
+    {
+      "id": "S9",
+      "quality": "A",
+      "title": "Details of GI Authorised User Applications Registered as on 12 August 2024",
+      "org": "Intellectual Property India, Government of India",
+      "date": "2024",
+      "url": "https://ipindia.gov.in/writereaddata/Portal/Images/pdf/Details_of_GI_Authorised_User_Applications_Registered_12-08-2024.pdf",
+      "use": "Registered GI authorized user evidence."
+    },
+    {
+      "id": "S10",
+      "quality": "A",
+      "title": "Tamil Nadu Handicrafts Development Corporation / Poompuhar artisan stories",
+      "org": "Government of Tamil Nadu",
+      "date": "Current portal accessed 05-10-2026",
+      "url": "https://tnartisan.tn.gov.in/",
+      "use": "Named artisan Devaraj Sirpi and state/National award reference."
+    },
+    {
+      "id": "S11",
+      "quality": "B",
+      "title": "Stone Carving - Mahabalipuram: Making Process",
+      "org": "D'Source, National Institute of Design",
+      "date": "Current page accessed 05-10-2026; documentation ~2015",
+      "url": "https://www.dsource.in/resource/stone-carving-mahabalipuram/making-process",
+      "use": "Detailed production sequence, red oxide marking, chiselling, water cooling, polishing and finishing."
+    },
+    {
+      "id": "S12",
+      "quality": "B",
+      "title": "Stone Carving - Mahabalipuram: Tools and Raw Materials",
+      "org": "D'Source, National Institute of Design",
+      "date": "Current page accessed 05-10-2026; documentation ~2015",
+      "url": "https://www.dsource.in/resource/stone-carving-mahabalipuram/tools-and-raw-materials",
+      "use": "Granite types, tools, oil, chemical/water treatment, electric tools."
+    },
+    {
+      "id": "S13",
+      "quality": "B",
+      "title": "Stone Carving - Mahabalipuram: Introduction",
+      "org": "D'Source, National Institute of Design",
+      "date": "Current page accessed 05-10-2026; documentation ~2015",
+      "url": "https://www.dsource.in/resource/stone-carving-mahabalipuram/introduction",
+      "use": "Craft community, Shilpa Shastra, product categories and historical setting."
+    },
+    {
+      "id": "S14",
+      "quality": "C",
+      "title": "Mamallapuram sculpture industry faces stone shortage",
+      "org": "Maalai Malar",
+      "date": "02-10-2026",
+      "url": "https://www.maalaimalar.com/news/tamilnadu/shortage-of-stone-for-the-sculpture-industry-in-mamallapuram",
+      "use": "Recent secondary evidence on stone shortage, workshop numbers and current industry; not used as sole evidence for core history."
+    }
+  ],
+  "rag_questions": [
+    {
+      "topic": "GI status",
+      "question": "What is the GI status of Mahabalipuram Stone Sculpture?",
+      "answer": "It is a registered GI: Application 426, Class 19, Certificate 302, certificate date 15-11-2017, valid to 30-05-2033.",
+      "source": "S1"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is the craft practiced?",
+      "answer": "The craft is centered on Mamallapuram (Mahabalipuram), now in Chengalpattu district, Tamil Nadu. Current district administration lists Mamallapuram Firka under Thirukalukundram Taluk.",
+      "source": "S4,S5"
+    },
+    {
+      "topic": "Cluster",
+      "question": "Is Mahabalipuram a government-recognized craft village?",
+      "answer": "Yes. The Development Commissioner (Handicrafts) lists Mahabalipuram Craft Village, Chengalpattu, for stone carving crafts and art metalware craft.",
+      "source": "S6"
+    },
+    {
+      "topic": "History",
+      "question": "What is the historical foundation of Mahabalipuram sculpture?",
+      "answer": "The monuments at Mahabalipuram were created under Pallava rule, especially in the 7th–8th centuries, with rock-cut caves, monolithic rathas, reliefs and structural temples.",
+      "source": "S3"
+    },
+    {
+      "topic": "Pallavas",
+      "question": "Which Pallava ruler is associated with major development?",
+      "answer": "UNESCO identifies Narasimhavarman I Mamalla with major innovations in cave temples and rock medium; the Tamil Nadu district page also highlights Narasimha Varman I and II.",
+      "source": "S3,S5"
+    },
+    {
+      "topic": "Stone",
+      "question": "What stone is primarily used?",
+      "answer": "Granite is the primary material in the Government of India craft description, with black, red and white granite documented; D'Source also records soapstone for selected work.",
+      "source": "S2,S12"
+    },
+    {
+      "topic": "Tools",
+      "question": "What tools are traditionally used?",
+      "answer": "Chisels (Uli), Palamunai uli, hammers, measuring tools and related hand tools are documented. Electric drills/cutting machines are modern adaptations for some larger work.",
+      "source": "S2,S12"
+    },
+    {
+      "topic": "Process",
+      "question": "What is the first step?",
+      "answer": "Select a suitable stone block and cut it to an appropriate size.",
+      "source": "S11"
+    },
+    {
+      "topic": "Process",
+      "question": "How is the design transferred?",
+      "answer": "Dimensions/design are marked on the stone using red oxide solution after levelling the surface.",
+      "source": "S2,S11"
+    },
+    {
+      "topic": "Process",
+      "question": "How is rough carving done?",
+      "answer": "Unwanted stone is removed using chisels and hammer, followed by major carving to reveal the intended form.",
+      "source": "S11"
+    },
+    {
+      "topic": "Process",
+      "question": "Why is water used during carving?",
+      "answer": "D'Source states that water is sprinkled frequently to avoid heat generation during carving.",
+      "source": "S11"
+    },
+    {
+      "topic": "Process",
+      "question": "How are fine details carved?",
+      "answer": "Sharp and pointed chisels are used for detailed features and ornamentation.",
+      "source": "S11"
+    },
+    {
+      "topic": "Finishing",
+      "question": "How is the sculpture polished?",
+      "answer": "The surface is rubbed with sandpaper; D'Source also documents water/chemical treatment and optional oiling for selected finishes.",
+      "source": "S11,S12"
+    },
+    {
+      "topic": "Design",
+      "question": "What subjects are commonly carved?",
+      "answer": "Government documentation identifies Hindu deities, mythological scenes, animals, celestial beings and epic narratives; product categories include idols, relief panels and architectural elements.",
+      "source": "S2"
+    },
+    {
+      "topic": "Tradition",
+      "question": "Is Shilpa Shastra followed?",
+      "answer": "Government/academic documentation states that Mahabalipuram stone carving follows Shilpa Shastra rules; the exact workshop-specific rules and texts should be field documented.",
+      "source": "S8,S13"
+    },
+    {
+      "topic": "Culture",
+      "question": "Why is the craft culturally important?",
+      "answer": "Mahabalipuram is a major expression of Pallava art and civilization; UNESCO recognizes its sculptures and monuments for outstanding artistic and cultural value.",
+      "source": "S3"
+    },
+    {
+      "topic": "Current",
+      "question": "What is the current government status?",
+      "answer": "The GI is registered through 2033 and Mahabalipuram is listed as a government-recognized craft village for stone carving.",
+      "source": "S1,S6"
+    },
+    {
+      "topic": "Artisan",
+      "question": "Who is a documented artisan?",
+      "answer": "M. Devaraj/Devaraj Sirpi is identified by Tamil Nadu Handicrafts as a Mamallapuram stone-carving National Award winner and appears in the GI authorized-user record through Sri Raja Stone Carring Center.",
+      "source": "S1,S10"
+    },
+    {
+      "topic": "Challenges",
+      "question": "Is there evidence of current stone shortage?",
+      "answer": "A 02-10-2026 secondary report states that sculptors are facing stone shortage and that more than 500 workshops operate in and around Mamallapuram. These figures are secondary and should be field-verified before use as project statistics.",
+      "source": "S14"
+    },
+    {
+      "topic": "Youth",
+      "question": "Are younger people continuing the craft?",
+      "answer": "The Government of India/PIB documentation records the Government College of Architecture and Sculpture at Mamallapuram and students learning the craft. This supports institutional transmission, but it does not establish the total number of young practitioners.",
+      "source": "S8"
+    },
+    {
+      "topic": "Mistakes",
+      "question": "What common mistakes are documented?",
+      "answer": "Public authoritative sources document unwanted-edge removal, heat generation during carving, and surface defects as process concerns, but they do not provide a standardized artisan mistake catalogue.",
+      "source": "S11,S12"
+    },
+    {
+      "topic": "Field interview",
+      "question": "What artisan knowledge is still missing?",
+      "answer": "Current quarry/source selection, stone testing, exact Shilpa Shastra measurement rules, apprenticeship stages, tool sharpening, crack detection, repair techniques, pricing, current raw-material sourcing and current workshop economics require direct field interviews.",
+      "source": "Research limitation"
+    }
+  ]
+}

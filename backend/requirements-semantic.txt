@@ -1,0 +1,3 @@
+-r requirements-faiss.txt
+langchain-huggingface>=0.3,<0.4
+sentence-transformers>=3,<6

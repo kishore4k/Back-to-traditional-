@@ -1,0 +1,609 @@
+{
+  "craft_id": "thanjavur_art_plate",
+  "craft_name": "Thanjavur Art Plate",
+  "aliases": [
+    "Thanjavur Art Plate",
+    "Tanjore Art Plate",
+    "Thanjavur Metal Plate"
+  ],
+  "category": "Metal Handicraft",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 63,
+    "status_as_displayed": "Registered",
+    "applicant": "Development Commissioner (Handicrafts)",
+    "filing_date": "2006-07-26",
+    "class": "14",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 17,
+    "availability_date": "2007-06-20",
+    "certificate_number": 42,
+    "certificate_date": "2007-09-24",
+    "displayed_valid_upto": "2026-07-25",
+    "current_legal_status_assessment": "Renewal/status requires direct verification because displayed validity has passed as of the research date.",
+    "renewal_documents_visible": "2016 renewal notice/reminder and reply are visible in the public record reviewed."
+  },
+  "location": {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "traditional_center": "Thanjavur"
+  },
+  "history": "D'Source institutional documentation credits Raja Serfoji II with encouraging royal artisans to develop the metal artifact tradition. It describes the craft as a Thanjavur-specific combination of brass, copper and silver. This origin story is an institutional craft-history account and should not be treated as a complete archival genealogy.",
+  "history_caution": "The claim that Serfoji II introduced the craft is source-specific. The GI status and manufacturing method are stronger evidence than the exact first-maker narrative.",
+  "materials": [
+    [
+      "Brass sheet",
+      "Primary base plate; provides the main circular body.",
+      "Defining material",
+      "S2,S3,S4"
+    ],
+    [
+      "Copper sheet",
+      "Embossed relief motifs and decorative beads/components.",
+      "Defining material",
+      "S2,S3,S4"
+    ],
+    [
+      "Silver sheet",
+      "Embossed relief and central decorative figures.",
+      "Defining material",
+      "S2,S3,S4"
+    ],
+    [
+      "Bronze",
+      "Listed in craft descriptions as one of the metals used; exact role varies by product/process.",
+      "Documented but less specific",
+      "S4,S5"
+    ],
+    [
+      "Asphalt / lac bed",
+      "Supports and fixes the metal plate during heating, pressing and engraving.",
+      "Workshop material",
+      "S2,S4"
+    ],
+    [
+      "Lac",
+      "Softens under heat and temporarily fixes the plate to the wooden base.",
+      "Workshop material",
+      "S2,S4"
+    ],
+    [
+      "Charcoal/coal",
+      "Heat source/filling material during plate setting and heating.",
+      "Workshop material",
+      "S2,S4"
+    ],
+    [
+      "Natural glue",
+      "Fills/backs embossed metal relief and fixes motifs to the base plate.",
+      "Adhesive",
+      "S2,S3,S4"
+    ],
+    [
+      "Brick powder + gingili oil + frankincense",
+      "Wax-like mixture used in one documented relief-encrusting method to fill hollow backs of relief sheets.",
+      "Process-specific",
+      "S3"
+    ],
+    [
+      "Tamarind paste",
+      "Cleaning/polishing mixture after metalwork.",
+      "Finishing",
+      "S2,S4"
+    ],
+    [
+      "Soapnut (shikakai) powder",
+      "Cleaning/polishing mixture.",
+      "Finishing",
+      "S2,S4"
+    ],
+    [
+      "Coal powder",
+      "Combined with tamarind/soapnut for final cleaning/shine.",
+      "Finishing",
+      "S2,S4"
+    ]
+  ],
+  "tools": [
+    [
+      "Moulding/press machine",
+      "Initial shaping of sheet into plate form in one documented process.",
+      "Shaping",
+      "S2"
+    ],
+    [
+      "Suthiyal / hammer",
+      "Beats sheet to create depth and forms/sets metal components.",
+      "Forming/embossing",
+      "S2,S3"
+    ],
+    [
+      "Chisels / punches",
+      "Engraving and punching motifs/grooves.",
+      "Engraving",
+      "S2,S4"
+    ],
+    [
+      "Compass",
+      "Accurate circular measurement and layout.",
+      "Measurement",
+      "S4,S7"
+    ],
+    [
+      "Heavy weight",
+      "Presses the plate onto the lac/asphalt bed while setting.",
+      "Fixing",
+      "S2,S4"
+    ],
+    [
+      "Wooden base",
+      "Supports the plate and lac/asphalt bed.",
+      "Workshop support",
+      "S2,S4"
+    ],
+    [
+      "Bhatti / furnace / blower",
+      "Provides heat for lac, metal work and related operations.",
+      "Heating",
+      "S4"
+    ],
+    [
+      "Cutting plier",
+      "Cuts/holds metal sheet and components.",
+      "Metal handling",
+      "S4"
+    ],
+    [
+      "Forceps",
+      "Handles hot metal components.",
+      "Metal handling",
+      "S4"
+    ],
+    [
+      "Needle",
+      "Works with small metal beads.",
+      "Fine detail",
+      "S4"
+    ],
+    [
+      "Grooved square metal die",
+      "Forms circular bowl-shaped metal beads.",
+      "Bead making",
+      "S4"
+    ],
+    [
+      "Coir brush",
+      "Cleans the finished metal plate.",
+      "Finishing",
+      "S4"
+    ],
+    [
+      "Moulds",
+      "Shape thin copper/silver relief sheets before fixing them to the base.",
+      "Embossing",
+      "S2,S3"
+    ]
+  ],
+  "preparation": [
+    "Select and cut brass base sheet.",
+    "Form circular plate.",
+    "Fix plate to lac/asphalt bed.",
+    "Mark concentric design.",
+    "Engrave base.",
+    "Make metal beads.",
+    "Emboss copper/silver relief sheets.",
+    "Back-fill relief.",
+    "Fix relief to base.",
+    "Create secondary central relief.",
+    "Clean and polish.",
+    "Dry and inspect."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Select and cut the base sheet",
+      "detailed_explanation": "The traditional plate is primarily a brass sheet. The sheet is cut to the required circular size; dimensions are checked with a compass/measurement tools. [VERIFIED]",
+      "materials": "Brass sheet",
+      "tools": "Cutting tools; compass",
+      "technique": "Sizing and cutting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Metal thickness and diameter must suit the intended plate.",
+      "common_problems": "Uneven circular edges or incorrect dimensions affect symmetry.",
+      "craftsperson_skill": "Metal-sheet selection and measurement.",
+      "source": "S2,S4,S7"
+    },
+    {
+      "step": 2,
+      "name": "Form the plate shape",
+      "detailed_explanation": "A documented NID process uses a moulding machine to give the sheet a plate-like form, followed by gentle hammering to obtain depth. [VERIFIED]",
+      "materials": "Brass sheet",
+      "tools": "Moulding machine; hammer",
+      "technique": "Shaping",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid sharp kinks that can weaken the sheet.",
+      "common_problems": "Uneven depth causes later relief/alignment problems.",
+      "craftsperson_skill": "Controlled forming.",
+      "source": "S2"
+    },
+    {
+      "step": 3,
+      "name": "Fix the plate on a heat-softened bed",
+      "detailed_explanation": "Burning charcoal is placed/used and the plate is fixed on a wooden base over lac/asphalt. Heat softens the lac so the plate can be levelled and held. [VERIFIED]",
+      "materials": "Lac/asphalt; charcoal; wooden base",
+      "tools": "Bhatti/blower; hammer; weight",
+      "technique": "Plate fixing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Heat must soften the support without damaging the metal or work area.",
+      "common_problems": "Insufficient heat leaves the plate unstable; excessive heat can distort finishes/materials.",
+      "craftsperson_skill": "Heat control.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 4,
+      "name": "Level and press",
+      "detailed_explanation": "The plate is levelled and a heavy weight is used to press it against the softened support; excess melted lac is removed. [VERIFIED]",
+      "materials": "Plate; lac/asphalt",
+      "tools": "Heavy weight; hand tools",
+      "technique": "Leveling",
+      "approximate_time": "Not specified",
+      "important_conditions": "Plate must sit firmly and evenly.",
+      "common_problems": "Uneven seating causes vibration/movement during engraving.",
+      "craftsperson_skill": "Judging flatness and stability.",
+      "source": "S2"
+    },
+    {
+      "step": 5,
+      "name": "Mark the main design",
+      "detailed_explanation": "The artisan marks the design to be engraved, commonly using circular layouts and central motifs. [VERIFIED]",
+      "materials": "Brass base; design reference",
+      "tools": "Compass; marking tools",
+      "technique": "Layout",
+      "approximate_time": "Not specified",
+      "important_conditions": "Maintain symmetry and concentric alignment.",
+      "common_problems": "Off-centre motifs are highly visible on circular plates.",
+      "craftsperson_skill": "Design measurement skill.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 6,
+      "name": "Engrave the base",
+      "detailed_explanation": "Design lines and grooves are created by punching/hammering with chisels. [VERIFIED]",
+      "materials": "Brass base",
+      "tools": "Chisels/punches; hammer",
+      "technique": "Engraving",
+      "approximate_time": "Not specified",
+      "important_conditions": "Control impact depth to avoid piercing the sheet.",
+      "common_problems": "Over-deep blows can damage the base.",
+      "craftsperson_skill": "Metal engraving skill.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 7,
+      "name": "Make circular beads/components",
+      "detailed_explanation": "Small bowl-shaped beads are made from copper/brass sheets and fixed through hammering. [VERIFIED]",
+      "materials": "Copper/brass sheet",
+      "tools": "Grooved square metal die; hammer; needle; plier",
+      "technique": "Bead forming",
+      "approximate_time": "Not specified",
+      "important_conditions": "Beads must have consistent size and curvature.",
+      "common_problems": "Uneven beads break the regular decorative rhythm.",
+      "craftsperson_skill": "Fine metal forming.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 8,
+      "name": "Emboss copper/silver relief",
+      "detailed_explanation": "Thin copper and silver sheets are placed over moulds and gently beaten into grooves to take the desired relief shape. [VERIFIED]",
+      "materials": "Copper and silver sheets",
+      "tools": "Moulds; hammer",
+      "technique": "Embossing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Use controlled force so thin sheets do not tear.",
+      "common_problems": "Overworking can crack or deform the sheet.",
+      "craftsperson_skill": "Relief forming skill.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 9,
+      "name": "Back-fill the relief",
+      "detailed_explanation": "The backs of relief pieces are filled with natural glue or a documented mixture of brick powder, gingili oil and frankincense so the relief retains its form. [VERIFIED WITH PROCESS VARIANT]",
+      "materials": "Natural glue or process-specific filling mixture",
+      "tools": "Heating/mixing tools",
+      "technique": "Relief reinforcement",
+      "approximate_time": "Not specified",
+      "important_conditions": "Filler must support the relief without spilling onto the visible surface.",
+      "common_problems": "Insufficient support can leave hollow/dented relief.",
+      "craftsperson_skill": "Material consistency judgement.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 10,
+      "name": "Fix relief sheets to base",
+      "detailed_explanation": "Copper/silver relief components are superimposed/encrusted on the brass base and fixed by punching along grooves or adhesive. [VERIFIED]",
+      "materials": "Brass base; copper/silver relief",
+      "tools": "Hammer; chisels; adhesive",
+      "technique": "Assembly/encrusting",
+      "approximate_time": "Not specified",
+      "important_conditions": "Relief must be aligned with the marked design.",
+      "common_problems": "Misalignment or loose attachment affects durability.",
+      "craftsperson_skill": "Precise placement.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 11,
+      "name": "Create secondary relief and central deity",
+      "detailed_explanation": "The central disc is decorated with motifs such as Nataraja, Saraswati, Ashta Lakshmi or Ganesha; floral motifs may surround or replace deity figures. [VERIFIED]",
+      "materials": "Copper/silver/brass components",
+      "tools": "Chisels; hammer; bead tools",
+      "technique": "Secondary relief",
+      "approximate_time": "Not specified",
+      "important_conditions": "Iconographic and compositional symmetry are important.",
+      "common_problems": "Poor facial/detail proportions reduce visual quality.",
+      "craftsperson_skill": "Iconographic metalwork skill.",
+      "source": "S3"
+    },
+    {
+      "step": 12,
+      "name": "Final engraving and refinement",
+      "detailed_explanation": "Edges, floral motifs and fine lines are refined; excess metal or adhesive is removed. [VERIFIED]",
+      "materials": "Completed plate",
+      "tools": "Chisels; files/hand tools",
+      "technique": "Detailing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid scratching polished surfaces.",
+      "common_problems": "Uncontrolled tool marks remain visible.",
+      "craftsperson_skill": "Fine finishing control.",
+      "source": "S2,S3"
+    },
+    {
+      "step": 13,
+      "name": "Clean and polish",
+      "detailed_explanation": "The completed plate is washed/cleaned using a mixture involving tamarind, soapnut and coal powder to restore shine and lustre. [VERIFIED]",
+      "materials": "Tamarind; soapnut; coal powder",
+      "tools": "Coir brush; water",
+      "technique": "Cleaning/polishing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Clean without damaging delicate relief edges.",
+      "common_problems": "Residue or uneven cleaning leaves patches.",
+      "craftsperson_skill": "Finishing judgement.",
+      "source": "S2,S4"
+    },
+    {
+      "step": 14,
+      "name": "Dry and inspect",
+      "detailed_explanation": "The cleaned plate is dried and checked for finish, alignment, relief integrity and shine. [VERIFIED]",
+      "materials": "Finished plate",
+      "tools": "Drying area; visual inspection",
+      "technique": "Final QC",
+      "approximate_time": "Not specified",
+      "important_conditions": "Surface should be clean and dry.",
+      "common_problems": "Water/residue can dull the finish.",
+      "craftsperson_skill": "Experienced final inspection.",
+      "source": "S2,S7"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Three-metal construction",
+      "description": "Brass base with embossed copper and silver is the defining combination in the NID craft documentation.",
+      "source": "S3,S5"
+    },
+    {
+      "name": "Repoussé-like embossing",
+      "description": "Thin metal sheets are beaten over moulds to produce raised figures and motifs.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Punch engraving",
+      "description": "Hammer and chisels/punches create grooves and linework on the base.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Lac/asphalt bedding",
+      "description": "Heat-softened lac/asphalt fixes the plate firmly during engraving.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Relief back-filling",
+      "description": "Natural glue or a documented filler supports the backs of thin relief sheets.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Concentric composition",
+      "description": "Circular plate design uses central disc, surrounding rings and outer repeated motifs.",
+      "source": "S6,S7"
+    },
+    {
+      "name": "Traditional metal cleaning",
+      "description": "Tamarind, soapnut and coal powder are used to clean and restore lustre.",
+      "source": "S2,S4"
+    }
+  ],
+  "design_characteristics": [
+    "Circular plate",
+    "Brass base",
+    "Copper and silver relief",
+    "Central deity disc",
+    "Concentric decorative rings",
+    "Floral motifs",
+    "Hindu mythological motifs",
+    "Thanjavur temple-inspired designs"
+  ],
+  "traditional_uses": [
+    "Gift item",
+    "Souvenir",
+    "Decorative wall plate",
+    "Ceremonial/decorative object"
+  ],
+  "modern_uses": [
+    "Home décor",
+    "Office/hotel décor",
+    "Wall clock bodies",
+    "Keychains",
+    "Paperweights",
+    "Bowls",
+    "Boxes",
+    "Corporate logos/emblems"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "Thanjavur Art Plate Workers / Vishwakarma goldsmith families",
+      "status": "Institutional craft-history/community description",
+      "detail": "D'Source describes the traditional craft as practiced by Vishwakarma/goldsmith families and as a house-based cottage industry. This is not treated as an exclusive legal requirement.",
+      "source": "S5"
+    },
+    {
+      "name": "Individual GI authorized users",
+      "status": "GI provenance category",
+      "detail": "The public GI record contains authorized-user information, but the current page reviewed did not expose a reliable 2026 active-worker count.",
+      "source": "S1"
+    }
+  ],
+  "current_status": {
+    "gi_public_record": "Registered status displayed; displayed validity ended 25-07-2026.",
+    "government_classification": "Government handicraft materials continue to classify Thanjavur Art Plate as a GI craft.",
+    "current_practitioner_count": "No reliable 2026 official census found.",
+    "market": "Poompuhar/Tamil Nadu tourism and craft channels continue to present Thanjavur Art Plate as a GI heritage craft."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "D'Source/NID",
+        "description": "Art Plate making-process gallery with photographs of shaping, lac fixing, engraving, bead making, embossing and cleaning.",
+        "url": "https://www.dsource.in/gallery/art-plate-making",
+        "license": "Verify educational image reuse terms."
+      },
+      {
+        "source": "D'Source/NID",
+        "description": "Tools and raw materials gallery.",
+        "url": "https://www.dsource.in/gallery/art-plate-tools-and-raw-materials",
+        "license": "Verify individual image reuse terms."
+      },
+      {
+        "source": "Wikimedia Commons",
+        "description": "Search for Thanjavur Art Plate images; verify each file license.",
+        "url": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Thanjavur%20Art%20Plate",
+        "license": "Per-file license required."
+      }
+    ],
+    "videos": [
+      {
+        "source": "D'Source/NID",
+        "description": "Art Plate making-process resource and associated media.",
+        "url": "https://www.dsource.in/resource/art-plate/making-process"
+      },
+      {
+        "source": "D'Source/NID",
+        "description": "Art Plate making in Thanjavur resource with process documentation.",
+        "url": "https://www.dsource.in/resource/art-plate-making-thanjavur-tamil-nadu/making-process"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI status of Thanjavur Art Plate?",
+      "answer": "IP India Application 63 is listed as Registered, Class 14, Certificate 42 dated 24-09-2007. The public page displays validity through 25-07-2026; because the research date is October 2026, current renewal/legal status requires direct verification.",
+      "source": "S1"
+    },
+    {
+      "topic": "Applicant",
+      "question": "Who applied for the GI?",
+      "answer": "Development Commissioner (Handicrafts), Government of India.",
+      "source": "S1"
+    },
+    {
+      "topic": "Filing",
+      "question": "When was the GI application filed?",
+      "answer": "26-07-2006.",
+      "source": "S1"
+    },
+    {
+      "topic": "Geography",
+      "question": "What geographical area is recorded?",
+      "answer": "Tamil Nadu; the craft is specifically associated with Thanjavur.",
+      "source": "S1,S5"
+    },
+    {
+      "topic": "Materials",
+      "question": "What metals define the craft?",
+      "answer": "Brass base with copper and silver relief/embellishment is the core documented construction. Bronze is also listed in broader craft descriptions.",
+      "source": "S2,S4,S5"
+    },
+    {
+      "topic": "Construction",
+      "question": "What are the three components?",
+      "answer": "D'Source describes three levels/components: the base plate, a circular metal plate carrying primary relief, and secondary relief. Different craftspeople may perform the three stages or one artisan may do all.",
+      "source": "S3"
+    },
+    {
+      "topic": "Process",
+      "question": "What are the major production stages?",
+      "answer": "Shaping the brass base → lac/asphalt fixing → engraving → making beads → embossing copper/silver sheets → filling relief backs → fixing relief to base → secondary central relief → cleaning/polishing.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Designs",
+      "question": "What motifs are common?",
+      "answer": "Hindu deities such as Nataraja, Saraswati, Ashta Lakshmi and Ganesha, along with floral designs and motifs influenced by Thanjavur temple art.",
+      "source": "S3,S6"
+    },
+    {
+      "topic": "History",
+      "question": "Who is credited with introducing the craft?",
+      "answer": "NID's institutional introduction credits Raja Serfoji II with encouraging royal artisans to create the metal artifacts. This should be treated as a documented institutional historical account rather than independently proven archival origin.",
+      "source": "S5"
+    },
+    {
+      "topic": "Community",
+      "question": "Which community is associated?",
+      "answer": "D'Source says the craft was traditionally practiced by Vishwakarma/goldsmith families in Thanjavur. This is a source-specific community account, not an exclusive legal definition of who can practice the craft.",
+      "source": "S5"
+    },
+    {
+      "topic": "Uses",
+      "question": "What are traditional/current uses?",
+      "answer": "Gift/souvenir plates, wall decoration, home/office/hotel décor and wall clocks; related techniques are also used for keychains, paperweights, bowls, boxes, logos and emblems.",
+      "source": "S3,S6"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "How should GI authenticity be handled?",
+      "answer": "Style alone does not establish GI provenance. D'Source notes that producers should be legally registered/authorized and use the authorized-user GI logo according to the relevant rules.",
+      "source": "S5"
+    },
+    {
+      "topic": "Current status",
+      "question": "Is the GI currently valid?",
+      "answer": "The IP India page displays Registered but validity through 25-07-2026. Since October 2026 is after that date, current renewal/legal status must be verified directly. Government handicraft lists still identify Thanjavur Art Plate as a GI craft.",
+      "source": "S1,S10"
+    },
+    {
+      "topic": "Artisan count",
+      "question": "How many active artisans are there?",
+      "answer": "No reliable 2026 official workforce census was found.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Modern products",
+      "question": "What else uses the technique?",
+      "answer": "NID documents keychains, paperweights, bowls, boxes, corporate logos and emblems using related metal-embossing techniques.",
+      "source": "S3"
+    },
+    {
+      "topic": "Sustainability",
+      "question": "Is it fully eco-friendly?",
+      "answer": "Do not make an absolute claim. The craft uses durable metals but also fuel, lac/asphalt, adhesives and cleaning materials. No lifecycle assessment was found.",
+      "source": "Research limitation"
+    }
+  ],
+  "research_limitations": [
+    "Current legal GI status requires direct renewal verification because the public IP India page displays validity ending 25-07-2026.",
+    "No reliable 2026 artisan/workforce census.",
+    "Exact metal thicknesses, alloy percentages and workshop-specific temperatures were not found in the reviewed sources.",
+    "Serfoji II origin claim is institutional craft-history, not complete archival proof.",
+    "No lifecycle assessment supports absolute sustainability claims.",
+    "Modern products using the same technique are not automatically GI products."
+  ]
+}

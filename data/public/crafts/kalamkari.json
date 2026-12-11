@@ -1,0 +1,58 @@
+{
+  "craft_id": "kalamkari",
+  "name": "Kalamkari",
+  "name_meaning": "Pen work (Kalam = pen, Kari = work)",
+  "region": "Andhra Pradesh, India",
+  "category": "Textile Art",
+  "status": "public_reference",
+  "description": "Kalamkari is an ancient Indian art form of hand-painting or block-printing on textiles using natural dyes. The name comes from 'kalam' (pen) and 'kari' (work), referring to the pen-like tool used for drawing intricate designs.",
+  "introduction": "Kalamkari is a traditional textile art form that has been practiced in India for over 3000 years. It involves hand-painting or block-printing on cotton and silk fabrics using natural dyes derived from plants and minerals.",
+  "history": "Kalamkari art has its roots in ancient India, with evidence suggesting its practice dates back to at least 3000 years. The craft flourished under the patronage of various dynasties and was used extensively in temple decorations, storytelling, and trade.",
+  "styles": [
+    {
+      "name": "Srikalahasti Kalamkari",
+      "region": "Srikalahasti, Chittoor District, Andhra Pradesh",
+      "technique": "Free-hand drawing with kalam (pen)",
+      "characteristics": "Intricate freehand designs, primarily depicting Hindu mythology and temple themes"
+    },
+    {
+      "name": "Machilipatnam Kalamkari",
+      "region": "Machilipatnam, Krishna District, Andhra Pradesh",
+      "technique": "Block-printing with hand-painted details",
+      "characteristics": "Geometric patterns, floral motifs, Persian influence"
+    }
+  ],
+  "materials": [
+    "Cotton or silk fabric",
+    "Natural mordants (harda, alum)",
+    "Natural dyes (indigo, madder, pomegranate, turmeric)",
+    "Cow milk, buffalo milk",
+    "Myrobalan (harda) fruit",
+    "Ferrous sulphate",
+    "Jaggery"
+  ],
+  "tools": [
+    "Kalam (bamboo or date palm stick with pointed end)",
+    "Wooden blocks (for Machilipatnam style)",
+    "Large vessels for dyeing",
+    "Wooden planks for spreading fabric"
+  ],
+  "sources": [
+    {
+      "type": "public_reference",
+      "name": "Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
+      "description": "Official documentation of Indian handicraft traditions",
+      "reliability": "high"
+    },
+    {
+      "type": "public_reference",
+      "name": "Indian Textiles and Crafts Repository",
+      "description": "Academic and cultural reference for traditional Indian crafts",
+      "reliability": "high"
+    }
+  ],
+  "cultural_significance": "Kalamkari was traditionally used for temple hangings, depicting stories from Hindu mythology. The craft was passed down through generations of artisan families and represents an important cultural heritage of Andhra Pradesh.",
+  "languages": ["Telugu", "English"],
+  "created_at": "2026-10-05",
+  "data_type": "public_reference"
+}

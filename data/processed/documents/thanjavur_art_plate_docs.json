@@ -1,0 +1,824 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_001",
+      "craft_id": "thanjavur_art_plate",
+      "title": "Thanjavur Art Plate — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft 9 in the KalaSetu sequence**  \n**Category:** Metal Handicraft  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_002",
+      "craft_id": "thanjavur_art_plate",
+      "title": "Evidence labels",
+      "content": "- **[A] Official/primary:** GI Registry, Government of India/Tamil Nadu, official institutional records.\n- **[B] Institutional research:** NID/D'Source.\n- **[LIMITATION]** Evidence insufficient for a hard claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_003",
+      "craft_id": "thanjavur_art_plate",
+      "title": "1. GI Identity",
+      "content": "- GI: **Thanjavur Art Plate**\n- Application: **63**\n- IP India displayed status: **Registered**\n- Applicant: **Development Commissioner (Handicrafts)**\n- Filing: **26-07-2006**\n- Class: **14**\n- Goods: **Handicraft**\n- Geographical area: **Tamil Nadu**\n- Certificate: **42**\n- Certificate date: **24-09-2007**\n- Public IP India page displays validity through **25-07-2026**. [S1]\n\n### Current-status warning\nThe research date is **05-10-2026**, after the displayed validity date. The IP India page still says “Registered,” but the displayed validity has passed. A 2016 renewal notice/reminder and reply are visible in the record reviewed, but no later renewal confirmation was established.\n\nTherefore the RAG answer must be:\n\n> **“The GI record displays Registered, but its public validity date ended 25-07-2026; current renewal/legal status requires direct verification.”**\n\nDo not silently convert this into “active GI.”",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_004",
+      "craft_id": "thanjavur_art_plate",
+      "title": "2. Geography",
+      "content": "Thanjavur Art Plate is specifically associated with **Thanjavur, Tamil Nadu**. The GI geographical area is recorded as Tamil Nadu. [S1,S5]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_005",
+      "craft_id": "thanjavur_art_plate",
+      "title": "3. History",
+      "content": "D'Source's institutional craft documentation credits **Raja Serfoji II** with encouraging royal artisans to create metal artifacts representing the glory of his kingdom. [S5]\n\nThe exact historical claim should be stored as an institutional craft-history narrative, not as a complete archival genealogy.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_006",
+      "craft_id": "thanjavur_art_plate",
+      "title": "4. Core Construction",
+      "content": "The defining documented construction is:\n- **Brass base plate**\n- **Copper relief**\n- **Silver relief**\n- Central circular composition\n- Concentric decorative zones\n- Embossed/punched metalwork\n- Floral and Hindu mythological motifs [S2,S3,S5]\n\nD'Source describes three broad components/levels:\n1. base plate,\n2. circular plate with primary relief,\n3. secondary relief. [S3]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_007",
+      "craft_id": "thanjavur_art_plate",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Brass sheet | Primary base plate; provides the main circular body. | Defining material | S2,S3,S4 |\n| Copper sheet | Embossed relief motifs and decorative beads/components. | Defining material | S2,S3,S4 |\n| Silver sheet | Embossed relief and central decorative figures. | Defining material | S2,S3,S4 |\n| Bronze | Listed in craft descriptions as one of the metals used; exact role varies by product/process. | Documented but less specific | S4,S5 |\n| Asphalt / lac bed | Supports and fixes the metal plate during heating, pressing and engraving. | Workshop material | S2,S4 |\n| Lac | Softens under heat and temporarily fixes the plate to the wooden base. | Workshop material | S2,S4 |\n| Charcoal/coal | Heat source/filling material during plate setting and heating. | Workshop material | S2,S4 |\n| Natural glue | Fills/backs embossed metal relief and fixes motifs to the base plate. | Adhesive | S2,S3,S4 |\n| Brick powder + gingili oil + frankincense | Wax-like mixture used in one documented relief-encrusting method to fill hollow backs of relief sheets. | Process-specific | S3 |\n| Tamarind paste | Cleaning/polishing mixture after metalwork. | Finishing | S2,S4 |\n| Soapnut (shikakai) powder | Cleaning/polishing mixture. | Finishing | S2,S4 |\n| Coal powder | Combined with tamarind/soapnut for final cleaning/shine. | Finishing | S2,S4 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_008",
+      "craft_id": "thanjavur_art_plate",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Moulding/press machine | Initial shaping of sheet into plate form in one documented process. | Shaping | S2 |\n| Suthiyal / hammer | Beats sheet to create depth and forms/sets metal components. | Forming/embossing | S2,S3 |\n| Chisels / punches | Engraving and punching motifs/grooves. | Engraving | S2,S4 |\n| Compass | Accurate circular measurement and layout. | Measurement | S4,S7 |\n| Heavy weight | Presses the plate onto the lac/asphalt bed while setting. | Fixing | S2,S4 |\n| Wooden base | Supports the plate and lac/asphalt bed. | Workshop support | S2,S4 |\n| Bhatti / furnace / blower | Provides heat for lac, metal work and related operations. | Heating | S4 |\n| Cutting plier | Cuts/holds metal sheet and components. | Metal handling | S4 |\n| Forceps | Handles hot metal components. | Metal handling | S4 |\n| Needle | Works with small metal beads. | Fine detail | S4 |\n| Grooved square metal die | Forms circular bowl-shaped metal beads. | Bead making | S4 |\n| Coir brush | Cleans the finished metal plate. | Finishing | S4 |\n| Moulds | Shape thin copper/silver relief sheets before fixing them to the base. | Embossing | S2,S3 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_009",
+      "craft_id": "thanjavur_art_plate",
+      "title": "7. Preparation",
+      "content": "1. Select/cut brass base.\n2. Form circular plate.\n3. Fix plate on lac/asphalt bed.\n4. Mark concentric design.\n5. Engrave base.\n6. Make metal beads.\n7. Emboss copper/silver relief.\n8. Back-fill relief.\n9. Fix relief to base.\n10. Create central/secondary relief.\n11. Clean and polish.\n12. Dry and inspect.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_010",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - ### Step 1: Select and cut the base sheet",
+      "content": "**Explanation:** The traditional plate is primarily a brass sheet. The sheet is cut to the required circular size; dimensions are checked with a compass/measurement tools. [VERIFIED]  \n**Materials:** Brass sheet  \n**Tools:** Cutting tools; compass  \n**Technique:** Sizing and cutting  \n**Approximate time:** Not specified  \n**Important conditions:** Metal thickness and diameter must suit the intended plate.  \n**Common problems:** Uneven circular edges or incorrect dimensions affect symmetry.  \n**Craftsperson skill:** Metal-sheet selection and measurement.  \n**Source:** S2,S4,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_011",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 2: Form the plate shape",
+      "content": "**Explanation:** A documented NID process uses a moulding machine to give the sheet a plate-like form, followed by gentle hammering to obtain depth. [VERIFIED]  \n**Materials:** Brass sheet  \n**Tools:** Moulding machine; hammer  \n**Technique:** Shaping  \n**Approximate time:** Not specified  \n**Important conditions:** Avoid sharp kinks that can weaken the sheet.  \n**Common problems:** Uneven depth causes later relief/alignment problems.  \n**Craftsperson skill:** Controlled forming.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_012",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 3: Fix the plate on a heat-softened bed",
+      "content": "**Explanation:** Burning charcoal is placed/used and the plate is fixed on a wooden base over lac/asphalt. Heat softens the lac so the plate can be levelled and held. [VERIFIED]  \n**Materials:** Lac/asphalt; charcoal; wooden base  \n**Tools:** Bhatti/blower; hammer; weight  \n**Technique:** Plate fixing  \n**Approximate time:** Not specified  \n**Important conditions:** Heat must soften the support without damaging the metal or work area.  \n**Common problems:** Insufficient heat leaves the plate unstable; excessive heat can distort finishes/materials.  \n**Craftsperson skill:** Heat control.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_013",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 4: Level and press",
+      "content": "**Explanation:** The plate is levelled and a heavy weight is used to press it against the softened support; excess melted lac is removed. [VERIFIED]  \n**Materials:** Plate; lac/asphalt  \n**Tools:** Heavy weight; hand tools  \n**Technique:** Leveling  \n**Approximate time:** Not specified  \n**Important conditions:** Plate must sit firmly and evenly.  \n**Common problems:** Uneven seating causes vibration/movement during engraving.  \n**Craftsperson skill:** Judging flatness and stability.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_014",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 5: Mark the main design",
+      "content": "**Explanation:** The artisan marks the design to be engraved, commonly using circular layouts and central motifs. [VERIFIED]  \n**Materials:** Brass base; design reference  \n**Tools:** Compass; marking tools  \n**Technique:** Layout  \n**Approximate time:** Not specified  \n**Important conditions:** Maintain symmetry and concentric alignment.  \n**Common problems:** Off-centre motifs are highly visible on circular plates.  \n**Craftsperson skill:** Design measurement skill.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_015",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 6: Engrave the base",
+      "content": "**Explanation:** Design lines and grooves are created by punching/hammering with chisels. [VERIFIED]  \n**Materials:** Brass base  \n**Tools:** Chisels/punches; hammer  \n**Technique:** Engraving  \n**Approximate time:** Not specified  \n**Important conditions:** Control impact depth to avoid piercing the sheet.  \n**Common problems:** Over-deep blows can damage the base.  \n**Craftsperson skill:** Metal engraving skill.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_016",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 7: Make circular beads/components",
+      "content": "**Explanation:** Small bowl-shaped beads are made from copper/brass sheets and fixed through hammering. [VERIFIED]  \n**Materials:** Copper/brass sheet  \n**Tools:** Grooved square metal die; hammer; needle; plier  \n**Technique:** Bead forming  \n**Approximate time:** Not specified  \n**Important conditions:** Beads must have consistent size and curvature.  \n**Common problems:** Uneven beads break the regular decorative rhythm.  \n**Craftsperson skill:** Fine metal forming.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_017",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 8: Emboss copper/silver relief",
+      "content": "**Explanation:** Thin copper and silver sheets are placed over moulds and gently beaten into grooves to take the desired relief shape. [VERIFIED]  \n**Materials:** Copper and silver sheets  \n**Tools:** Moulds; hammer  \n**Technique:** Embossing  \n**Approximate time:** Not specified  \n**Important conditions:** Use controlled force so thin sheets do not tear.  \n**Common problems:** Overworking can crack or deform the sheet.  \n**Craftsperson skill:** Relief forming skill.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_018",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 9: Back-fill the relief",
+      "content": "**Explanation:** The backs of relief pieces are filled with natural glue or a documented mixture of brick powder, gingili oil and frankincense so the relief retains its form. [VERIFIED WITH PROCESS VARIANT]  \n**Materials:** Natural glue or process-specific filling mixture  \n**Tools:** Heating/mixing tools  \n**Technique:** Relief reinforcement  \n**Approximate time:** Not specified  \n**Important conditions:** Filler must support the relief without spilling onto the visible surface.  \n**Common problems:** Insufficient support can leave hollow/dented relief.  \n**Craftsperson skill:** Material consistency judgement.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_019",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 10: Fix relief sheets to base",
+      "content": "**Explanation:** Copper/silver relief components are superimposed/encrusted on the brass base and fixed by punching along grooves or adhesive. [VERIFIED]  \n**Materials:** Brass base; copper/silver relief  \n**Tools:** Hammer; chisels; adhesive  \n**Technique:** Assembly/encrusting  \n**Approximate time:** Not specified  \n**Important conditions:** Relief must be aligned with the marked design.  \n**Common problems:** Misalignment or loose attachment affects durability.  \n**Craftsperson skill:** Precise placement.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_020",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 11: Create secondary relief and central deity",
+      "content": "**Explanation:** The central disc is decorated with motifs such as Nataraja, Saraswati, Ashta Lakshmi or Ganesha; floral motifs may surround or replace deity figures. [VERIFIED]  \n**Materials:** Copper/silver/brass components  \n**Tools:** Chisels; hammer; bead tools  \n**Technique:** Secondary relief  \n**Approximate time:** Not specified  \n**Important conditions:** Iconographic and compositional symmetry are important.  \n**Common problems:** Poor facial/detail proportions reduce visual quality.  \n**Craftsperson skill:** Iconographic metalwork skill.  \n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_021",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 12: Final engraving and refinement",
+      "content": "**Explanation:** Edges, floral motifs and fine lines are refined; excess metal or adhesive is removed. [VERIFIED]  \n**Materials:** Completed plate  \n**Tools:** Chisels; files/hand tools  \n**Technique:** Detailing  \n**Approximate time:** Not specified  \n**Important conditions:** Avoid scratching polished surfaces.  \n**Common problems:** Uncontrolled tool marks remain visible.  \n**Craftsperson skill:** Fine finishing control.  \n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_022",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 13: Clean and polish",
+      "content": "**Explanation:** The completed plate is washed/cleaned using a mixture involving tamarind, soapnut and coal powder to restore shine and lustre. [VERIFIED]  \n**Materials:** Tamarind; soapnut; coal powder  \n**Tools:** Coir brush; water  \n**Technique:** Cleaning/polishing  \n**Approximate time:** Not specified  \n**Important conditions:** Clean without damaging delicate relief edges.  \n**Common problems:** Residue or uneven cleaning leaves patches.  \n**Craftsperson skill:** Finishing judgement.  \n**Source:** S2,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_023",
+      "craft_id": "thanjavur_art_plate",
+      "title": "8. StepbyStep Manufacturing - Step 14: Dry and inspect",
+      "content": "**Explanation:** The cleaned plate is dried and checked for finish, alignment, relief integrity and shine. [VERIFIED]  \n**Materials:** Finished plate  \n**Tools:** Drying area; visual inspection  \n**Technique:** Final QC  \n**Approximate time:** Not specified  \n**Important conditions:** Surface should be clean and dry.  \n**Common problems:** Water/residue can dull the finish.  \n**Craftsperson skill:** Experienced final inspection.  \n**Source:** S2,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_024",
+      "craft_id": "thanjavur_art_plate",
+      "title": "9. Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Three-metal construction | Brass base with embossed copper and silver is the defining combination in the NID craft documentation. | S3,S5 |\n| Repoussé-like embossing | Thin metal sheets are beaten over moulds to produce raised figures and motifs. | S2,S3 |\n| Punch engraving | Hammer and chisels/punches create grooves and linework on the base. | S2,S4 |\n| Lac/asphalt bedding | Heat-softened lac/asphalt fixes the plate firmly during engraving. | S2,S4 |\n| Relief back-filling | Natural glue or a documented filler supports the backs of thin relief sheets. | S2,S3 |\n| Concentric composition | Circular plate design uses central disc, surrounding rings and outer repeated motifs. | S6,S7 |\n| Traditional metal cleaning | Tamarind, soapnut and coal powder are used to clean and restore lustre. | S2,S4 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_025",
+      "craft_id": "thanjavur_art_plate",
+      "title": "10. Design Characteristics",
+      "content": "- Circular plate.\n- Brass base.\n- Copper and silver raised relief.\n- Central deity disc.\n- Concentric decorative rings.\n- Floral motifs.\n- Hindu mythological motifs.\n- Designs influenced by Thanjavur's temple/cultural environment. [S3,S6]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_026",
+      "craft_id": "thanjavur_art_plate",
+      "title": "11. Common Mistakes",
+      "content": "No authoritative standardized defect catalogue was found. Evidence-supported process risks include:\n- Uneven base shaping → poor circular symmetry.\n- Unstable lac/asphalt fixing → movement during engraving.\n- Over-deep engraving → damage to thin sheet.\n- Uneven embossing → distorted relief.\n- Poor relief back-filling → dents or weak motifs.\n- Misaligned copper/silver components → visible design errors.\n- Inconsistent bead dimensions → irregular decoration.\n- Aggressive cleaning → surface/relief damage.\n\nThese are production risks derived from documented methods, not an official defect standard.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_027",
+      "craft_id": "thanjavur_art_plate",
+      "title": "12. Cultural Significance",
+      "content": "Thanjavur Art Plate represents a specialized combination of **metal shaping, engraving, embossing, relief construction and decorative finishing**.\n\nThe central imagery commonly includes Hindu deities such as Nataraja, Saraswati, Ashta Lakshmi and Ganesha, with floral designs around them. [S3]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_028",
+      "craft_id": "thanjavur_art_plate",
+      "title": "13. Traditional & Modern Uses",
+      "content": "### Traditional\n- Gift items\n- Souvenirs\n- Decorative objects\n\n### Modern / related products\nNID documentation records related products including:\n- wall decorations,\n- wall clocks,\n- keychains,\n- paperweights,\n- bowls,\n- boxes,\n- corporate logos and emblems. [S3,S6]\n\n**Important:** A product made using the same technique is not automatically a GI Thanjavur Art Plate.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_029",
+      "craft_id": "thanjavur_art_plate",
+      "title": "14. Artisan Knowledge",
+      "content": "D'Source describes the craft historically as being practiced by **Vishwakarma/goldsmith families** in Thanjavur and as a cottage industry. This is a source-specific community description and should not be encoded as an exclusive legal requirement for practicing the craft. [S5]\n\nThe GI record should be used for authorized-user/provenance information rather than assuming every Thanjavur metalworker is GI-authorized.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_030",
+      "craft_id": "thanjavur_art_plate",
+      "title": "15. Current Status",
+      "content": "- IP India public page: Registered, but displayed validity ended **25-07-2026**. [S1]\n- Government craft materials continue to recognize Thanjavur Art Plate as a GI craft. [S9,S10]\n- No reliable official 2026 artisan census was found.\n- Thanjavur tourism continues to present it as a GI heritage craft. [S8]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_031",
+      "craft_id": "thanjavur_art_plate",
+      "title": "16. Media Research",
+      "content": "### Recommended resources\n- D'Source/NID — Art Plate Making.\n- D'Source/NID — Tools and Raw Materials.\n- D'Source/NID — Art Plate gallery.\n- Thanjavur Tourism — GI Products.\n- Wikimedia Commons — verify individual file licences before reuse.\n\nThe D'Source gallery is especially useful for KalaSetu because it visually documents **plate shaping, charcoal/lac fixing, engraving, bead fixing, copper embossing, silver fixing and final cleaning**. [S7]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_032",
+      "craft_id": "thanjavur_art_plate",
+      "title": "17. References",
+      "content": "- **[S1] Quality A — GI Registry — Thanjavur Art Plate, Application 63** — Intellectual Property India, Government of India — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/63\n- **[S2] Quality A — Thanjavur Art Plate — Making Process** — D'Source / National Institute of Design — https://www.dsource.in/resource/art-plate/making-process\n- **[S3] Quality A — Art Plate Making — Thanjavur, Tamil Nadu — Making Process** — D'Source / National Institute of Design — https://www.dsource.in/resource/art-plate-making-thanjavur-tamil-nadu/making-process\n- **[S4] Quality A — Art Plate — Tools and Raw Materials** — D'Source / National Institute of Design — https://www.dsource.in/resource/art-plate/tools-and-raw-materials\n- **[S5] Quality A — Art Plate — Introduction** — D'Source / National Institute of Design — https://www.dsource.in/resource/art-plate/introduction\n- **[S6] Quality A — Art Plate — Products** — D'Source / National Institute of Design — https://www.dsource.in/resource/art-plate/products\n- **[S7] Quality A — Art Plate — Design Gallery** — D'Source / National Institute of Design — https://www.dsource.in/gallery/art-plate-making\n- **[S8] Quality A — GI Products — Thanjavur Art Plate** — Thanjavur Tourism Promotion Council — https://thanjavurtourism.org/gi-products/\n- **[S9] Quality A — Poompuhar GI / Handicraft information** — Tamil Nadu Handicrafts Development Corporation — https://tnhdc.poompuhar.com/welcome/GI\n- **[S10] Quality A — Registered GI Handicrafts / Government of India list** — Development Commissioner (Handicrafts) — https://handicrafts.nic.in/pdf/LIST_OF_CRAFT_REGISTRED_UNDER_GEOGRAPHICAL_INDICATION_HANDICRAFTS.pdf",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_033",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - ### GI identity: What is the GI status of Thanjavur Art Plate?",
+      "content": "**Answer:** IP India Application 63 is listed as Registered, Class 14, Certificate 42 dated 24-09-2007. The public page displays validity through 25-07-2026; because the research date is October 2026, current renewal/legal status requires direct verification.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_034",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Materials: What metals define the craft?",
+      "content": "**Answer:** Brass base with copper and silver relief/embellishment is the core documented construction. Bronze is also listed in broader craft descriptions.\n**Source:** S2,S4,S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_035",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Construction: What are the three components?",
+      "content": "**Answer:** D'Source describes three levels/components: the base plate, a circular metal plate carrying primary relief, and secondary relief. Different craftspeople may perform the three stages or one artisan may do all.\n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_036",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Process: What are the major production stages?",
+      "content": "**Answer:** Shaping the brass base → lac/asphalt fixing → engraving → making beads → embossing copper/silver sheets → filling relief backs → fixing relief to base → secondary central relief → cleaning/polishing.\n**Source:** S2,S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_037",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Designs: What motifs are common?",
+      "content": "**Answer:** Hindu deities such as Nataraja, Saraswati, Ashta Lakshmi and Ganesha, along with floral designs and motifs influenced by Thanjavur temple art.\n**Source:** S3,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_038",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - History: Who is credited with introducing the craft?",
+      "content": "**Answer:** NID's institutional introduction credits Raja Serfoji II with encouraging royal artisans to create the metal artifacts. This should be treated as a documented institutional historical account rather than independently proven archival origin.\n**Source:** S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_039",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Community: Which community is associated?",
+      "content": "**Answer:** D'Source says the craft was traditionally practiced by Vishwakarma/goldsmith families in Thanjavur. This is a source-specific community account, not an exclusive legal definition of who can practice the craft.\n**Source:** S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_040",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Uses: What are traditional/current uses?",
+      "content": "**Answer:** Gift/souvenir plates, wall decoration, home/office/hotel décor and wall clocks; related techniques are also used for keychains, paperweights, bowls, boxes, logos and emblems.\n**Source:** S3,S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_041",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Authenticity: How should GI authenticity be handled?",
+      "content": "**Answer:** Style alone does not establish GI provenance. D'Source notes that producers should be legally registered/authorized and use the authorized-user GI logo according to the relevant rules.\n**Source:** S5",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_042",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Current status: Is the GI currently valid?",
+      "content": "**Answer:** The IP India page displays Registered but validity through 25-07-2026. Since October 2026 is after that date, current renewal/legal status must be verified directly. Government handicraft lists still identify Thanjavur Art Plate as a GI craft.\n**Source:** S1,S10",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_043",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Modern products: What else uses the technique?",
+      "content": "**Answer:** NID documents keychains, paperweights, bowls, boxes, corporate logos and emblems using related metal-embossing techniques.\n**Source:** S3",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_044",
+      "craft_id": "thanjavur_art_plate",
+      "title": "18. RAG Knowledge Summary - Sustainability: Is it fully eco-friendly?",
+      "content": "**Answer:** Do not make an absolute claim. The craft uses durable metals but also fuel, lac/asphalt, adhesives and cleaning materials. No lifecycle assessment was found.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_THANJAVUR_ART_PLATE_045",
+      "craft_id": "thanjavur_art_plate",
+      "title": "19. Research Limitations",
+      "content": "1. Current legal GI status requires direct renewal verification.\n2. No reliable 2026 artisan/workforce census.\n3. Exact sheet thicknesses, alloy percentages and workshop temperatures were not established.\n4. Serfoji II origin claim is an institutional craft-history narrative.\n5. No lifecycle assessment supports absolute sustainability claims.\n6. Modern products using the same metalwork technique are not automatically GI products.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Thanjavur Art Plate Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "craft_name": "Thanjavur Art Plate",
+        "category": "Metal Craft",
+        "language": "English",
+        "section_index": 45
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 45,
+    "craft": "thanjavur_art_plate",
+    "craft_name": "Thanjavur Art Plate",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "thanjavur_art_plate.md",
+    "source_json": "thanjavur_art_plate.json",
+    "notes": "Generated from real craft research files"
+  }
+}

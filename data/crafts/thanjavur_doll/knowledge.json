@@ -1,0 +1,46 @@
+{
+  "craft_id": "thanjavur_doll",
+  "craft_name": "Thanjavur Doll",
+  "alternate_names": ["Thanjavur Bommai", "Thalayatti Bommai"],
+  "state": "Tamil Nadu",
+  "district": "Thanjavur",
+  "category": "Traditional Toy",
+  "subcategory": "Decorative Art",
+  "gi_status": "Geographical Indication Recognized",
+  "description": "Traditional bobblehead doll from Thanjavur with continuous bobbing motion",
+  "materials": [
+    "Plaster of Paris",
+    "Papier-mâché",
+    "Clay mixture",
+    "Terracotta",
+    "Natural colors",
+    "Chemical dyes",
+    "Weights or stones",
+    "Cotton cloth",
+    "Gold leaf"
+  ],
+  "tools": [
+    "Molding tools",
+    "Painting brushes",
+    "Mixing containers",
+    "Drying racks"
+  ],
+  "key_features": [
+    "Continuous bobbing motion",
+    "Weighted base mechanism",
+    "Traditional South Indian designs",
+    "Hand-painted details",
+    "Self-righting mechanism"
+  ],
+  "common_themes": [
+    "Deities (Ganesha, Lakshmi, Murugan)",
+    "Classical dancers",
+    "Royal figures",
+    "Musicians",
+    "Bridal pairs"
+  ],
+  "historical_period": "17th-18th century onwards (Maratha period)",
+  "artisan_community": "Traditional families in Thanjavur district",
+  "data_source": "public_reference",
+  "created_at": "2026-10-07"
+}

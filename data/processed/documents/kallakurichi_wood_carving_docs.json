@@ -1,0 +1,842 @@
+{
+  "documents": [
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_001",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "Kallakurichi Wood Carving — AI Traditional Craft Knowledge Base - Introduction",
+      "content": "**Craft 12 in the KalaSetu sequence**  \n**Category:** Wood Carving  \n**Research date:** 05 October 2026",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 1
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_002",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "Evidence labels",
+      "content": "- **[A] Official/primary:** GI Registry, Government of India, Government of Tamil Nadu.\n- **[B] Institutional/comparable:** NID/D'Source.\n- **[LIMITATION]** Evidence insufficient for a hard claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 2
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_003",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "1. GI Identity",
+      "content": "- GI: **Kallakurichi Wood Carving**\n- Application: **431**\n- Status: **Registered**\n- Applicant: **Tamilnadu Handicrafts Development Corporation Ltd (Poompuhar), Government of Tamil Nadu**\n- Filing: **05-07-2013**\n- Class: **20**\n- Goods: **Handicraft**\n- Geographical area: **Tamil Nadu**\n- Certificate: **374**\n- Certificate date: **14-09-2021**\n- Public validity: **04-07-2033**\n- Renewal documents visible: **28-09-2022** and **13-09-2023**. [S1]\n\nThe current GI record therefore provides a clear registered status and a validity date extending into 2033. [S1]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 3
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_004",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "2. Geography",
+      "content": "Kallakurichi, Tamil Nadu, is the named traditional centre; the GI geographical area is Tamil Nadu. [S1,S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 4
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_005",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "3. History & Heritage",
+      "content": "The Government of India describes Kallakurichi as well known for traditional wood carving and emphasizes its role in preserving regional cultural heritage through transmission of methods and designs to the next generation. [S2]\n\n### Historical caution\nThe reviewed official craft page does **not** provide a detailed founding dynasty, exact origin century or named founder. KalaSetu therefore does not invent one.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "history",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 5
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_006",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "4. Primary Material",
+      "content": "The Government of India identifies **Indian Coral tree (Pangara) wood** as the primary raw material, valued for its strength and workability. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 6
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_007",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "5. Materials",
+      "content": "| Material | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Indian Coral tree / Pangara wood | Government craft page identifies this as the primary raw material because of strength and workability. | Core Kallakurichi material | S2 |\n| Non-toxic paints | Used for colouring/finishing carved pieces in the Government craft description. | Documented finishing material | S2 |\n| Wooden block/log | Selected according to required idol/product size. | Base material | S2 |\n| Paper design/drawing | Government craft process says a paper drawing of the artifact is created before transfer to wood. | Design reference | S2 |\n| Sandpaper | Used in comparable South Indian NID wood-carving processes to smooth the carved surface; Kallakurichi government page does not specify it explicitly. | Comparable process — not Kallakurichi-specific | S7,S8 |\n\n\n**Important:** Sandpaper is included only as **comparable NID South Indian wood-carving process evidence**, not as a Kallakurichi-specific official specification.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 7
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_008",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "6. Tools",
+      "content": "| Tool | Purpose | Evidence | Source |\n| --- | --- | --- | --- |\n| Carving knives | Cut and shape wood by hand. | Primary carving tool | S2 |\n| Chisels | Remove wood and create carved forms/details. | Primary carving tool | S2 |\n| Gouges | Create concave cuts and detailed carved surfaces. | Primary carving tool | S2 |\n| Brushes | Apply colour/paint and detail finishes. | Finishing | S2 |\n| Hammer/mallet | Used in comparable NID South Indian wood-carving processes to drive chisels. | Comparable process — not Kallakurichi-specific | S7,S8 |\n| Pencil/marking tools | Transfer/refine design outlines on wood in comparable NID process documentation. | Comparable process — not Kallakurichi-specific | S8 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "tools",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 8
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_009",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "7. Preparation",
+      "content": "1. Decide product/idol size.\n2. Select Pangara wood.\n3. Clean/prepare wood.\n4. Prepare paper design.\n5. Transfer design.\n6. Rough carve.\n7. Shape major forms.\n8. Carve fine details.\n9. Add ornamentation.\n10. Smooth/finish.\n11. Paint.\n12. Inspect.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 9
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_010",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - ### Step 1: Decide the product/idol size",
+      "content": "**Explanation:** The Government of India craft page states that the first decision is the size of the idol to be carved. The same sizing principle can be applied to architectural/decorative products, but the official page specifically says idol. [VERIFIED]  \n**Materials:** Required design/product  \n**Tools:** Measuring tools  \n**Technique:** Size planning  \n**Approximate time:** Not specified  \n**Important conditions:** Final size determines the required wood block dimensions.  \n**Common problems:** Selecting an unsuitable block leads to excessive waste or joins.  \n**Craftsperson skill:** Visualizing the finished form from the required dimensions.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 10
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_011",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 2: Select suitable Pangara wood",
+      "content": "**Explanation:** The Government craft page identifies Indian Coral tree (Pangara) wood as the primary raw material, valued for strength and workability. [VERIFIED]  \n**Materials:** Pangara wood  \n**Tools:** Wood-selection tools  \n**Technique:** Material selection  \n**Approximate time:** Not specified  \n**Important conditions:** Wood should be suitable for carving and the intended scale.  \n**Common problems:** Defects, cracks or unsuitable grain can affect carving.  \n**Craftsperson skill:** Recognizing usable grain and wood condition.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 11
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_012",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 3: Prepare and clean the wood",
+      "content": "**Explanation:** The selected piece is prepared before carving. The official Kallakurichi page says the wood is cleaned before the crafting process begins. [VERIFIED]  \n**Materials:** Wood block  \n**Tools:** Hand tools  \n**Technique:** Wood preparation  \n**Approximate time:** Not specified  \n**Important conditions:** Surface should be ready for accurate marking.  \n**Common problems:** Dirt/rough surfaces interfere with marking and carving.  \n**Craftsperson skill:** Surface preparation.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 12
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_013",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 4: Create the paper drawing",
+      "content": "**Explanation:** A paper drawing of the artifact to be carved is prepared before the design is transferred to the wood. [VERIFIED]  \n**Materials:** Paper; design reference  \n**Tools:** Drawing tools  \n**Technique:** Design planning  \n**Approximate time:** Not specified  \n**Important conditions:** The drawing must represent the required proportions.  \n**Common problems:** Incorrect proportions are transferred into the carving.  \n**Craftsperson skill:** Traditional design drawing and proportion control.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 13
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_014",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 5: Transfer design to wood",
+      "content": "**Explanation:** The drawing is transferred onto the wood surface. [VERIFIED]  \n**Materials:** Wood; paper drawing  \n**Tools:** Marking tools  \n**Technique:** Layout/transfer  \n**Approximate time:** Not specified  \n**Important conditions:** Maintain the original proportions and orientation.  \n**Common problems:** Misalignment can affect symmetry.  \n**Craftsperson skill:** Accurate transfer of the design.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 14
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_015",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 6: Rough carving",
+      "content": "**Explanation:** Metal tools are used to remove unwanted wood and establish the broad form. The official page describes meticulous hand carving; NID's comparable South Indian documentation shows the general progression from larger to smaller chisels. [VERIFIED + COMPARABLE PROCESS]  \n**Materials:** Wood block  \n**Tools:** Chisels; carving knives; gouges; hammer/mallet  \n**Technique:** Rough carving  \n**Approximate time:** Not specified  \n**Important conditions:** Remove material gradually; retain enough wood for later detailing.  \n**Common problems:** Over-carving can permanently destroy required forms.  \n**Craftsperson skill:** Tool control and spatial understanding.  \n**Source:** S2,S7,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 15
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_016",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 7: Shape major forms",
+      "content": "**Explanation:** The carved mass is refined into the main figure/architectural form before fine ornamentation. [PROCESS INFERENCE FROM DOCUMENTED CARVING SEQUENCE]  \n**Materials:** Partially carved wood  \n**Tools:** Chisels; gouges  \n**Technique:** Form shaping  \n**Approximate time:** Not specified  \n**Important conditions:** Maintain symmetry and structural strength.  \n**Common problems:** Uneven massing creates proportion problems.  \n**Craftsperson skill:** Three-dimensional form judgement.  \n**Source:** S2,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 16
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_017",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 8: Carve fine details",
+      "content": "**Explanation:** Fine carving brings facial features, ornaments, clothing and other design elements to life. [VERIFIED GENERAL; specific motifs vary by product]  \n**Materials:** Wood  \n**Tools:** Fine chisels; gouges; knives  \n**Technique:** Detail carving  \n**Approximate time:** Not specified  \n**Important conditions:** Work progressively with smaller tools and controlled cuts.  \n**Common problems:** Broken edges or incorrect facial/ornamental proportions.  \n**Craftsperson skill:** Fine hand-carving skill.  \n**Source:** S2,S7",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 17
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_018",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 9: Create ornamentation",
+      "content": "**Explanation:** Traditional styles are used for ornamentation; government documentation emphasizes intricate patterns and figures. Common religious subjects include Lakshmi, Saraswati and Ganesha. [VERIFIED]  \n**Materials:** Wood  \n**Tools:** Chisels; gouges  \n**Technique:** Ornamental carving  \n**Approximate time:** Not specified  \n**Important conditions:** Motifs should remain consistent with the chosen traditional design.  \n**Common problems:** Uneven repetition or shallow/deep cuts reduce clarity.  \n**Craftsperson skill:** Motif memory and precision.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 18
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_019",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 10: Smooth carved surface",
+      "content": "**Explanation:** The completed carving is smoothed/finished. NID documentation for comparable Tamil wood carving uses sandpaper before polishing/painting; this should not be encoded as a Kallakurichi-specific mandated tool. [COMPARABLE]  \n**Materials:** Carved wood  \n**Tools:** Sandpaper/files where appropriate  \n**Technique:** Surface finishing  \n**Approximate time:** Not specified  \n**Important conditions:** Avoid rounding away crisp details.  \n**Common problems:** Over-sanding can soften carved edges.  \n**Craftsperson skill:** Finishing judgement.  \n**Source:** S7,S8",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 19
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_020",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 11: Paint and colour",
+      "content": "**Explanation:** The Government Kallakurichi craft page states that non-toxic paints are used for colouring, producing vibrant finishes. [VERIFIED]  \n**Materials:** Non-toxic paint  \n**Tools:** Brushes  \n**Technique:** Painting  \n**Approximate time:** Not specified  \n**Important conditions:** Colour should follow the intended traditional/decorative scheme.  \n**Common problems:** Uneven coating or paint overrun can obscure details.  \n**Craftsperson skill:** Fine brush control and colour application.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 20
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_021",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "8. StepbyStep Manufacturing - Step 12: Final inspection",
+      "content": "**Explanation:** The finished object is visually inspected for carving clarity, symmetry, colour and overall finish. [INFERRED PROCESS QC]  \n**Materials:** Finished carving  \n**Tools:** Visual inspection  \n**Technique:** Quality control  \n**Approximate time:** Not specified  \n**Important conditions:** Inspection should happen under good light and from multiple angles.  \n**Common problems:** Small carving/paint defects may be missed.  \n**Craftsperson skill:** Experienced craft judgement.  \n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 21
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_022",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "9. Signature Techniques",
+      "content": "| Technique | Description | Source |\n| --- | --- | --- |\n| Hand carving | The official craft description emphasizes meticulous hand carving with metal tools. | S2 |\n| Progressive carving | Comparable NID South Indian processes move from larger tools/rough carving to smaller tools and fine details. | S7,S8 |\n| Religious/iconographic carving | Government documentation identifies Indian deities such as Lakshmi, Saraswati and Ganesha as frequent subjects. | S2 |\n| Ornamental carving | Traditional ornamentation and detailed decorative patterns are a core visual feature. | S2 |\n| Hand painting | Non-toxic paints are used to add rich colour and decorative finish. | S2 |",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 22
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_023",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "10. Design & Iconography",
+      "content": "The Government craft page identifies:\n- Goddess Lakshmi\n- Goddess Saraswati\n- Ganesha/Vinayaka\n- Traditional ornamentation\n- Architectural/decorative elements\n\nDocumented products include architectural elements, doors, decorative panels, furniture and sculptures. [S2]\n\nThe government page states that many religious carvings are approximately **1–5 feet high**. This is a source-specific typical range, not a universal size limit. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 23
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_024",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "11. Common Production Risks",
+      "content": "No official defect catalogue was found. Process-derived risks include:\n- Selecting unsuitable/defective wood.\n- Incorrect design transfer.\n- Removing too much material during rough carving.\n- Loss of symmetry.\n- Broken delicate details.\n- Over-sanding that softens crisp carving.\n- Paint covering fine details.\n- Incorrect proportions in faces/figures.\n\nThese are production risks, not an official defect standard.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 24
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_025",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "12. Cultural Significance",
+      "content": "Kallakurichi Wood Carving is documented as a traditional regional craft whose continuity depends on **transferring carving knowledge and designs to the next generation**. The combination of hand carving, traditional iconography and detailed ornamentation gives it both religious and decorative significance. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 25
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_026",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "13. Traditional & Modern Uses",
+      "content": "### Traditional/documented\n- Religious sculptures\n- Temple/decorative elements\n- Doors\n- Architectural components\n- Decorative panels\n\n### Modern/documented\n- Furniture\n- Sculptures\n- Decorative objects\n- Architectural elements and panels. [S2]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "cultural_significance",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 26
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_027",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "14. Artisan Knowledge",
+      "content": "The government source emphasizes meticulous hand carving, detailed design work and knowledge transfer.\n\nThe GI authorized-user list contains multiple entries associated with Kallakurichi. These entries establish GI-user records but should **not** be treated as a 2026 artisan census. [S6]",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 27
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_028",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "15. Current Status",
+      "content": "- GI Registry: **Registered**\n- Validity displayed through **04-07-2033**\n- Renewal documents visible from **2022 and 2023**. [S1]\n- Tamil Nadu Handicrafts Development Corporation lists Kallakurichi Wood Carving among its GI crafts. [S3]\n- Government of Tamil Nadu policy documents also list the craft among GI handicrafts released in 2021. [S4]\n- No reliable 2026 artisan/workforce census found.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 28
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_029",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "16. Authenticity Warning",
+      "content": "A carved wooden idol or panel that visually resembles Kallakurichi carving should **not automatically be classified as GI Kallakurichi Wood Carving**.\n\nKalaSetu should distinguish:\n1. documented Kallakurichi craft tradition,\n2. geographical provenance,\n3. GI registration,\n4. authorized-user status,\n5. generic South Indian wood carving.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 29
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_030",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "17. Media Research",
+      "content": "Recommended:\n- Government of India Development Commissioner (Handicrafts) craft page.\n- Poompuhar GI craft page.\n- IP India GI record.\n- Government GI/registered lists.\n\nNID/D'Source material on other South Indian wood-carving traditions can help explain general carving mechanics, but it is explicitly labelled **comparative evidence** rather than Kallakurichi-specific evidence.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 30
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_031",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "18. References",
+      "content": "- **[S1] Quality A — GI Registry — Kallakurichi Wood Carving, Application 431** — Intellectual Property India, Government of India — https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/431\n- **[S2] Quality A — Kallakurichi Wood Carving — Craft Page** — Office of the Development Commissioner (Handicrafts), Government of India — https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Wood/Wood_carving/Kallakurichi_Wood_Carving/KallakurichiWoodWebPage.html\n- **[S3] Quality A — GI Crafts — Kallakurichi Wood Carving** — Tamil Nadu Handicrafts Development Corporation (Poompuhar) — https://tnhdc.poompuhar.com/welcome/GI\n- **[S4] Quality A — Handlooms, Handicrafts, Textiles Policy Document** — Government of Tamil Nadu — https://tnhandlooms.tn.gov.in/english/pdf/policy-1.pdf\n- **[S5] Quality A — State-wise Registered GI list** — Intellectual Property India, Government of India — https://ipindia.gov.in/writereaddata/Portal/Images/pdf/State_wise_Registered_GI_of_India_26_07_2024.pdf\n- **[S6] Quality A — GI Authorized User list — Kallakurichi Wood Carving** — Intellectual Property India — https://www.ipindia.gov.in/storage/uploads/pages/pdfs/rqi08IS0epaFxGLhfC2uAEn7xPNqEaCFRVzJyKOO.pdf\n- **[S7] Quality B — Wood Carving — Madurai, Tamil Nadu — Making Process** — D'Source / National Institute of Design — https://www.dsource.in/resource/wood-carving-madurai-tamil-nadu/making-process\n- **[S8] Quality B — Karaikudi Wood Carvings — Making Process** — D'Source / National Institute of Design — https://www.dsource.in/resource/karaikudi-wood-carvings/making-process",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 31
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_032",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - ### GI identity: What is the GI registration for Kallakurichi Wood Carving?",
+      "content": "**Answer:** GI Application 431; Registered; applicant Tamilnadu Handicrafts Development Corporation Ltd (Poompuhar), Government of Tamil Nadu; filed 05-07-2013; Class 20; goods Handicraft; GI area Tamil Nadu; Certificate 374 dated 14-09-2021.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 32
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_033",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - GI validity: Is the GI currently valid?",
+      "content": "**Answer:** The current IP India page displays Registered and validity through 04-07-2033. The record also shows renewal documents dated 28-09-2022 and 13-09-2023.\n**Source:** S1",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 33
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_034",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - GI history: When was the GI obtained?",
+      "content": "**Answer:** Application filed in 2013; certificate issued 14-09-2021. Tamil Nadu Handicrafts Development Corporation states that the certificate was released in 2021 along with Kallakurichi Wood Carving and other newly GI-registered Tamil Nadu handicrafts.\n**Source:** S1,S3,S4",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 34
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_035",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Location: Where is the craft associated?",
+      "content": "**Answer:** Kallakurichi, Tamil Nadu. The GI geographical area is Tamil Nadu; the government craft page identifies Kallakurichi as the traditional location.\n**Source:** S1,S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "location",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 35
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_036",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Wood: What wood is used?",
+      "content": "**Answer:** The Government of India craft page identifies Indian Coral tree (Pangara) as the primary raw material, valued for strength and workability.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 36
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_037",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Process: What is the documented basic process?",
+      "content": "**Answer:** Decide size → select and prepare wood → create paper drawing → transfer design to wood → hand carve with metal tools → create fine details → paint/finish.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "techniques",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 37
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_038",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Subjects: What figures are commonly carved?",
+      "content": "**Answer:** Government documentation identifies Indian deities including Goddess Lakshmi, Saraswati and Ganesha/Vinayaka. Product range also includes architectural and decorative carving.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 38
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_039",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Products: What does the craft produce?",
+      "content": "**Answer:** Architectural elements, doors, decorative panels, furniture and sculptures are documented by the Government of India.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 39
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_040",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Scale: How large are typical religious carvings?",
+      "content": "**Answer:** The Government craft page states that carvings typically measure between one and five feet in height and are primarily drawn from the Indian pantheon. This is a government craft-page description, not a universal size limit.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 40
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_041",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Artisan knowledge: What makes the skill distinctive?",
+      "content": "**Answer:** The government source emphasizes meticulous hand carving, fine detail, traditional ornamentation and transfer of knowledge to the next generation.\n**Source:** S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "artisans",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 41
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_042",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Authorized users: Does the GI registry list authorized users?",
+      "content": "**Answer:** Yes. The IP India authorized-user list includes multiple Kallakurichi addresses and applicants, including G. Kuppulashmi, Kolanji, Keerthana and others in the public list reviewed. These entries are not treated as a current workforce census.\n**Source:** S6",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 42
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_043",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Current workforce: How many Kallakurichi wood carvers are active in 2026?",
+      "content": "**Answer:** No reliable 2026 official workforce census was found in the reviewed sources.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "materials",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 43
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_044",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Authenticity: Does any carved wooden idol qualify as Kallakurichi Wood Carving GI?",
+      "content": "**Answer:** No. Visual similarity alone does not establish GI provenance. KalaSetu should separate the documented GI craft, geographical provenance and authorized-user status from generic South Indian wood carving.\n**Source:** S1,S2",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "overview",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 44
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_045",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "19. RAG Knowledge Summary - Sustainability: Is Pangara automatically sustainable?",
+      "content": "**Answer:** Do not make an absolute sustainability claim. The craft source identifies the wood but provides no lifecycle, forestry or harvesting assessment.\n**Source:** Research limitation",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 45
+      }
+    },
+    {
+      "document_id": "DOC_KALLAKURICHI_WOOD_CARVING_046",
+      "craft_id": "kallakurichi_wood_carving",
+      "title": "20. Research Limitations",
+      "content": "1. No detailed founder/origin chronology was found in the reviewed official Kallakurichi craft page.\n2. No reliable 2026 artisan/workforce census.\n3. Some tool/process details from NID are comparable South Indian evidence, not Kallakurichi-specific.\n4. Exact seasoning duration, tool dimensions, carving times and paint recipes were not established.\n5. No lifecycle/forestry assessment supports an absolute sustainability claim.",
+      "source_type": "tamil_nadu_craft_research",
+      "source_name": "Kallakurichi Wood Carving Research Dossier",
+      "source_url": null,
+      "metadata": {
+        "topic": "general",
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "craft_name": "Kallakurichi Wood Carving",
+        "category": "Wood Craft",
+        "language": "English",
+        "section_index": 46
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 46,
+    "craft": "kallakurichi_wood_carving",
+    "craft_name": "Kallakurichi Wood Carving",
+    "purpose": "RAG-ready knowledge documents",
+    "created_at": "2026-10-14",
+    "source_markdown": "kallakurichi_wood_carving.md",
+    "source_json": "kallakurichi_wood_carving.json",
+    "notes": "Generated from real craft research files"
+  }
+}

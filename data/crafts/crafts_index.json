@@ -1,0 +1,165 @@
+{
+  "crafts": [
+    {
+      "craft_id": "thanjavur_doll",
+      "craft_name": "Thanjavur Doll",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Traditional Toy",
+      "description": "Traditional dancing dolls with a unique bobbing motion",
+      "directory": "thanjavur_doll"
+    },
+    {
+      "craft_id": "arumbavur_wood_carving",
+      "craft_name": "Arumbavur Wood Carving",
+      "state": "Tamil Nadu",
+      "district": "Perambalur",
+      "category": "Wood Craft",
+      "description": "Intricate wood carving techniques",
+      "directory": "arumbavur_wood_carving"
+    },
+    {
+      "craft_id": "nachiarkoil_kuthuvilakku",
+      "craft_name": "Nachiarkoil Kuthuvilakku",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Metal Craft",
+      "description": "Traditional lamps made of brass and bronze",
+      "directory": "nachiarkoil_kuthuvilakku"
+    },
+    {
+      "craft_id": "mahabalipuram_stone_sculpture",
+      "craft_name": "Mahabalipuram Stone Sculpture",
+      "state": "Tamil Nadu",
+      "district": "Chengalpattu",
+      "category": "Stone Craft",
+      "description": "Ancient stone carving and sculpture art",
+      "directory": "mahabalipuram_stone_sculpture"
+    },
+    {
+      "craft_id": "pattamadai_pai",
+      "craft_name": "Pattamadai Pai",
+      "state": "Tamil Nadu",
+      "district": "Tirunelveli",
+      "category": "Textile",
+      "description": "Traditional reed mats",
+      "directory": "pattamadai_pai"
+    },
+    {
+      "craft_id": "toda_embroidery",
+      "craft_name": "Toda Embroidery",
+      "state": "Tamil Nadu",
+      "district": "Nilgiris",
+      "category": "Embroidery",
+      "description": "Traditional tribal embroidery",
+      "directory": "toda_embroidery",
+      "research_status": "introductory"
+    },
+    {
+      "craft_id": "thanjavur_painting",
+      "craft_name": "Thanjavur Painting",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Painting",
+      "description": "Classical South Indian painting with gold foil",
+      "directory": "thanjavur_painting"
+    },
+    {
+      "craft_id": "thanjavur_veenai",
+      "craft_name": "Thanjavur Veena",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Musical Instrument",
+      "description": "Traditional stringed musical instrument",
+      "directory": "thanjavur_veena"
+    },
+    {
+      "craft_id": "chettinad_kottan",
+      "craft_name": "Chettinad Kottan",
+      "state": "Tamil Nadu",
+      "district": "Sivaganga",
+      "category": "Basketry",
+      "description": "Traditional Chettinad baskets",
+      "directory": "chettinad_kottan",
+      "research_status": "introductory"
+    },
+    {
+      "craft_id": "madurai_sungudi",
+      "craft_name": "Madurai Sungudi",
+      "state": "Tamil Nadu",
+      "district": "Madurai",
+      "category": "Textile",
+      "description": "Traditional tie-dye textiles",
+      "directory": "madurai_sungudi"
+    },
+    {
+      "craft_id": "bhavani_jamakkalam",
+      "craft_name": "Bhavani Jamakkalam",
+      "state": "Tamil Nadu",
+      "district": "Erode",
+      "category": "Textile",
+      "description": "Traditional floor rugs and mats",
+      "directory": "bhavani_jamakkalam"
+    },
+    {
+      "craft_id": "kallakurichi_wood_carving",
+      "craft_name": "Kallakurichi Wood Carving",
+      "state": "Tamil Nadu",
+      "district": "Kallakurichi",
+      "category": "Wood Craft",
+      "description": "Traditional wood carving art",
+      "directory": "kallakurichi_wood_carving"
+    },
+    {
+      "craft_id": "karuppur_kalamkari",
+      "craft_name": "Karuppur Kalamkari",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Textile",
+      "description": "Hand-painted textiles with natural dyes",
+      "directory": "karuppur_kalamkari"
+    },
+    {
+      "craft_id": "temple_jewellery_nagercoil",
+      "craft_name": "Temple Jewellery of Nagercoil",
+      "state": "Tamil Nadu",
+      "district": "Kanyakumari",
+      "category": "Jewelry",
+      "description": "Traditional temple jewelry",
+      "directory": "temple_jewellery_nagercoil"
+    },
+    {
+      "craft_id": "thanjavur_netti_works",
+      "craft_name": "Thanjavur Netti Works",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Pith / Plant-fibre handicraft",
+      "description": "Traditional craft made from lightweight plant pith (Netti).",
+      "directory": "thanjavur_netti_works"
+    },
+    {
+      "craft_id": "thanjavur_art_plate",
+      "craft_name": "Thanjavur Art Plate",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "category": "Metal Craft",
+      "description": "Traditional decorative brass plates",
+      "directory": "thanjavur_art_plate"
+    }
+  ],
+  "metadata": {
+    "total_crafts": 16,
+    "original_15_crafts": 15,
+    "additional_crafts": 1,
+    "missing_data": [],
+    "state": "Tamil Nadu",
+    "data_type": "tamil_nadu_traditional_crafts",
+    "created_at": "2026-10-07",
+    "updated_at": "2026-10-14",
+    "notes": "16 indexed crafts: 14 original detailed dossiers plus 2 newly added introductory source-backed records; full dossiers for those two remain pending.",
+    "introductory_data": [
+      "toda_embroidery",
+      "chettinad_kottan"
+    ]
+  }
+}

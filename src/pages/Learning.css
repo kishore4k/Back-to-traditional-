@@ -1,0 +1,132 @@
+.learning-page {
+  min-height: 100vh;
+  padding: 3rem 0;
+}
+
+.learning-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.learning-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 1rem 0;
+}
+
+.learning-subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.learning-content {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.learning-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.learning-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 1rem 0;
+}
+
+.learning-card p {
+  color: #4b5563;
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+  font-size: 1.05rem;
+}
+
+.learning-card p:last-child {
+  margin-bottom: 0;
+}
+
+.learning-card ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #4b5563;
+  line-height: 1.9;
+}
+
+.learning-card li {
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.learning-button {
+  display: inline-block;
+  background: #1f2937;
+  color: #ffffff;
+  padding: 0.875rem 2rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.learning-button:hover {
+  background: #374151;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .learning-page {
+    padding: 2rem 0;
+  }
+
+  .learning-title {
+    font-size: 2rem;
+  }
+
+  .learning-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .learning-title {
+    color: #f9fafb;
+  }
+
+  .learning-subtitle {
+    color: #9ca3af;
+  }
+
+  .learning-card {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .learning-card h2 {
+    color: #f9fafb;
+  }
+
+  .learning-card p,
+  .learning-card ul {
+    color: #d1d5db;
+  }
+
+  .learning-button {
+    background: #f9fafb;
+    color: #1f2937;
+  }
+
+  .learning-button:hover {
+    background: #e5e7eb;
+  }
+}

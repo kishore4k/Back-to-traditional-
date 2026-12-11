@@ -1,0 +1,531 @@
+{
+  "craft_id": "madurai_sungudi",
+  "craft_number": 10,
+  "craft_name": "Madurai Sungudi",
+  "aliases": [
+    "Madurai Sungudi",
+    "Madurai Sungudi Sari",
+    "Madurai Sungadi",
+    "Sungudi Sari"
+  ],
+  "category": "Textile / Tie-and-Dye",
+  "research_date": "2026-10-05",
+  "gi": {
+    "application_number": 21,
+    "status_as_displayed": "Registered",
+    "applicant": "Department of Handlooms and Textiles",
+    "filing_date": "2005-01-24",
+    "class": "24 & 25",
+    "goods": "Handicraft",
+    "geographical_area": "Tamil Nadu",
+    "journal_number": 7,
+    "availability_date": "2005-09-07",
+    "certificate_number": 16,
+    "certificate_date": "2005-12-12",
+    "displayed_valid_upto": "2025-01-23",
+    "renewal_notice_visible": "2024-11-26",
+    "current_legal_status_assessment": "Current renewal/legal status requires direct verification as of October 2026."
+  },
+  "location": {
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "gi_area": "Tamil Nadu"
+  },
+  "history": "Government craft documentation says Madurai Sungadi was introduced by the Saurashtrian community, skilled weavers and dyers who migrated from Gujarat to southern India. NID describes a 16th-century migration of weavers from Gujarat and says the migrants were known as Patnulkarans. These are institutional historical accounts; they should not be treated as a complete archival genealogy.",
+  "history_caution": "The migration/origin narrative is documented by government/NID craft sources, but the exact chronology and first-maker story should be presented as historical tradition/source account rather than absolute fact.",
+  "materials": [
+    [
+      "Unbleached cotton fabric",
+      "Base textile for the documented tie-and-dye process.",
+      "Core",
+      "S2,S4,S5"
+    ],
+    [
+      "Cotton yarn",
+      "GI compendium records 80s yarn for warp and 100s yarn for weft.",
+      "Documented GI-compendium specification",
+      "S3"
+    ],
+    [
+      "Cotton tying thread",
+      "Tightly binds selected points so dye cannot reach the protected area.",
+      "Core",
+      "S4,S5"
+    ],
+    [
+      "Natural dyes",
+      "Traditional/natural dyeing is documented; Government page gives indigo and madder as examples.",
+      "Traditional/verified source claim",
+      "S2,S5"
+    ],
+    [
+      "Azo-free chemical dyes",
+      "Government craft page records modern dyeing adaptation using azo-free chemical dyes.",
+      "Modern documented option",
+      "S2"
+    ],
+    [
+      "Soap / soap-nut powder",
+      "Prepares and washes fabric during dyeing; soap-nut powder is explicitly documented by NID.",
+      "Process material",
+      "S2,S4,S5"
+    ],
+    [
+      "Water",
+      "Soaking, washing, dye bath and cooling.",
+      "Essential process material",
+      "S4"
+    ],
+    [
+      "Colour-retaining agent",
+      "NID process states 200 ml is added after dye bath reaches 70–80°C, but does not identify its chemical composition.",
+      "Process-specific; composition unknown",
+      "S4"
+    ]
+  ],
+  "tools": [
+    [
+      "Scale / measuring tape",
+      "Measures fabric and locates design points.",
+      "Layout",
+      "S5"
+    ],
+    [
+      "Marker",
+      "Marks the points to be tied.",
+      "Layout",
+      "S5"
+    ],
+    [
+      "Thread",
+      "Forms resist knots around selected points.",
+      "Resist formation",
+      "S5"
+    ],
+    [
+      "Dyeing vat/tub",
+      "Holds dye bath.",
+      "Dyeing",
+      "S2,S5"
+    ],
+    [
+      "Stove",
+      "Heats dye bath.",
+      "Dyeing",
+      "S5"
+    ],
+    [
+      "Thermometer",
+      "Measures dye-bath temperature.",
+      "Process control",
+      "S5"
+    ],
+    [
+      "Rubber gloves",
+      "Protect hands from heat and dye.",
+      "Safety",
+      "S5"
+    ],
+    [
+      "Hands/fingernails",
+      "Craftsperson pinches/holds a point before winding thread tightly around it.",
+      "Manual tie technique",
+      "S4"
+    ]
+  ],
+  "preparation": [
+    "Prepare cotton sari/fabric.",
+    "Measure and mark the dotted design.",
+    "Pinch selected points.",
+    "Tie each point tightly with thread.",
+    "Inspect tied knots.",
+    "Pre-soak in water.",
+    "Wash/prepare with soap or soap-nut.",
+    "Prepare dye bath.",
+    "Immerse and heat.",
+    "Cool and wash.",
+    "Dry in shade.",
+    "Untie knots.",
+    "Inspect finished fabric."
+  ],
+  "manufacturing_steps": [
+    {
+      "step": 1,
+      "name": "Prepare woven sari/fabric",
+      "detailed_explanation": "The documented process begins with woven sari fabric being brought in for tie-and-dye. Government GI material identifies Madurai Sungudi as a cotton textile and records 80s/100s yarn for warp/weft. [VERIFIED]",
+      "materials": "Cotton sari/fabric",
+      "tools": "Scale; measuring tape",
+      "technique": "Fabric preparation",
+      "approximate_time": "Not specified",
+      "important_conditions": "The base must be suitable for even dye penetration.",
+      "common_problems": "Uneven or damaged fabric can affect the final pattern.",
+      "craftsperson_skill": "Selecting suitable fabric and judging fabric condition.",
+      "source": "S3,S4,S5"
+    },
+    {
+      "step": 2,
+      "name": "Mark the design",
+      "detailed_explanation": "The desired pattern is measured and marked on the sari. Points that will become resist dots are identified. [VERIFIED]",
+      "materials": "Fabric",
+      "tools": "Scale; measuring tape; marker",
+      "technique": "Design layout",
+      "approximate_time": "Not specified",
+      "important_conditions": "Spacing and placement determine the visual rhythm of the dot pattern.",
+      "common_problems": "Irregular spacing or misplaced points produce uneven motifs.",
+      "craftsperson_skill": "Accurate measurement and visual planning.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 3,
+      "name": "Pinch selected points",
+      "detailed_explanation": "The artisan holds each marked point using the fingernails/fingers before tying. [VERIFIED]",
+      "materials": "Fabric",
+      "tools": "Hands/fingernails",
+      "technique": "Point selection",
+      "approximate_time": "Not specified",
+      "important_conditions": "The amount of fabric gathered affects dot size and shape.",
+      "common_problems": "Inconsistent pinching creates inconsistent dots.",
+      "craftsperson_skill": "Fine tactile control.",
+      "source": "S4"
+    },
+    {
+      "step": 4,
+      "name": "Tie tightly",
+      "detailed_explanation": "Thread is wound around the gathered point tightly enough to prevent dye from entering. NID estimates the tying stage at about 8–10 days for one sari. [VERIFIED DOCUMENTED TIME]",
+      "materials": "Cotton tying thread",
+      "tools": "Hands",
+      "technique": "Tie-resist formation",
+      "approximate_time": "~8–10 days per sari (NID documentation)",
+      "important_conditions": "The knot must resist dye penetration without damaging the fabric.",
+      "common_problems": "Loose ties allow colour bleeding; overly aggressive tying can distort fabric.",
+      "craftsperson_skill": "Consistent knot tension.",
+      "source": "S4,S5"
+    },
+    {
+      "step": 5,
+      "name": "Inspect tied sari",
+      "detailed_explanation": "The completed knots are checked for damage before dyeing. [VERIFIED]",
+      "materials": "Tied sari",
+      "tools": "Visual inspection",
+      "technique": "Quality control",
+      "approximate_time": "Not specified",
+      "important_conditions": "Every resist point must remain secure.",
+      "common_problems": "Damaged/loose knots can produce unintended coloured spots.",
+      "craftsperson_skill": "Pattern and knot inspection.",
+      "source": "S4"
+    },
+    {
+      "step": 6,
+      "name": "Pre-soak",
+      "detailed_explanation": "The tied sari is soaked in water for about 10 minutes so dye can spread evenly. [VERIFIED]",
+      "materials": "Water; tied sari",
+      "tools": "Tub/vessel",
+      "technique": "Pre-wetting",
+      "approximate_time": "~10 minutes",
+      "important_conditions": "Fabric must become evenly wet before dyeing.",
+      "common_problems": "Dry patches can lead to uneven colour uptake.",
+      "craftsperson_skill": "Judging wetness and fabric handling.",
+      "source": "S4"
+    },
+    {
+      "step": 7,
+      "name": "Wash/prepare",
+      "detailed_explanation": "NID describes washing with soap-nut powder to remove stains; warm water may be used when additional absorption is needed. [VERIFIED]",
+      "materials": "Soap-nut powder; water",
+      "tools": "Washing vessel",
+      "technique": "Cleaning/preparation",
+      "approximate_time": "Not fixed",
+      "important_conditions": "Avoid damaging tied points.",
+      "common_problems": "Residual dirt can cause patchy dyeing.",
+      "craftsperson_skill": "Preparation and cleaning.",
+      "source": "S4"
+    },
+    {
+      "step": 8,
+      "name": "Prepare dye bath",
+      "detailed_explanation": "The required quantity of colour is measured according to the number of saris and added to the dyeing tub. Government sources identify natural dyes such as indigo/madder and also modern azo-free chemical dyes. [VERIFIED]",
+      "materials": "Natural or documented modern dye; water",
+      "tools": "Dye vat; measuring tools",
+      "technique": "Dye preparation",
+      "approximate_time": "Not fixed",
+      "important_conditions": "The dye choice changes the colour outcome; do not assume all Sungudi uses natural dyes today.",
+      "common_problems": "Incorrect concentration can change shade uniformity.",
+      "craftsperson_skill": "Colour judgement and recipe control.",
+      "source": "S2,S4,S5"
+    },
+    {
+      "step": 9,
+      "name": "First dyeing/rinsing",
+      "detailed_explanation": "The sari is rinsed by hand several times and placed in the dye bath. [VERIFIED]",
+      "materials": "Dye bath; sari",
+      "tools": "Hands; dyeing vessel",
+      "technique": "Immersion dyeing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Fabric should contact dye evenly.",
+      "common_problems": "Uneven movement can produce shade variations.",
+      "craftsperson_skill": "Controlled handling.",
+      "source": "S4"
+    },
+    {
+      "step": 10,
+      "name": "Heat dye bath",
+      "detailed_explanation": "NID documents heating the coloured water for about 30 minutes; when it reaches about 70–80°C, 200 ml of a colour-retaining agent is added and heating continues for another 15 minutes. [VERIFIED DOCUMENTED PROCESS]",
+      "materials": "Dye bath; colour-retaining agent",
+      "tools": "Stove; thermometer",
+      "technique": "Heated dyeing/fixation",
+      "approximate_time": "~30 min + ~15 min after agent addition",
+      "important_conditions": "The 70–80°C figure belongs to the NID-documented process; it should not be treated as a universal recipe for every modern workshop.",
+      "common_problems": "Over/under-heating can alter colour uptake.",
+      "craftsperson_skill": "Temperature and timing judgement.",
+      "source": "S4"
+    },
+    {
+      "step": 11,
+      "name": "Cool and wash",
+      "detailed_explanation": "After cooling, the sari is washed with soap-nut water, then in cold water. [VERIFIED]",
+      "materials": "Water; soap-nut water",
+      "tools": "Washing vessel",
+      "technique": "Rinsing",
+      "approximate_time": "Not specified",
+      "important_conditions": "Remove loose dye without disturbing resist knots.",
+      "common_problems": "Aggressive handling may loosen knots or affect the pattern.",
+      "craftsperson_skill": "Gentle washing.",
+      "source": "S4"
+    },
+    {
+      "step": 12,
+      "name": "Shade dry",
+      "detailed_explanation": "The sari is dried in shade. [VERIFIED]",
+      "materials": "Washed sari",
+      "tools": "Drying area",
+      "technique": "Drying",
+      "approximate_time": "Not specified",
+      "important_conditions": "Avoid uncontrolled drying conditions when the documented method calls for shade drying.",
+      "common_problems": "Incomplete drying delays knot removal and finishing.",
+      "craftsperson_skill": "Assessing dryness.",
+      "source": "S4"
+    },
+    {
+      "step": 13,
+      "name": "Untie knots",
+      "detailed_explanation": "Once fully dry, the knots are removed to reveal the undyed/resist dots and the final Sungudi pattern. [VERIFIED]",
+      "materials": "Dry dyed sari",
+      "tools": "Hands",
+      "technique": "Resist removal",
+      "approximate_time": "Not specified",
+      "important_conditions": "Untie without tearing or stretching the cloth.",
+      "common_problems": "Rough removal can damage fabric or blur the dots.",
+      "craftsperson_skill": "Manual knot removal.",
+      "source": "S4"
+    },
+    {
+      "step": 14,
+      "name": "Final inspection and finishing",
+      "detailed_explanation": "The finished textile is inspected for dot clarity, colour uniformity, border/design quality and general fabric condition. [INFERRED FROM PROCESS QC; no formal standard located]",
+      "materials": "Finished Sungudi textile",
+      "tools": "Visual inspection",
+      "technique": "Finishing/QC",
+      "approximate_time": "Not specified",
+      "important_conditions": "Do not encode a universal quality standard without evidence.",
+      "common_problems": "Uneven dots, bleeding, shade variation or damaged fabric.",
+      "craftsperson_skill": "Experienced visual quality assessment.",
+      "source": "S2,S4"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Tie-and-dye resist",
+      "description": "Selected fabric points are gathered and tightly tied so they resist dye, creating characteristic dots.",
+      "source": "S2,S4"
+    },
+    {
+      "name": "Manual point tying",
+      "description": "The artisan identifies individual points and winds thread around them by hand.",
+      "source": "S4"
+    },
+    {
+      "name": "Repeated dotted layout",
+      "description": "Small dots cover the body, with border and colour contrasts producing the recognizable visual identity.",
+      "source": "S2,S3"
+    },
+    {
+      "name": "Natural dyeing",
+      "description": "Government sources document natural dyes such as indigo and madder as part of the craft tradition.",
+      "source": "S2"
+    },
+    {
+      "name": "Modern azo-free dyeing",
+      "description": "Government craft documentation also records azo-free chemical dyes, showing that contemporary practice is not exclusively natural-dye based.",
+      "source": "S2"
+    },
+    {
+      "name": "Hot-bath dyeing",
+      "description": "The NID process documents a heated dye bath reaching approximately 70–80°C, followed by colour-retaining-agent addition.",
+      "source": "S4"
+    }
+  ],
+  "design_characteristics": [
+    "Dense small circular tie-dye dots",
+    "Contrasting body and border colours",
+    "Woven borders, often including zari",
+    "Bright colour combinations",
+    "Geometric/repeated dot arrangements"
+  ],
+  "traditional_uses": [
+    "Saris",
+    "Clothing for everyday and social use",
+    "Traditional textile associated with Madurai"
+  ],
+  "modern_uses": [
+    "Salwars",
+    "Shirts",
+    "Shawls",
+    "Handbags",
+    "Bed sheets",
+    "Pillowcases",
+    "Contemporary adaptations using other fabrics and blended techniques"
+  ],
+  "artisan_knowledge": [
+    {
+      "name": "A. K. Ramesh / Saagambari Crafts",
+      "status": "NID-documented senior craftsperson",
+      "detail": "NID identifies A. K. Ramesh as a senior craftsperson in Madurai and says he learned the traditional Sungudi method from his father. The documentation says his family worked to adapt the technology to modern trends.",
+      "source": "S6,S7"
+    },
+    {
+      "name": "GI authorized users",
+      "status": "GI registry category",
+      "detail": "The public GI record lists 16 authorized-user entries. Their registered status on the public record should not be treated as a 2026 activity census.",
+      "source": "S1"
+    }
+  ],
+  "current_status": {
+    "gi_public_record": "Registered status displayed; validity displayed through 23-01-2025; renewal notice dated 26-11-2024 visible.",
+    "government_classification": "Government handicrafts sources continue to classify Madurai Sungudi as a GI textile craft.",
+    "current_practitioner_count": "No reliable 2026 official census found.",
+    "process_status": "Traditional manual tie-and-dye process is documented by NID and the Government of India; contemporary practice may use natural or azo-free chemical dyes."
+  },
+  "media": {
+    "images": [
+      {
+        "source": "D'Source/NID",
+        "description": "Making-process documentation with photographs of tying, dyeing, washing and untying.",
+        "url": "https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/making-process",
+        "license": "Verify educational image reuse terms."
+      },
+      {
+        "source": "Government Handicrafts",
+        "description": "Madurai Sungudi craft page with product imagery and craft description.",
+        "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Textile/Other_Textiles_Based/Madurai_Sungudi/MaduraiSungudiWebPage.html",
+        "license": "Check Government site terms before reuse."
+      }
+    ],
+    "videos": [
+      {
+        "source": "D'Source/NID",
+        "description": "Making of Sungudi Sari video/resource.",
+        "url": "https://dsource.in/resource/making-sungudi-sari-madurai-tamil-nadu/video"
+      }
+    ]
+  },
+  "rag_questions": [
+    {
+      "topic": "GI identity",
+      "question": "What is the GI registration for Madurai Sungudi?",
+      "answer": "GI Application 21; Registered status displayed; applicant Department of Handlooms and Textiles; filed 24-01-2005; Classes 24 & 25; Certificate 16 dated 12-12-2005; geographical area Tamil Nadu.",
+      "source": "S1"
+    },
+    {
+      "topic": "GI status",
+      "question": "Is the GI currently valid?",
+      "answer": "The public IP India page displays Registered but shows validity only through 23-01-2025. It also shows a renewal notice dated 26-11-2024. As of the October 2026 research date, the currently effective renewal should be verified directly; do not encode the craft as unambiguously active based only on this page.",
+      "source": "S1"
+    },
+    {
+      "topic": "Location",
+      "question": "Where is Madurai Sungudi associated?",
+      "answer": "Madurai, Tamil Nadu; the GI geographical area is Tamil Nadu.",
+      "source": "S1,S2"
+    },
+    {
+      "topic": "History",
+      "question": "Who brought the technique to Madurai?",
+      "answer": "Government craft documentation attributes its introduction to the Saurashtrian community, skilled weavers and dyers who migrated from Gujarat to southern India. NID similarly describes 16th-century migration from Gujarat and the Patnulkaran identity. This is a documented historical account, not a complete archival migration history.",
+      "source": "S2,S6"
+    },
+    {
+      "topic": "Meaning",
+      "question": "What does Sungudi mean?",
+      "answer": "NID states that 'sungudi' is associated with a Sanskrit term meaning 'round', referring to the circular dots characteristic of the textile.",
+      "source": "S6"
+    },
+    {
+      "topic": "Core technique",
+      "question": "What makes Sungudi distinctive?",
+      "answer": "Tie-and-dye resist work creates repeated small dots across cotton fabric, commonly combined with contrasting woven borders.",
+      "source": "S2,S4"
+    },
+    {
+      "topic": "Materials",
+      "question": "What is the main fabric?",
+      "answer": "Cotton fabric; the GI compendium records 80s yarn for warp and 100s yarn for weft.",
+      "source": "S3"
+    },
+    {
+      "topic": "Dyes",
+      "question": "Are Sungudi dyes always natural?",
+      "answer": "No. Government documentation records natural dyes such as indigo and madder, but also azo-free chemical dyes in contemporary practice.",
+      "source": "S2"
+    },
+    {
+      "topic": "Tying",
+      "question": "How long does tying take?",
+      "answer": "NID documents approximately 8–10 days for the tying stage for one sari. This is a documentation figure, not a universal production time.",
+      "source": "S4"
+    },
+    {
+      "topic": "Dyeing",
+      "question": "What temperature is documented?",
+      "answer": "NID documents heating the dye bath to about 70–80°C before adding 200 ml of an unspecified colour-retaining agent, followed by another 15 minutes of heating.",
+      "source": "S4"
+    },
+    {
+      "topic": "Products",
+      "question": "What products are made?",
+      "answer": "Saris are primary; government documentation also lists salwars, shirts, shawls, handbags, pillowcases and bed sheets.",
+      "source": "S2,S3"
+    },
+    {
+      "topic": "Artisan",
+      "question": "Who is a named documented practitioner?",
+      "answer": "NID identifies A. K. Ramesh of Madurai/Saagambari Crafts as a senior craftsperson in its documentation and says he learned the traditional method from his father.",
+      "source": "S6,S7"
+    },
+    {
+      "topic": "Authorized users",
+      "question": "Does the GI record list authorized users?",
+      "answer": "Yes. The public GI record lists 16 authorized-user entries, including A. K. Ramesh, A. K. Balakrishnan, Ranee Sarees, R. B. P. Ramkumar, P. S. Premkumar, R. B. R. Ravichandran, Raghuraja Sarees, T. S. Madhavan, P. P. Mukesh Chand, P. P. Shyam Sundar, P. P. Sudhakaran, P. K. Nandhlal, P. K. Madhanlal, Madurai Thiruvalluvar Weavers Co-operative Society, Sri Devi Mahalir Weavers Co-operative Society and Co-optex.",
+      "source": "S1"
+    },
+    {
+      "topic": "Current workforce",
+      "question": "How many active Sungudi artisans are there in 2026?",
+      "answer": "No reliable 2026 official workforce census was located in the reviewed sources.",
+      "source": "Research limitation"
+    },
+    {
+      "topic": "Authenticity",
+      "question": "Does every dotted tie-dye sari qualify as GI Madurai Sungudi?",
+      "answer": "No. The visual technique alone does not establish GI provenance. KalaSetu should separate generic tie-and-dye products from documented Madurai Sungudi GI provenance.",
+      "source": "S1,S2"
+    }
+  ],
+  "research_limitations": [
+    "Current legal GI renewal status requires direct verification.",
+    "No reliable 2026 official artisan/workforce census.",
+    "The 8–10 day tying duration and 70–80°C dye-bath details are from a specific NID documented process and are not universal recipes.",
+    "The composition of the documented 200 ml colour-retaining agent was not identified.",
+    "Natural and chemical dyes both appear in government documentation; do not describe all current Sungudi as exclusively natural-dyed.",
+    "Generic tie-and-dye dotted textiles are not automatically GI Madurai Sungudi."
+  ]
+}
